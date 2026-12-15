@@ -463,12 +463,12 @@ Bukti tiga skenario uji brief ada di **[docs/PENGUJIAN.md](docs/PENGUJIAN.md)**:
 
 Aplikasi dibagi menjadi empat bagian ujung-ke-ujung (halaman → API → validasi → aturan bisnis → tabel).
 
-| Nama | NRP | Bagian yang dipahami, dijelaskan, dan didemokan | File utama | Kontribusi lain |
-|---|---|---|---|---|
-| Muhamad Sabilil Haq | 5027251041 | **C.** Pemesanan, alur status dan percabangan, transaksi Terima dengan log dan rollback, unggah bukti, job sistem | `backend/src/services/pemesanan.ts`, `backend/src/domain/transisi.ts`, `backend/src/domain/kunci.ts`, `backend/src/jobs/sistem.ts`, `frontend/src/pages/DetailPemesanan.tsx`, `frontend/src/pages/admin/DetailPemesananAdmin.tsx` | |
-| Elisabeth La Satta Sitorus | 5027251039 | **A.** Akun dan peran (JWT), master data titik/layanan/perjalanan, CRUD admin, dropdown dari backend | `backend/src/services/auth.ts`, `backend/src/middleware/auth.ts`, `backend/src/services/titik.ts`, `backend/src/services/layanan.ts`, `backend/src/services/perjalananAdmin.ts`, `frontend/src/lib/auth.tsx`, `frontend/src/pages/admin/Form*.tsx` | |
-| Nadia Iqlima | 5027251108 | **B.** Pencarian, kursi per segmen, denah kursi, harga segmen, peta rute | `backend/src/services/pencarian.ts`, `backend/src/services/rute.ts`, `backend/src/domain/kursi.ts`, `backend/src/domain/denah.ts`, `frontend/src/pages/HasilCari.tsx`, `frontend/src/pages/DetailPerjalanan.tsx`, `frontend/src/components/peta/PetaRute.tsx` | |
-| Muhammad Atallah M | 5027251071 | **D.** Daftar pemesanan (cari, filter, urutan, paginasi), dashboard admin, saran tujuan, seed | `backend/src/services/filterPemesanan.ts`, `backend/src/services/dashboard.ts`, `backend/src/services/lokasi.ts`, `backend/prisma/seed.ts`, `frontend/src/pages/admin/Dashboard.tsx`, `frontend/src/components/pemesanan/HalamanDaftarPemesanan.tsx` | |
+| Nama | NRP | Bagian yang dikerjakan | File utama |
+|---|---|---|---|
+| Muhamad Sabilil Haq | 5027251041 | **C.** Pemesanan, alur status dan percabangan, transaksi Terima dengan log dan rollback, unggah bukti, job sistem | `backend/src/services/pemesanan.ts`, `backend/src/domain/transisi.ts`, `backend/src/domain/kunci.ts`, `backend/src/jobs/sistem.ts`, `frontend/src/pages/DetailPemesanan.tsx`, `frontend/src/pages/admin/DetailPemesananAdmin.tsx` |
+| Elisabeth La Satta Sitorus | 5027251039 | **A.** Akun dan peran (JWT), master data titik/layanan/perjalanan, CRUD admin, dropdown dari backend | `backend/src/services/auth.ts`, `backend/src/middleware/auth.ts`, `backend/src/services/titik.ts`, `backend/src/services/layanan.ts`, `backend/src/services/perjalananAdmin.ts`, `frontend/src/lib/auth.tsx`, `frontend/src/pages/admin/Form*.tsx` |
+| Nadia Iqlima | 5027251108 | **B.** Pencarian, kursi per segmen, denah kursi, harga segmen, peta rute | `backend/src/services/pencarian.ts`, `backend/src/services/rute.ts`, `backend/src/domain/kursi.ts`, `backend/src/domain/denah.ts`, `frontend/src/pages/HasilCari.tsx`, `frontend/src/pages/DetailPerjalanan.tsx`, `frontend/src/components/peta/PetaRute.tsx` |
+| Muhammad Atallah M | 5027251071 | **D.** Daftar pemesanan (cari, filter, urutan, paginasi), dashboard admin, saran tujuan, seed | `backend/src/services/filterPemesanan.ts`, `backend/src/services/dashboard.ts`, `backend/src/services/lokasi.ts`, `backend/prisma/seed.ts`, `frontend/src/pages/admin/Dashboard.tsx`, `frontend/src/components/pemesanan/HalamanDaftarPemesanan.tsx` |
 
 ## Dokumen lain
 
