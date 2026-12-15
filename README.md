@@ -146,7 +146,7 @@ erDiagram
     RuteTitik {
         int id PK
         int layananId FK "UK (layananId, urutan), UK (layananId, titikId)"
-        int titikId FK
+        int titikId FK "UK (layananId, titikId)"
         int urutan
         boolean bisaNaik
         boolean bisaTurun
