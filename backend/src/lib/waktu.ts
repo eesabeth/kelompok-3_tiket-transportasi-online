@@ -38,12 +38,6 @@ export function tanggalWIB(d: Date): string {
   return `${w.getUTCFullYear()}-${duaDigit(w.getUTCMonth() + 1)}-${duaDigit(w.getUTCDate())}`;
 }
 
-/** Instan → "HH:MM" menurut WIB. */
-export function jamWIB(d: Date): string {
-  const w = new Date(d.getTime() + OFFSET_MS);
-  return `${duaDigit(w.getUTCHours())}:${duaDigit(w.getUTCMinutes())}`;
-}
-
 export function tambahMenit(d: Date, menit: number): Date {
   return new Date(d.getTime() + menit * MENIT_MS);
 }

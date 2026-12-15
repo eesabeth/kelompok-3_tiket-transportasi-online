@@ -1,4 +1,4 @@
-# Final Project Pemroraman Web Kelompok 3
+# Final Project Pemrograman Web Kelompok 3
 
 ## Anggota Kelompok
 | Nama | NRP |
@@ -302,7 +302,7 @@ cp .env.example .env
 
 **`sslmode`:**
 
-- **Neon:** wajib `sslmode=require`. Pakai URL **tanpa pooler**, karena transaksi memakai `SELECT … FOR UPDATE`.
+- **Neon:** wajib `sslmode=require`. Pakai URL **tanpa pooler**, karena Prisma Migrate butuh koneksi langsung ke database.
 - **Postgres lokal tanpa SSL:** hapus parameter `sslmode`.
 - **Peringatan `SECURITY WARNING: The SSL modes 'prefer', 'require', and 'verify-ca' are treated as aliases for 'verify-full'`** yang dicetak driver `pg` saat seed hanya pemberitahuan. Koneksi tetap memverifikasi sertifikat.
 

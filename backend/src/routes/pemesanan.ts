@@ -41,7 +41,7 @@ rutePemesanan.post("/:kode/bukti", wajibPeran("PENUMPANG"), uploadBukti, async (
 // Folder uploads TIDAK disajikan statis: file hanya lewat endpoint ini (pemilik/admin).
 rutePemesanan.get("/:kode/bukti", async (req, res) => {
   const bukti = await kirimBukti(kodeDari(req), penggunaDari(req));
-  // Path berasal dari server (bukan input); dotfiles "allow" karena UPLOAD_DIR test = tests/.uploads.
+  // Path berasal dari server (bukan input); dotfiles "allow" supaya file tetap terkirim walau UPLOAD_DIR berada di folder berawalan titik.
   res.sendFile(bukti.path, { dotfiles: "allow", headers: { "Content-Type": bukti.mimetype, "X-Content-Type-Options": "nosniff" } });
 });
 

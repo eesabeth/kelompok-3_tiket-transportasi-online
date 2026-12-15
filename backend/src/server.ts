@@ -6,7 +6,7 @@ createApp().listen(konfigurasi.port, () => {
   console.log(`Lintas API berjalan di http://localhost:${konfigurasi.port}`);
 });
 
-// Job sistem (SPEC §3.6) hanya dijadwalkan di sini, bukan di app.ts, supaya test yang mengimpor app tidak menjalankannya.
+// Job sistem (SPEC §3.6) hanya dijadwalkan di sini, bukan di app.ts, supaya hanya berjalan saat server benar-benar dinyalakan.
 let jobBerjalan = false;
 async function tickJob(): Promise<void> {
   if (jobBerjalan) return;

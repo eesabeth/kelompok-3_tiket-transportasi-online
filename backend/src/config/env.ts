@@ -30,19 +30,9 @@ export const konfigurasi = {
   photonUrl: process.env.PHOTON_URL?.trim() || "https://photon.komoot.io/api",
 };
 
-/**
- * URL database yang dipakai Prisma Client.
- * Di Vitest (`VITEST` terisi) WAJIB memakai DATABASE_URL_TEST yang berbeda dari DATABASE_URL,
- * supaya test tidak pernah menyentuh database pengembangan (SPEC §8).
- */
+/** URL database yang dipakai Prisma Client. */
 export function pilihDatabaseUrl(env: NodeJS.ProcessEnv): string {
-  const utama = env.DATABASE_URL?.trim() ?? "";
-  if (env.VITEST) {
-    const test = env.DATABASE_URL_TEST?.trim() ?? "";
-    if (!test) throw new Error("DATABASE_URL_TEST wajib diisi untuk menjalankan test");
-    if (test === utama) throw new Error("DATABASE_URL_TEST tidak boleh sama dengan DATABASE_URL");
-    return test;
-  }
-  if (!utama) throw new Error("DATABASE_URL belum diisi (lihat .env.example)");
-  return utama;
+  const url = env.DATABASE_URL?.trim() ?? "";
+  if (!url) throw new Error("DATABASE_URL belum diisi (lihat .env.example)");
+  return url;
 }

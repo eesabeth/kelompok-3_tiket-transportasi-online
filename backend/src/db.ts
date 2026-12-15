@@ -2,7 +2,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient, type Prisma } from "./generated/prisma/client.js";
 import { pilihDatabaseUrl } from "./config/env.js";
 
-/** Prisma Client tunggal. Di Vitest otomatis memakai DATABASE_URL_TEST (lihat pilihDatabaseUrl). */
+/** Prisma Client tunggal untuk seluruh backend. */
 export const prisma = new PrismaClient({
   adapter: new PrismaPg({ connectionString: pilihDatabaseUrl(process.env) }),
 });

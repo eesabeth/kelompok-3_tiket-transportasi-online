@@ -1,7 +1,7 @@
 /**
  * Job sistem (SPEC §3.6): KEDALUWARSA (MENUNGGU_PEMBAYARAN, now > batasBayar) dan SELESAI (DIKONFIRMASI, now > waktuTurun).
  * Setiap pemesanan diproses sendiri-sendiri lewat ubahStatus (kondisi status lama); konflik 409 dilewati.
- * Dijadwalkan HANYA di src/server.ts; test memanggil jalankanJobSistem(now) langsung.
+ * Dijadwalkan HANYA di src/server.ts.
  */
 import { prisma } from "../db.js";
 import { ubahStatus, type Aksi } from "../domain/transisi.js";

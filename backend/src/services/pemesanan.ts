@@ -105,7 +105,7 @@ const iso = (d: Date) => d.toISOString();
  * Satu transaksi (SPEC §3.3): kunciPerjalanan → layanan aktif → validasi segmen → kursi ada di denah → waktu naik →
  * NIK aktif tumpang-tindih → sisa kursi (KURSI_TIDAK_CUKUP) → kursi terpakai (KURSI_TIDAK_TERSEDIA) →
  * Pemesanan + Penumpang[] (dengan kodeKursi) + LogStatus. Kode bentrok unik → seluruh transaksi diulang (maks. 5 kali).
- * `buatKode` bisa diganti test untuk memaksa bentrok.
+ * `buatKode` menghasilkan kode pemesanan (bawaan: acak).
  */
 export async function buatPemesanan(
   input: InputPemesanan,
@@ -321,7 +321,7 @@ async function cariKode(kode: string) {
  * 1 kunciPerjalanan → 2 baca status → 3 SUDAH_BERANGKAT → 4 pengaman kursi (KURSI_TIDAK_TERSEDIA) → 5 ubah status →
  * 6 kodeTiket per penumpang → 7 LogStatus. Gagal di langkah mana pun → semua dibatalkan.
  * kodeTiket bentrok unik → seluruh transaksi diulang dari langkah 1 (maks. 5 kali).
- * `buatKodeTiket` bisa diganti test untuk memaksa kegagalan atau bentrok di langkah 6 (§8).
+ * `buatKodeTiket` menghasilkan kode tiket per penumpang (bawaan: acak).
  */
 export async function terimaPembayaran(a: {
   kode: string;
