@@ -60,11 +60,13 @@ Pada database demo baru, lihat bus **Sugeng Rahayu Ekonomi AC** dari Terminal Pu
 
 - Aplikasi tiket biasanya hanya menampilkan perjalanan dari stasiun ke stasiun. Pengguna sering tidak tahu rute lengkap yang dilewati, dan tidak tahu harus naik atau turun di stasiun/terminal mana untuk tujuan sebenarnya (misalnya "ITS" atau "Malioboro").
 - Pembayaran manual (transfer + bukti) rawan konflik: kursi terjual melebihi kapasitas, satu kursi dipakai dua orang, persetujuan ganda, dan pembatalan yang bertabrakan.
+- 
 
 **Hasil yang diharapkan**
 
 - Penumpang bisa memesan **segmen** mana pun di sepanjang rute (naik dan turun di tengah). Penumpang juga bisa memilih kursi dari denah, melihat rute lengkap di daftar dan peta, dan mendapat saran titik naik/turun dari nama tempat.
 - Kursi tidak pernah terjual melebihi kapasitas pada segmen mana pun. Satu kursi tidak pernah dipakai dua penumpang pada segmen yang tumpang-tindih. Setiap perubahan status tercatat di log. Semua aturan ini ditegakkan di backend, di dalam transaksi basis data.
+- Pada halaman detail perjalanan, bagian **Pilih kursi** menampilkan tanda ♀ berwarna merah muda untuk akun perempuan. Kursi tersebut sudah terisi dan tidak dapat dipilih. Akun laki-laki dan tamu melihat semua kursi terisi dengan tanda silang abu-abu. Backend hanya mengirim daftar kode `kursiPerempuan` untuk akun perempuan dan segmen yang beririsan dengan pesanan aktif. Jenis kelamin penumpang pertama otomatis mengikuti profil. Sesuaikan jika memesan untuk orang lain. Isi data setiap penumpang tambahan. Pesanan lama tanpa data jenis kelamin tetap netral.
 
 ## Alur status pemesanan
 
