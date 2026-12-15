@@ -60,7 +60,7 @@ Pada database demo baru, lihat bus **Sugeng Rahayu Ekonomi AC** dari Terminal Pu
 
 - Aplikasi tiket biasanya hanya menampilkan perjalanan dari stasiun ke stasiun. Pengguna sering tidak tahu rute lengkap yang dilewati, dan tidak tahu harus naik atau turun di stasiun/terminal mana untuk tujuan sebenarnya (misalnya "ITS" atau "Malioboro").
 - Pembayaran manual (transfer + bukti) rawan konflik: kursi terjual melebihi kapasitas, satu kursi dipakai dua orang, persetujuan ganda, dan pembatalan yang bertabrakan.
-- 
+- Pada perjalanan jarak jauh atau perjalanan malam menggunakan bus dan kereta, penumpang perempuan sering merasa cemas atau kurang nyaman jika duduk bersebelahan dengan penumpang asing yang tidak diketahui jenis kelaminnya.
 
 **Hasil yang diharapkan**
 
