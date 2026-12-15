@@ -45,7 +45,7 @@ erDiagram
     RuteTitik {
         int id PK
         int layananId FK "UK (layananId, urutan), UK (layananId, titikId)"
-        int titikId FK
+        int titikId FK "UK (layananId, titikId)"
         int urutan
         boolean bisaNaik
         boolean bisaTurun
@@ -151,7 +151,7 @@ erDiagram
 | `SumberData` | ACCESS_SCREENSHOT, SUMBER_WEB, SIMULASI |
 | `ModaRute` | BERKENDARA, JALAN_KAKI |
 
-`npx tsx scripts/cek-data.ts` (dan test `tests/unit/cek-erd.test.ts`) gagal kalau model, kolom, tipe, tanda nullable, atau nilai enum di `schema.prisma` tidak sama dengan dokumen ini.
+`npx tsx scripts/cek-data.ts` gagal kalau model, kolom, tipe, tanda nullable, atau nilai enum di `schema.prisma` tidak sama dengan dokumen ini.
 
 **Induk–detail.** `Pemesanan → Penumpang`: satu pemesanan berisi 1–4 penumpang, masing-masing dengan `kodeKursi` (dipilih saat memesan) dan `kodeTiket` yang diisi saat DIKONFIRMASI. `kodeKursi` sengaja tidak unik: kursi yang sama boleh dipakai penumpang lain di segmen yang tidak tumpang-tindih, dan aturan itu ditegakkan di transaksi `POST /pemesanan` (SPEC §3.1, KEPUTUSAN #13). Denah kursi tidak disimpan di basis data; denah berasal dari satu konstanta per jenis transportasi (`backend/src/domain/denah.ts`). `Layanan → RuteTitik`: satu layanan (satu arah) punya daftar titik berurutan; RuteTitik ikut terhapus kalau layanannya dihapus (`onDelete: Cascade`).
 
