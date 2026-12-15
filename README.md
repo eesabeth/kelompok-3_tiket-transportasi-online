@@ -23,14 +23,6 @@ Lintas adalah aplikasi pemesanan tiket kereta dan bus antarkota. Penumpang bisa 
 - [Kontribusi](#kontribusi)
 - [Dokumen lain](#dokumen-lain)
 
-## Denah kursi perempuan
-
-Pilih jenis kelamin saat mendaftar. Akun penumpang lama mendapat formulir **Lengkapi profil** sekali setelah masuk. Login berikutnya cukup memakai email dan kata sandi. Aplikasi memakai data yang diisi sendiri tanpa verifikasi identitas.
-
-Pada halaman detail perjalanan, bagian **Pilih kursi** menampilkan tanda ♀ berwarna merah muda untuk akun perempuan. Kursi tersebut sudah terisi dan tidak dapat dipilih. Akun laki-laki dan tamu melihat semua kursi terisi dengan tanda silang abu-abu. Backend hanya mengirim daftar kode `kursiPerempuan` untuk akun perempuan dan segmen yang beririsan dengan pesanan aktif.
-
-Jenis kelamin penumpang pertama otomatis mengikuti profil. Sesuaikan jika memesan untuk orang lain. Isi data setiap penumpang tambahan. Pesanan lama tanpa data jenis kelamin tetap netral.
-
 ### Memperbarui proyek yang sudah berjalan
 
 Simpan konfigurasi `backend/.env` dan folder bukti pembayaran dari proyek lama. Dari folder `backend` jalankan perintah berikut dengan database Lintas yang sudah ada.
