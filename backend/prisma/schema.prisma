@@ -1,0 +1,235 @@
+// Lintas — model data (SPEC §2). Prisma dikunci di 7.x.
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum JenisKelamin {
+  PEREMPUAN
+  LAKI_LAKI
+}
+
+enum Role {
+  PENUMPANG
+  ADMIN
+}
+
+enum JenisTransportasi {
+  KERETA
+  BUS
+}
+
+enum JenisTitik {
+  STASIUN
+  TERMINAL
+  AGEN
+  POOL
+  LAINNYA
+}
+
+enum StatusPemesanan {
+  MENUNGGU_PEMBAYARAN
+  MENUNGGU_VERIFIKASI
+  DIKONFIRMASI
+  SELESAI
+  DITOLAK
+  DIBATALKAN
+  KEDALUWARSA
+}
+
+enum SumberData {
+  ACCESS_SCREENSHOT
+  SUMBER_WEB
+  SIMULASI
+}
+
+model User {
+  id           Int         @id @default(autoincrement())
+  nama         String
+  email        String      @unique
+  passwordHash String
+  jenisKelamin JenisKelamin?
+  role         Role        @default(PENUMPANG)
+  createdAt    DateTime    @default(now()) @db.Timestamptz(3)
+  pemesanan    Pemesanan[]
+  logStatus    LogStatus[]
+}
+
+model Operator {
+  id      Int               @id @default(autoincrement())
+  nama    String            @unique
+  jenis   JenisTransportasi
+  layanan Layanan[]
+}
+
+model Titik {
+  id                 Int             @id @default(autoincrement())
+  nama               String
+  kode               String?
+  jenis              JenisTitik
+  kota               String
+  wilayah            String?
+  lat                Float?
+  lng                Float?
+  /// Koordinat mewakili pusat area, bukan tempat naik/turun persis (SPEC §4.3, §6).
+  koordinatPusatArea Boolean         @default(false)
+  createdAt          DateTime        @default(now()) @db.Timestamptz(3)
+  ruteTitik          RuteTitik[]
+  pemesananAsal      Pemesanan[]     @relation("PemesananAsal")
+  pemesananTujuan    Pemesanan[]     @relation("PemesananTujuan")
+  landmarkTitik      LandmarkTitik[]
+
+  @@unique([jenis, nama, kota])
+  @@index([wilayah])
+}
+
+model Layanan {
+  id            Int               @id @default(autoincrement())
+  operatorId    Int
+  jenis         JenisTransportasi
+  nama          String
+  nomor         String?
+  kelasTersedia String[]
+  statusData    String
+  sumber        String[]
+  catatan       String?
+  aktif         Boolean           @default(true)
+  operator      Operator          @relation(fields: [operatorId], references: [id])
+  rute          RuteTitik[]
+  perjalanan    Perjalanan[]
+}
+
+model RuteTitik {
+  id                   Int     @id @default(autoincrement())
+  layananId            Int
+  titikId              Int
+  urutan               Int
+  bisaNaik             Boolean
+  bisaTurun            Boolean
+  /// Encoded polyline (Google, presisi 5) jalur dari titik ini ke titik urutan berikutnya; diisi seed dari data/geometri-rute.json (SPEC §4.9). Null: titik terakhir atau segmen tanpa geometri.
+  geometriKeBerikutnya String?
+  layanan              Layanan @relation(fields: [layananId], references: [id], onDelete: Cascade)
+  titik                Titik   @relation(fields: [titikId], references: [id])
+
+  @@unique([layananId, urutan])
+  @@unique([layananId, titikId])
+}
+
+model Perjalanan {
+  id             Int         @id @default(autoincrement())
+  layananId      Int
+  kelas          String
+  waktuBerangkat DateTime    @db.Timestamptz(3)
+  durasiMenit    Int
+  kapasitas      Int
+  hargaPenuh     Int
+  sumberJadwal   SumberData
+  layanan        Layanan     @relation(fields: [layananId], references: [id])
+  pemesanan      Pemesanan[]
+
+  @@index([layananId, waktuBerangkat])
+}
+
+model Pemesanan {
+  id                Int             @id @default(autoincrement())
+  kode              String          @unique
+  userId            Int
+  perjalananId      Int
+  asalTitikId       Int
+  tujuanTitikId     Int
+  asalUrutan        Int
+  tujuanUrutan      Int
+  waktuNaik         DateTime        @db.Timestamptz(3)
+  waktuTurun        DateTime        @db.Timestamptz(3)
+  jumlahPenumpang   Int
+  hargaPerOrang     Int
+  totalHarga        Int
+  status            StatusPemesanan @default(MENUNGGU_PEMBAYARAN)
+  batasBayar        DateTime        @db.Timestamptz(3)
+  buktiBayarPath    String?
+  buktiDiunggahPada DateTime?       @db.Timestamptz(3)
+  alasanPenolakan   String?
+  createdAt         DateTime        @default(now()) @db.Timestamptz(3)
+  updatedAt         DateTime        @updatedAt @db.Timestamptz(3)
+  user              User            @relation(fields: [userId], references: [id])
+  perjalanan        Perjalanan      @relation(fields: [perjalananId], references: [id])
+  asalTitik         Titik           @relation("PemesananAsal", fields: [asalTitikId], references: [id])
+  tujuanTitik       Titik           @relation("PemesananTujuan", fields: [tujuanTitikId], references: [id])
+  penumpang         Penumpang[]
+  logStatus         LogStatus[]
+
+  @@index([status])
+  @@index([perjalananId, status])
+  @@index([waktuNaik])
+}
+
+model Penumpang {
+  id             Int       @id @default(autoincrement())
+  pemesananId    Int
+  nama           String
+  jenisKelamin   JenisKelamin?
+  nomorIdentitas String
+  /// Kode kursi di denah perjalanannya, mis. "2-15C" (kereta) atau "7C" (bus) (SPEC §3.1, KEPUTUSAN #13).
+  /// Tidak unik: kursi yang sama boleh dipakai di segmen yang tidak tumpang-tindih.
+  kodeKursi      String
+  kodeTiket      String?   @unique
+  pemesanan      Pemesanan @relation(fields: [pemesananId], references: [id])
+}
+
+model LogStatus {
+  id          Int              @id @default(autoincrement())
+  pemesananId Int
+  dariStatus  StatusPemesanan?
+  keStatus    StatusPemesanan
+  aksi        String
+  olehUserId  Int?
+  catatan     String?
+  createdAt   DateTime         @default(now()) @db.Timestamptz(3)
+  pemesanan   Pemesanan        @relation(fields: [pemesananId], references: [id])
+  olehUser    User?            @relation(fields: [olehUserId], references: [id])
+}
+
+model Landmark {
+  id       Int             @id @default(autoincrement())
+  nama     String
+  alias    String[]
+  kota     String
+  /// wilayah pencarian (SPEC §6), diisi seed dari `kota` dengan aturan wilayah Titik
+  wilayah  String?
+  kategori String
+  lat      Float?
+  lng      Float?
+  titik    LandmarkTitik[]
+}
+
+/// moda rute landmark → titik (KEPUTUSAN #12, #14)
+enum ModaRute {
+  BERKENDARA
+  JALAN_KAKI
+}
+
+model LandmarkTitik {
+  landmarkId    Int
+  titikId       Int
+  peringkat     Int
+  keterangan    String?
+  /// rute jalan dari titik ke landmark (KEPUTUSAN #12): encoded polyline presisi 5, dari data/rute-landmark.json
+  geometriJalan String?
+  jarakJalanKm  Float?
+  /// perkiraan durasi menurut modaRute (OSRM), menit
+  durasiMenit   Int?
+  /// URL permintaan OSRM
+  sumberRute    String?
+  /// moda rute yang tersimpan (KEPUTUSAN #14): JALAN_KAKI untuk pasangan ≤ 1,5 km yang rute jalan kakinya berhasil; null = tanpa rute
+  modaRute      ModaRute?
+  landmark      Landmark  @relation(fields: [landmarkId], references: [id], onDelete: Cascade)
+  titik         Titik     @relation(fields: [titikId], references: [id])
+
+  @@id([landmarkId, titikId])
+}

@@ -1,0 +1,2118 @@
+{
+  "layanan": [
+    {
+      "po": "Mutiara Express",
+      "nama_layanan": "The Suites Class",
+      "kelas": "Sleeper (Suites)",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Jakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "RedBus Lounge Medaeng",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "MGK Kemayoran",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "08:30",
+        "tiba": "",
+        "harga": 625000,
+        "sumber": "https://www.jawapos.com/travelling/2511240188/8-rekomendasi-sleeper-bus-jakarta-surabaya-beserta-harga-terbarunya-ada-yang-sediakan-smart-tv"
+      },
+      "sumber": [
+        "https://www.jawapos.com/travelling/2511240188/8-rekomendasi-sleeper-bus-jakarta-surabaya-beserta-harga-terbarunya-ada-yang-sediakan-smart-tv",
+        "https://oto.detik.com/berita/d-7831233/mau-naik-sleeper-bus-jakarta-surabaya-segini-tiket-terbaru-2025"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JawaPos 24 Nov 2025: berangkat 08.30 dan 21.00 WIB dari RedBus Lounge Medaeng, turun MGK Kemayoran, kapasitas 22, harga 'mulai Rp 625.000', termasuk makan. Jam tiba tidak disebut. detikOto 19 Mar 2025 menyebut arah sebaliknya (naik Kemayoran, turun Medaeng) dengan harga mulai Rp 485 ribu. Kota Medaeng (Kabupaten Sidoarjo) tidak disebut sumber [ASUMSI]. Jenis titik MGK Kemayoran tidak dijelaskan sumber. Harga dari artikel Nov 2025, bisa sudah berubah."
+    },
+    {
+      "po": "Gunung Harta",
+      "nama_layanan": "Gunung Harta Solutions Sleeper Double Decker",
+      "kelas": "Sleeper",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Jakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "RedBus Lounge Medaeng",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Pasar Rebo",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "16:00",
+        "tiba": "03:05",
+        "harga": 570000,
+        "sumber": "https://www.jawapos.com/travelling/2511240188/8-rekomendasi-sleeper-bus-jakarta-surabaya-beserta-harga-terbarunya-ada-yang-sediakan-smart-tv"
+      },
+      "sumber": [
+        "https://www.jawapos.com/travelling/2511240188/8-rekomendasi-sleeper-bus-jakarta-surabaya-beserta-harga-terbarunya-ada-yang-sediakan-smart-tv",
+        "https://oto.detik.com/berita/d-7831233/mau-naik-sleeper-bus-jakarta-surabaya-segini-tiket-terbaru-2025"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JawaPos 24 Nov 2025: berangkat RedBus Lounge Medaeng 16.00, turun Pasar Rebo sekitar 03.05 WIB (hari berikutnya), 'mulai Rp 570.000', hingga 30 penumpang. detikOto 19 Mar 2025 (arah Jakarta-Surabaya): naik di Lebak Bulus, Pasarebo, Pondok Pinang, Pulogebang lalu turun di Medaeng, harga mulai Rp 820 ribu. Titik Jakarta lain untuk arah Surabaya-Jakarta belum dikonfirmasi, jadi belum dimasukkan. Jenis titik Pasar Rebo (terminal/agen) tidak disebut sumber. Kota Medaeng [ASUMSI]."
+    },
+    {
+      "po": "Agra Mas",
+      "nama_layanan": "Agra Mas Sleeper",
+      "kelas": "Sleeper",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Jakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Agen Aryo Jaya Medaeng",
+          "jenis": "AGEN",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "RedBus Lounge Medaeng",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Pulo Gebang",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Bambu Apus",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Pasar Rebo",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "",
+        "tiba": "",
+        "harga": 550000,
+        "sumber": "https://www.jawapos.com/travelling/2511240188/8-rekomendasi-sleeper-bus-jakarta-surabaya-beserta-harga-terbarunya-ada-yang-sediakan-smart-tv"
+      },
+      "sumber": [
+        "https://www.jawapos.com/travelling/2511240188/8-rekomendasi-sleeper-bus-jakarta-surabaya-beserta-harga-terbarunya-ada-yang-sediakan-smart-tv",
+        "https://www.jawapos.com/travelling/2511260357/cari-sleeper-bus-untuk-ke-surabaya-ini-5-bus-jakarta-surabaya-beserta-harga-tiket-dan-fasilitasnya-2025",
+        "https://oto.detik.com/berita/d-7831233/mau-naik-sleeper-bus-jakarta-surabaya-segini-tiket-terbaru-2025"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JawaPos 24 Nov 2025: naik dari 'Medaeng Aryo Jaya, RedBus Lounge, dan Terminal Bungurasih', turun 'Pulogebang, Bambu Apus, atau Pasar Rebo', mulai Rp 550.000, nama kelas tidak disebut. JawaPos 26 Nov 2025 menyebut 'Agra Mas Rp 550.000 (Sleeper 1+1)' dan 'Agra Mas Rp 430.000 (Sleeper Premier 2+1)'; kecocokan harga menunjukkan kelas Sleeper 1+1 [ASUMSI]. URUTAN dikosongkan karena sumber hanya mendaftar titik, bukan urutan rute. Terminal Purabaya = Bungurasih. 'Medaeng Aryo Jaya' ditafsirkan sebagai agen Aryo Jaya di Medaeng [ASUMSI]. Bambu Apus disebut detikOto sebagai 'Bambu Apus Taman Mini'. Jam berangkat/tiba Surabaya tidak ditemukan; detikOto 19 Mar 2025 hanya memberi jam arah Jakarta (16.30, 17.10, 17.20, 18.30, 19.30 WIB) untuk Suite Class. [PERBAIKAN SPEC §4.1] urutan diisi sesuai urutan di array; sumber tidak menyebut urutan."
+    },
+    {
+      "po": "Sugeng Rahayu",
+      "nama_layanan": "Sugeng Rahayu Ekonomi AC (ATB) Surabaya–Yogyakarta",
+      "kelas": "Ekonomi AC",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Purboyo",
+          "jenis": "TERMINAL",
+          "kota": "Kota Madiun",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Kertonegoro",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Ngawi",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Tirtonadi",
+          "jenis": "TERMINAL",
+          "kota": "Kota Surakarta",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "07:00",
+        "tiba": "16:00",
+        "harga": 130000,
+        "sumber": "https://mojok.co/liputan/ragam/pengalaman-katrok-naik-bus-sugeng-rahayu-karena-buta-arah/"
+      },
+      "sumber": [
+        "https://mojok.co/liputan/ragam/pengalaman-katrok-naik-bus-sugeng-rahayu-karena-buta-arah/",
+        "https://mojok.co/terminal/perbedaan-bus-sugeng-rahayu-ekonomi-dan-non-ekonomi-trayek-surabaya-jogja/",
+        "https://id.wikipedia.org/wiki/Terminal_Kertonegoro",
+        "https://id.wikipedia.org/wiki/Terminal_Purboyo",
+        "https://id.wikipedia.org/wiki/Terminal_Tirtonadi"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Terminal Purabaya = Bungurasih. Wikipedia Terminal Kertonegoro (Ekonomi AC): 'Surabaya–Ngawi–Yogyakarta: Mira & Sugeng Rahayu'; Wikipedia Terminal Purboyo (kelas ekonomi): PT Selamat Sugeng Rahayu 'Surabaya–Yogyakarta'; Wikipedia Terminal Tirtonadi Jalur 1: 'Solo - Ngawi - Surabaya' oleh Sugeng Rahayu dkk. Urutan Madiun → Ngawi → Sragen → Solo → Jogja sesuai deskripsi jalur di Mojok 2 Mar 2024 (tol Surabaya–Mojokerto, keluar tol ke Madiun, tol ke Ngawi, tol ke Sragen, non-tol sampai Jogja; 'sering ngetem di terminal kabupaten'). Terminal di Mojokerto, Jombang, Nganjuk, dan Sragen tidak disebut namanya oleh sumber, jadi tidak dimasukkan. Contoh jadwal dari trip report Mojok 4 Jun 2025 (berangkat Bungurasih 07.00, Sragen 12.30, Surakarta ±13.30, Giwangan 16.00, ±Rp130 ribu), bukan jadwal resmi. Mojok 2024: ekonomi Rp99 ribu (Feb 2024), non-ekonomi Rp190 ribu (Agt 2023). Alamat Terminal Purboyo menurut Wikipedia: Jalan Basuki Rahmat Nomor 1, Patihan, Madiun."
+    },
+    {
+      "po": "Eka",
+      "nama_layanan": "Eka Patas (Cepat) Surabaya–Yogyakarta",
+      "kelas": "Patas",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Garasi Eka Sidoarjo",
+          "jenis": "POOL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Purboyo",
+          "jenis": "TERMINAL",
+          "kota": "Kota Madiun",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Kertonegoro",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Ngawi",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Terminal Tirtonadi",
+          "jenis": "TERMINAL",
+          "kota": "Kota Surakarta",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "",
+        "tiba": "",
+        "harga": null,
+        "sumber": ""
+      },
+      "sumber": [
+        "https://ekapatas.com/jadwal-bus-eka-via-tol",
+        "https://mojok.co/liputan/ragam/bus-eka-surabaya-jogja-lahir-untuk-menebus-dosa/",
+        "https://id.wikipedia.org/wiki/Terminal_Kertonegoro",
+        "https://id.wikipedia.org/wiki/Terminal_Purboyo"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "PO resmi PT Eka Mira Prima Sentosa (ekapatas.com): keberangkatan 'dari Garasi kami atau Terminal Bungurasih', garasi di Jl. Raya Gilang No.10, Sidoarjo; 'Tujuan Solo turun di Terminal Tirtonadi'. Wikipedia Terminal Kertonegoro (Patas, Eka): 'Surabaya–Ngawi–Yogyakarta–...'; Wikipedia Terminal Purboyo (kelas patas): Eka 'Surabaya–Yogyakarta'. Apakah tiap bus patas reguler masuk Terminal Purboyo dan Kertonegoro belum pasti; Mojok Jul 2024 (arah Jogja→Surabaya) menyebut bus keluar tol di Ngawi untuk makan di RM Duta lalu masuk tol lagi setelah Madiun. Ada varian 'Full Tol / VIA TOL Direct' yang hanya berhenti di Rest Area KM 575 Ngawi lalu Tirtonadi; varian itu bukan layanan ini. Giwangan sebagai terminal Jogja berdasarkan Mojok 2024 (berangkat dari Terminal Giwangan). Jam dan harga dikosongkan: Mojok 2024 hanya memberi Full Tol Surabaya 13.00 → Jogja 19.00 Rp155 ribu dan reguler arah Jogja→Surabaya Rp145 ribu."
+    },
+    {
+      "po": "Jaya Utama Indo",
+      "nama_layanan": "Jaya Utama Patas Surabaya–Semarang via Pantura",
+      "kelas": "Patas",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Semarang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Bunder",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Gresik",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Kambang Putih",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Tuban",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Kembang Joyo",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Pati",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Terminal Mangkang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "06:00",
+        "tiba": "",
+        "harga": 100000,
+        "sumber": "https://jadwalbis.com/jadwal/detail/439/bus-JAYA%20UTAMA-SURABAYA-SEMARANG"
+      },
+      "sumber": [
+        "https://indoinspector.blogspot.com/2018/04/harga-tiket-bus-patas-jaya-utama-dan.html",
+        "https://jadwalbis.com/jadwal/detail/439/bus-JAYA%20UTAMA-SURABAYA-SEMARANG",
+        "https://id.wikipedia.org/wiki/Terminal_Kambang_Putih",
+        "https://mojok.co/liputan/catatan/terminal-pati-isinya-kekacauan-dan-rasa-iba/",
+        "https://mojok.co/terminal/bus-jaya-utama-bus-patas-termahal-di-jalur-pantura/",
+        "https://id.wikipedia.org/wiki/Terminal_Mangkang",
+        "https://www.gridoto.com/read/221609778/terminal-terboyo-semarang-sudah-dibongkar-bus-masih-pada-mangkal-karena-2-alasan-ini"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Urutan dari blog 1 Apr 2018: 'Surabaya (terminal Bungurasih), Gresik (terminal Bunder), Lamongan, Babat, Tuban, Rembang, Pati, Kudus, Demak dan terakhir terminal Terboyo Semarang (kini ditutup)'; jadwalbis: 'Lewat: TUBAN- REMBANG- PATI- KUDUS- DEMAK', kelas 'Bisnis AC', 06.00 s/d 23.30 dari Terminal Purabaya, tarif terjauh Rp100.000. Kambang Putih: Wikipedia mencantumkan PO Jaya Utama Indo AKAP Surabaya–Semarang. Kembang Joyo: Mojok 5 Mar 2025 menyebut bus Pantura Surabaya–Semarang (Jaya Utama Indo, Sinar Mandiri) 'sering kali berhenti lama' di sana. Lamongan, Babat, Rembang, Kudus, Demak dilewati tetapi nama terminalnya tidak disebut, jadi tidak dimasukkan. TERMINAL TUJUAN: Terminal Mangkang. Wikipedia Terminal Mangkang (Rute AKAP) mencantumkan 'Semarang — Surabaya' dengan operator Jaya Utama Indo, Jawa Indah, Sinar Mandiri Mulia, Restu, Widji Lestari; GridOto 21 Jan 2019: sejak 1 Sep 2018 'Bus AKAP dialihkan ke Terminal Mangkang, sementara bus AKDP ke Terminal Penggaron'. Catatan: GridOto 2019 juga melaporkan bus jurusan Surabaya masih menurunkan penumpang di tepi jalan Kaligawe dekat bekas Terminal Terboyo (Terboyo kini halte Trans Semarang); Wikipedia Terminal Penggaron menulis bus antarkota eks-Terboyo dialihkan 'sepenuhnya' ke Penggaron tanpa membedakan AKAP/AKDP. Wikipedia Mangkang menautkan ujung Surabaya trayek ini ke Terminal Tambak Osowilangun, sedangkan jadwalbis dan blog 2018 menyebut Purabaya/Bungurasih; titik awal tetap Purabaya. Harga blog 2018: Surabaya–Semarang Rp105.000 (termasuk kupon makan RM Rasa Utama Jenu, Tuban); Mojok Apr 2026 menyebut Jaya Utama Indo patas termahal di Pantura."
+    },
+    {
+      "po": "Tentrem",
+      "nama_layanan": "Tentrem Ekonomi AC Surabaya–Malang",
+      "kelas": "Ekonomi AC",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Malang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Sidoarjo",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Porong",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Pandaan",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Pasuruan",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Purwosari",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Pasuruan",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Lawang",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Malang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Singosari",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Malang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Terminal Arjosari",
+          "jenis": "TERMINAL",
+          "kota": "Kota Malang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "03:30",
+        "tiba": "",
+        "harga": 25000,
+        "sumber": "https://jadwalbis.com/jadwal/detail/446/bus--SURABAYA-MALANG"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/detail/446/bus--SURABAYA-MALANG",
+        "https://jatimtimes.com/baca/342034/20250721/121500/privacy",
+        "https://www.kompas.id/baca/nusantara/2021/11/10/bus-dan-kereta-jembatani-surabaya-malang-geliat-kota"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal, ulasan terbaru Jun 2026): dari 'Terminal Purabaya Surabaya - Jalur 9' ke 'Terminal Arjosari Malang', 'Lewat: WARU- GEDANGAN- SIDOARJO- TALANGANGIN- PORONG- APOLO- PANDAAN- SUWAYUWO- SUKOREJO- PURWOSARI- LAWANG- SINGOSARI'; titik di atas hanya kota/kecamatan utama dari daftar itu (jenis LAINNYA karena sumber tidak menyebut terminal; bus ekonomi bisa naik/turun di jalan). Jadwal '03.30 s/d 21.30 Siang Setiap 15 Menit, Malam Setiap 30 menit', tarif terjauh Rp25.000, bayar di bus. JatimTimes 21 Jul 2025 mencantumkan Tentrem di daftar ekonomi dan patas Terminal Arjosari. Apakah bus masuk Terminal Pandaan belum pasti (hanya disebut di komentar pengguna). Kota tiap titik [ASUMSI]."
+    },
+    {
+      "po": "Restu",
+      "nama_layanan": "Restu Patas Surabaya–Malang via Tol",
+      "kelas": "Patas",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Malang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Arjosari",
+          "jenis": "TERMINAL",
+          "kota": "Kota Malang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "",
+        "tiba": "",
+        "harga": null,
+        "sumber": ""
+      },
+      "sumber": [
+        "https://jatimtimes.com/baca/342034/20250721/121500/privacy",
+        "https://www.jawapos.com/wisata-dan-kuliner/2606090206/5-transportasi-surabaya-malang-selain-motor-yang-lebih-hemat-tarif-mulai-rp-12-ribuan",
+        "https://www.kompas.id/baca/nusantara/2021/11/10/bus-dan-kereta-jembatani-surabaya-malang-geliat-kota",
+        "https://www.detik.com/jatim/wisata/d-6369170/3-opsi-transportasi-umum-surabaya-malang"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JatimTimes 21 Jul 2025: patas Terminal Arjosari (Jalur 1) dilayani 'Hafana, Kalisari, Restu, Menggala, Dana, Dhasih, Laksana Anda, Haz, Tentrem', interval 10–20 menit selama 24 jam (arah Malang→Surabaya). JawaPos 9 Jun 2026 (patas umum, tidak menyebut PO): 'Terminal Purabaya (Bungurasih) menuju Terminal Arjosari Malang', lewat Tol Pandaan–Malang, ±2 jam, Rp40.000–70.000. Patas langsung tol tanpa singgah terminal antara, jadi hanya 2 titik. Bahwa Restu khusus memakai tol [ASUMSI] berdasarkan pernyataan umum tentang patas. Jam dan harga khusus Restu tidak ditemukan."
+    },
+    {
+      "po": "DAMRI",
+      "nama_layanan": "DAMRI Surabaya–Banyuwangi via Situbondo",
+      "kelas": "Bisnis AC",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Banyuwangi"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Bayuangga",
+          "jenis": "TERMINAL",
+          "kota": "Kota Probolinggo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Situbondo",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Situbondo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Sritanjung",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Banyuwangi",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Pool DAMRI Banyuwangi",
+          "jenis": "POOL",
+          "kota": "Kabupaten Banyuwangi",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "19:55",
+        "tiba": "",
+        "harga": 150000,
+        "sumber": "https://www.banyuwangibagus.com/2022/03/jadwal-dan-tarif-bus-damri-rute-banyuwangi-surabaya-pp.html"
+      },
+      "sumber": [
+        "https://www.banyuwangibagus.com/2022/03/jadwal-dan-tarif-bus-damri-rute-banyuwangi-surabaya-pp.html",
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-BANYUWANGI-SURABAYA"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Blog Banyuwangi Bagus Mar 2022 (arah Surabaya→Banyuwangi): 'Terminal Bungurasih jam 19.55 WIB ... Rp 150.000', 'Terminal Bayuangga Probolinggo jam 22.00 WIB ... Rp 100.000', 'Terminal Situbondo jam 23.35 WIB ... Rp 50.000' (tarif = dari titik itu sampai Banyuwangi). Arah sebaliknya berangkat 'Pool DAMRI Banyuwangi jam 07.45' lalu 'Terminal Sri Tanjung/Ketapang jam 09.30'; dua titik akhir arah Surabaya→Banyuwangi diambil dari urutan kebalikan ini [ASUMSI]. Pool DAMRI Banyuwangi: Jl. Jenderal Ahmad Yani no.49 (jadwalbis). Jadwalbis (tanpa tanggal): kelas 'Bisnis AC', 'Lewat KETAPANG- SITUBONDO', tarif terjauh Rp150K–195K. Data 2022 (masa PPKM, 1 unit Rabu–Minggu), bisa sudah berubah. Terminal Sritanjung = Terminal Sri Tanjung/Ketapang."
+    },
+    {
+      "po": "Akas Mila Sejahtera",
+      "nama_layanan": "AKAS IV Patas AC Surabaya–Banyuwangi via Situbondo",
+      "kelas": "Patas AC",
+      "relasi": {
+        "awal": "Surabaya",
+        "akhir": "Banyuwangi"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Purabaya",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sidoarjo",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Bayuangga",
+          "jenis": "TERMINAL",
+          "kota": "Kota Probolinggo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Situbondo",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Situbondo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Sritanjung",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Banyuwangi",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "03:55",
+        "tiba": "",
+        "harga": null,
+        "sumber": "https://www.jawapos.com/travelling/2606010102/7-bus-surabaya-banyuwangi-via-situbondo-yang-berangkat-setiap-hari-ada-sleeper-hingga-eksekutif"
+      },
+      "sumber": [
+        "https://www.jawapos.com/travelling/2606010102/7-bus-surabaya-banyuwangi-via-situbondo-yang-berangkat-setiap-hari-ada-sleeper-hingga-eksekutif",
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-BANYUWANGI-SURABAYA",
+        "https://www.kebanyuwangi.com/2017/01/informasi-perjalanan-bus-banyuwangi.html"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JawaPos 1 Jun 2026: PO AKAS Mila Sejahtera (AKAS IV), 'patas AC dan VIP', berangkat dari 'Terminal Bungurasih Surabaya' pukul 03.55, 07.30, 10.55, 14.30, 17.20, 21.30 WIB; jam tiba dan harga tidak disebut. Jadwalbis (arah Banyuwangi→Surabaya): AKAS IV 'Bisnis AC', 'Keberangkatan Terminal Ketapang', 'Lewat SITUBONDO- PROBOLINGGO', tarif terjauh Rp150K–195K. Blog kebanyuwangi 2017: 'Terminal Sritanjung : AKAS Jam 09.07'. Nama terminal di Probolinggo (Bayuangga) dan Situbondo tidak disebut khusus untuk AKAS; dipakai karena sumber menyebut bus lewat kota itu dan terminal utamanya [ASUMSI]. Terminal Sritanjung = Terminal Ketapang."
+    },
+    {
+      "po": "Sinar Jaya",
+      "nama_layanan": "Sinar Jaya Eksekutif Tanjung Priok–Yogyakarta (jalur selatan)",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Tanjung Priok",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Pluit",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Sampang",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Cilacap",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Buntu",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Banyumas",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Gombong",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Kebumen",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Kebumen",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Kebumen",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Purworejo",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Purworejo",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Wates",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Kulon Progo",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Terminal Jombor",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sleman",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "15:30",
+        "tiba": "",
+        "harga": 180000,
+        "sumber": "https://m.antaranews.com/amp/berita/4276903/daftar-harga-tiket-dan-rute-bus-sinar-jaya"
+      },
+      "sumber": [
+        "https://m.antaranews.com/amp/berita/4276903/daftar-harga-tiket-dan-rute-bus-sinar-jaya",
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-YOGYAKARTA"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Antara 21 Agt 2024: 'Jakarta (Terminal Tanjung Priok) ke Yogyakarta (Terminal Giwangan)', Excecutive Rp180.000, Excecutive Leg Rest Rp210.000. jadwalbis (tanpa tanggal) entri PO SINAR JAYA (Tanjung Priok), Eksekutif AC, berangkat 15.30, tarif terjauh Rp150K–195K, Lewat: 'PLUIT- SAMPANG- BUNTU- GOMBONG- KEBUMEN- PURWOREJO- WATES- YOGYAKARTA JOMBOR'. Jalur selatan (bukan via Semarang). Titik tengah adalah nama tempat dari daftar 'Lewat', bukan terminal; bus malam AKAP umumnya tidak masuk terminal di sepanjang jalan. Jombor ditaruh sebelum Giwangan mengikuti urutan jadwalbis lalu tujuan akhir Antara [ASUMSI]. Jam tiba tidak disebut. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Sinar Jaya",
+      "nama_layanan": "Sinar Jaya Eksekutif Lebak Bulus–Semarang Penggaron",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Semarang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Agen Sinar Jaya Lebak Bulus",
+          "jenis": "AGEN",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Kampung Rambutan",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Pulo Gebang",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 4,
+          "nama": "Bekasi",
+          "jenis": "LAINNYA",
+          "kota": "Kota Bekasi",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 5,
+          "nama": "Cibitung",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Bekasi",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 6,
+          "nama": "Terminal Mangkang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Taman Lele",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Krapyak",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Gayamsari",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Pedurungan",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 11,
+          "nama": "Terminal Penggaron",
+          "jenis": "TERMINAL",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "17:00",
+        "tiba": "",
+        "harga": 150000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-SEMARANG"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-SEMARANG",
+        "https://id.wikipedia.org/wiki/Terminal_Penggaron"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) entri SINAR JAYA (Lebak Bulus - Semarang Penggaron), Eksekutif AC, keberangkatan 'Agen Lebak Bulus Jakarta' 06.00 dan 17.00, tarif terjauh Rp150K–195K, Lewat (lengkap): Jakarta Kampung Rambutan, Jakarta Pulo Gebang, Bekasi, Cibitung, Semarang Mangkang, Taman Lele Semarang, Krapyak, Gayamsari, Pedurungan. Pembagian naik (Jakarta) dan turun (Semarang) [ASUMSI]. Titik di Semarang menunjukkan bus masuk dari barat (Mangkang) dan berakhir di timur (Penggaron). Harga = batas bawah tarif terjauh. Jam tiba tidak disebut. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Sari Indah",
+      "nama_layanan": "Sari Indah Eksekutif 2+2 Pulo Gebang–Mangkang",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Semarang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Pulo Gebang",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Mangkang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "",
+        "tiba": "",
+        "harga": 140000,
+        "sumber": "https://www.jawapos.com/travelling/2512030300/sedang-cari-tiket-murah-ini-7-bus-eksekutif-jakarta-semarang-terbaru-mulai-dari-rp-140-ribuan"
+      },
+      "sumber": [
+        "https://www.jawapos.com/travelling/2512030300/sedang-cari-tiket-murah-ini-7-bus-eksekutif-jakarta-semarang-terbaru-mulai-dari-rp-140-ribuan"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JawaPos 3 Des 2025: Sari Indah Eksekutif 2+2 Rp140.000, dari 'Terminal Pulo Gebang' ke 'Terminal Mangkang, Semarang bagian barat'; penumpang bisa turun di area 'Ngaliyan, Mangkang, atau Kendal'. Titik singgah di antara dan jam tidak disebut. Artikel yang sama: Haryanto Pulo Gebang → Terminal Ungaran Rp250.000, Garuda Mas Pulo Gebang → Pool Garuda Mas Semarang Rp280.000."
+    },
+    {
+      "po": "Pahala Kencana",
+      "nama_layanan": "Pahala Kencana Executive Pulo Gebang–Malang via Pantura",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Malang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Pulo Gebang",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Cirebon",
+          "jenis": "LAINNYA",
+          "kota": "Kota Cirebon",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Tegal",
+          "jenis": "LAINNYA",
+          "kota": "Kota Tegal",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Semarang",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Tuban",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Tuban",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Surabaya",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surabaya",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Terminal Arjosari",
+          "jenis": "TERMINAL",
+          "kota": "Kota Malang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "13:00",
+        "tiba": "09:25",
+        "harga": 310000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-MALANG"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-MALANG",
+        "https://id.wikipedia.org/wiki/Terminal_Arjosari"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) entri PAHALA KENCANA (TPB - Malang), Executive (HINO RK 8JN R260), Term. Pulogebang 13.00, tiba 09.25 (+1 hari), 20 jam 45 menit, tarif terjauh Rp310K–403K, Lewat: 'JKT-CRB-TGL-SMG-TBN-SBY-MLG' (singkatan kota; terminal persinggahan tidak disebut). PK juga berangkat dari Kampung Rambutan, Kalideres, Pondok Pinang, Daan Mogot dengan lewat yang sama. Terminal Arjosari: Wikipedia Terminal Arjosari (Lintas AKAP) mencantumkan PO Pahala Kencana dengan tujuan termasuk Jakarta [ASUMSI bahwa 'MLG' = Arjosari]. Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Gunung Harta",
+      "nama_layanan": "Gunung Harta Eksekutif Pasar Minggu–Malang via Pantura",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Malang"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Pasar Minggu",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Semarang",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Demak",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Demak",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Lasem",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Rembang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Lamongan",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Lamongan",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Surabaya",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surabaya",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Terminal Arjosari",
+          "jenis": "TERMINAL",
+          "kota": "Kota Malang",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "13:00",
+        "tiba": "",
+        "harga": 310000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-MALANG"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-MALANG",
+        "https://id.wikipedia.org/wiki/Terminal_Arjosari",
+        "https://mojok.co/terminal/6-rekomendasi-po-bus-malang-jakarta/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) entri GUNUNG HARTA (Pasar Minggu - Malang), Eksekutif AC, keberangkatan 'Terminal' (nama tidak lengkap) 13.00 WIB, tarif terjauh Rp310K–403K, Lewat: 'SEMARANG- DEMAK- LASEM- LAMONGAN- SURABAYA'. Wikipedia Terminal Arjosari: 'PO Gunung Harta Transport Solutions: Malang - Surabaya - Jakarta - Bogor/Tangerang, Bandung'. Mojok 9 Agt 2024: tiket GHTS Malang–Jakarta 'mulai 400 ribuan'. Nama titik Jakarta ditulis 'Pasar Minggu' karena sumber tidak menyebut nama terminal/agen lengkap. Ini bus eksekutif reguler (kursi), bukan sleeper. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Budiman",
+      "nama_layanan": "Budiman Bisnis AC Cimahi/Bandung–Yogyakarta (jalur selatan)",
+      "kelas": "Bisnis AC",
+      "relasi": {
+        "awal": "Bandung",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Mall Cimahi",
+          "jenis": "LAINNYA",
+          "kota": "Kota Cimahi",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Leuwipanjang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Bandung",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Cibiru",
+          "jenis": "LAINNYA",
+          "kota": "Kota Bandung",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 4,
+          "nama": "Cileunyi",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Bandung",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 5,
+          "nama": "Tasikmalaya",
+          "jenis": "LAINNYA",
+          "kota": "Kota Tasikmalaya",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Ciamis",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Ciamis",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Banjar Patroman",
+          "jenis": "LAINNYA",
+          "kota": "Kota Banjar",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Wanareja",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Cilacap",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Majenang",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Cilacap",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Karang Pucung",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Cilacap",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 11,
+          "nama": "Kebumen",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Kebumen",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 12,
+          "nama": "Purworejo",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Purworejo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 13,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "15:30",
+        "tiba": "",
+        "harga": 125000,
+        "sumber": "https://m.jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-BANDUNG-YOGYAKARTA"
+      },
+      "sumber": [
+        "https://m.jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-BANDUNG-YOGYAKARTA",
+        "https://id.wikipedia.org/wiki/Terminal_Leuwipanjang"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis entri BUDIMAN (data 2023-04-18), Bisnis AC 2-2, naik di 'Cimahi Mall (Parkiran Mall Cimahi)' 15.00 dan Cicaheum 15.30, Rp125.000, Lewat: 'Bandung Cicaheum- Cibiru- Cileunyi- Tasikmalaya- Ciamis- Banjar Patroman- Wanareja- Majenang- Karang Pucung- Kebumen- Purworejo- Yogyakarta Giwangan- Wonosari- Pracimantoro'. Trayek asli berlanjut ke Wonosari dan Pracimantoro; dipotong di Giwangan untuk relasi ini. Entri Budiman lain (2022-01-11): Cicaheum 06.30 & 18.30, Rp240.000, lewat 'Tasikmalaya- Gombong- Kebumen- Kutoarjo- Purworejo- Bantul'. Wikipedia Cicaheum menautkan Tasikmalaya ke Terminal Indihiang, tetapi apakah Budiman masuk terminal itu tidak disebut. Data 2023, bisa sudah berubah. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]. PERHATIAN: Wikipedia Terminal Leuwipanjang menyebut 'Sejak 26 Juni 2026, Terminal Leuwipanjang resmi melayani bus antarkota untuk perjalanan dari/ke arah timur' karena Terminal Cicaheum dialihfungsikan menjadi depo BRT. Titik Terminal Cicaheum kemungkinan sudah tidak berlaku; belum diganti karena sumber tidak menyebut PO ini secara khusus. [PERBAIKAN SPEC §4.1, 7 Des 2026] Terminal Cicaheum diganti Terminal Leuwipanjang: bus antarkota arah timur pindah ke Leuwipanjang sejak 26 Juni 2026 (https://id.wikipedia.org/wiki/Terminal_Leuwipanjang)."
+    },
+    {
+      "po": "Sugeng Rahayu",
+      "nama_layanan": "Sugeng Rahayu Cepat Patas AC Bandung–Yogyakarta (bagian trayek Bandung–Surabaya)",
+      "kelas": "Patas AC",
+      "relasi": {
+        "awal": "Bandung",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Leuwipanjang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Bandung",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Cileunyi",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Bandung",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Nagreg",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Bandung",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Malangbong",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Garut",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Tasikmalaya",
+          "jenis": "LAINNYA",
+          "kota": "Kota Tasikmalaya",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Ciamis",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Ciamis",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Banjar Patroman",
+          "jenis": "LAINNYA",
+          "kota": "Kota Banjar",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Karang Pucung",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Cilacap",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Buntu",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Banyumas",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Gombong",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Kebumen",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 11,
+          "nama": "Purworejo",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Purworejo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 12,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": true,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "05:00",
+        "tiba": "",
+        "harga": 180000,
+        "sumber": "https://m.jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-BANDUNG-YOGYAKARTA"
+      },
+      "sumber": [
+        "https://m.jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-BANDUNG-YOGYAKARTA",
+        "https://id.wikipedia.org/wiki/Terminal_Kertonegoro",
+        "https://id.wikipedia.org/wiki/Terminal_Leuwipanjang"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis entri SUGENG RAHAYU CEPAT (data 2024-05-07), Patas AC, trayek 'BANDUNG CICAHEUM - SURABAYA', dari Terminal Cicaheum 05.00, 06.30, 08.30, 10.30, 11.30, 13.30, 16.00, 17.30, 19.00, 20.30, 22.00; 'Tarif yogyakarta giwangan-bandung cicaheum PP Rp 180K', tarif terjauh Rp300K–390K. Lewat lengkap: Cileunyi, Nagreg, Malangbong, Tasikmalaya, Ciamis, Banjar Patroman, Karang Pucung, Buntu, Gombong, Purworejo, Yogyakarta Giwangan, Klaten, Kartasura, Solo, Sragen, Gendingan, Ngawi, Madiun, Caruban, Nganjuk, Kertosono, Jombang, Mojokerto. Di sini dipotong sampai Giwangan; Giwangan bisa naik dan turun karena bus berlanjut ke Surabaya. Wikipedia Terminal Kertonegoro (Patas, Sugeng Rahayu): 'Surabaya–Ngawi–Yogyakarta–Purwokerto / Cilacap–Tasikmalaya–Bandung'. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]. PERHATIAN: Wikipedia Terminal Leuwipanjang menyebut 'Sejak 26 Juni 2026, Terminal Leuwipanjang resmi melayani bus antarkota untuk perjalanan dari/ke arah timur' karena Terminal Cicaheum dialihfungsikan menjadi depo BRT. Titik Terminal Cicaheum kemungkinan sudah tidak berlaku; belum diganti karena sumber tidak menyebut PO ini secara khusus. [PERBAIKAN SPEC §4.1, 7 Des 2026] Terminal Cicaheum diganti Terminal Leuwipanjang: bus antarkota arah timur pindah ke Leuwipanjang sejak 26 Juni 2026 (https://id.wikipedia.org/wiki/Terminal_Leuwipanjang)."
+    },
+    {
+      "po": "Nusantara",
+      "nama_layanan": "Nusantara Patas AC Semarang Sukun–Yogyakarta",
+      "kelas": "Patas AC",
+      "relasi": {
+        "awal": "Semarang",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Agen Nusantara Sukun",
+          "jenis": "AGEN",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Ungaran",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Bawen",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Ambarawa",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Terminal Tidar",
+          "jenis": "TERMINAL",
+          "kota": "Kota Magelang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Sleman",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sleman",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Terminal Jombor",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Sleman",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "06:15",
+        "tiba": "",
+        "harga": 45000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-YOGYAKARTA"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-YOGYAKARTA",
+        "https://id.wikipedia.org/wiki/Terminal_Tidar"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) entri NUSANTARA (SEMARANG SUKUN - YOGYAKARTA GIWANGAN), Patas AC, keberangkatan '- Agen Sukun Jl. Setia Budi', 06.15 s/d 17.15 setiap 30–60 menit, tarif terjauh Rp45K–65K, Lewat: 'UNGARAN- BAWEN- AMBARAWA- MAGELANG- SLEMAN- YOGYAKARTA JOMBOR'. Magelang = Terminal Tidar karena Wikipedia Terminal Tidar (Kelas Non Ekonomi) mencantumkan 'Semarang - Magelang - Yogyakarta: Nusantara, Ramayana'. Giwangan sebagai titik akhir dari judul entri. Ramayana Patas punya trayek serupa (Terminal Sukun 06.00–17.00 tiap 30 menit, Rp45K–58K, lewat Bawen- Magelang- Yogyakarta Jombor). Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Sumber Waras",
+      "nama_layanan": "Sumber Waras Ekonomi Semarang–Yogyakarta via Magelang",
+      "kelas": "Ekonomi",
+      "relasi": {
+        "awal": "Semarang",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Penggaron",
+          "jenis": "TERMINAL",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Bawen",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Tidar",
+          "jenis": "TERMINAL",
+          "kota": "Kota Magelang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "",
+        "tiba": "",
+        "harga": null,
+        "sumber": ""
+      },
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Terminal_Penggaron",
+        "https://id.wikipedia.org/wiki/Terminal_Mangkang",
+        "https://id.wikipedia.org/wiki/Terminal_Tidar"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Wikipedia Terminal Penggaron (Rute AKAP, Kota Yogyakarta): 'Semarang — Terminal Bawen — Terminal Tidar (Magelang) — Terminal Giwangan (Yogyakarta)', operator Matrix, Sumber Waras, Tri Sakti, Maju Lancar, Mustika. Wikipedia Terminal Mangkang mencantumkan operator yang sama untuk 'Semarang — Magelang (Terminal Tidar) — Yogyakarta (Terminal Giwangan)', jadi bus juga bisa berangkat dari Mangkang. Kelas ekonomi dari Wikipedia Terminal Tidar (Kelas Ekonomi): 'Magelang - Muntilan - Yogyakarta: Matrix, Ramayana, Sumber Waras, Tri Sakti'; Muntilan dilewati tetapi nama terminalnya tidak disebut. Jam dan harga tidak ditemukan. Tanggal revisi Wikipedia tidak diketahui."
+    },
+    {
+      "po": "Primajasa",
+      "nama_layanan": "Primajasa Eksekutif Kalideres–Leuwipanjang",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Bandung"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Kalideres",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Tangerang",
+          "jenis": "LAINNYA",
+          "kota": "Kota Tangerang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Kebon Jeruk",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 4,
+          "nama": "Slipi",
+          "jenis": "LAINNYA",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 5,
+          "nama": "Terminal Leuwipanjang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Bandung",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "05:00",
+        "tiba": "",
+        "harga": 75000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-BANDUNG"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-BANDUNG",
+        "https://id.wikipedia.org/wiki/Terminal_Leuwipanjang"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (entri tanpa tanggal; artikel blog yang disematkan bertanggal 10 Jun 2015) PO PRIMAJASA 'JAKARTA KALI DERES - BANDUNG LEUWI PANJANG', Eksekutif AC 2-2, dari Terminal Kalideres '05.00 s/d 21.00 setiap 1 jam', tarif terjauh Rp75K–97K, Lewat: 'TANGERANG - KEBON JERUK- SLIPI'. Primajasa juga berangkat dari Tanjung Priok, Pool Ciputat (Lebak Bulus), dan Pool Cililitan ke Leuwipanjang. Data lama, perlu dicek. Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "MGI",
+      "nama_layanan": "MGI Bisnis AC Kampung Rambutan–Leuwipanjang via Tol Cipularang",
+      "kelas": "Bisnis AC",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Bandung"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Kampung Rambutan",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Terminal Leuwipanjang",
+          "jenis": "TERMINAL",
+          "kota": "Kota Bandung",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "04:00",
+        "tiba": "",
+        "harga": 90000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-BANDUNG"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-BANDUNG"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) PO MGI 'JAKARTA KAMPUNG RAMBUTAN - BANDUNG LEUWI PANJANG', Bisnis AC 2-2, '04.00 s.d 16.00 setiap 1 atau 2 jam', tarif terjauh Rp90K–117K (ada 'Tarif Masa Corona/PSBB' 180K, jadi data sebagian dari 2020), Lewat: 'TOL CIPULARANG' (jalan tol, bukan titik singgah), bayar di bus. Harga = batas bawah tarif terjauh."
+    },
+    {
+      "po": "Sinar Jaya",
+      "nama_layanan": "Sinar Jaya Eksekutif Tanjung Priok–Solo (trayek Tanjung Priok–Matesih)",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Solo"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Tanjung Priok",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Semarang",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Banyumanik",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Ungaran",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Bawen",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Salatiga",
+          "jenis": "LAINNYA",
+          "kota": "Kota Salatiga",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Tingkir",
+          "jenis": "LAINNYA",
+          "kota": "Kota Salatiga",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Boyolali",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Boyolali",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Kartasura",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sukoharjo",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Solo",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "16:30",
+        "tiba": "",
+        "harga": 140000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-SOLO"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-SOLO",
+        "https://m.antaranews.com/amp/berita/4276903/daftar-harga-tiket-dan-rute-bus-sinar-jaya"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) PO SINAR JAYA 'JAKARTA TANJUNG PRIOK - MATESIH', Eksekutif AC 2-2, 16.30, tarif terjauh Rp140K–180K, Lewat: 'SEMARANG- BANYUMANIK- UNGARAN- BAWEN- SALATIGA- TINGKIR- BOYOLALI- KARTOSURO- SOLO- PALUR- KARANGANYAR- KARANG PANDAN'; dipotong di Solo untuk relasi ini. Sumber tulis 'Kartosuro', distandarkan jadi 'Kartasura'. Titik Solo tidak disebut terminalnya (bukan pasti Tirtonadi). Antara 21 Agt 2024: Sinar Jaya Kampung Rambutan ke 'Solo (Terminal Katasura)', Excecutive Leg Rest Rp225.000. Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Haryanto",
+      "nama_layanan": "Haryanto Eksekutif Tanjung Priok–Solo (trayek Tanjung Priok–Purwantoro)",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Jakarta",
+        "akhir": "Solo"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Tanjung Priok",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Sumber Arta",
+          "jenis": "LAINNYA",
+          "kota": "Kota Bekasi",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Pulo Gebang",
+          "jenis": "TERMINAL",
+          "kota": "DKI Jakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 4,
+          "nama": "Bekasi Timur",
+          "jenis": "LAINNYA",
+          "kota": "Kota Bekasi",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 5,
+          "nama": "Karawang Barat",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Karawang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 6,
+          "nama": "Semarang",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Banyumanik",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Ungaran",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Bawen",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Semarang",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Salatiga",
+          "jenis": "LAINNYA",
+          "kota": "Kota Salatiga",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 11,
+          "nama": "Boyolali",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Boyolali",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 12,
+          "nama": "Kartasura",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Sukoharjo",
+          "naik": false,
+          "turun": true
+        },
+        {
+          "urutan": 13,
+          "nama": "Solo",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "06:30",
+        "tiba": "",
+        "harga": 200000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-SOLO"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-JAKARTA-SOLO",
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-SOLO"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) PO HARYANTO 'JAKARTA TANJUNG PRIOK - PURWANTORO', Eksekutif AC 2-2, dari Tanjung Priok 06.30 dan 'Jakarta' 07.30, tarif terjauh Rp200K–260K, Lewat: 'SUMBER ARTA- JAKARTA PULO GEBANG- BEKASI TIMUR- KARAWANG BARAT- SEMARANG- BANYUMANIK- UNGARAN- BAWEN- SALATIGA- BOYOLALI- KARTASURA- SOLO- SUKOHARJO- KRISAK- NGADIREJO- SIDOHARJO- JATISRONO- SLOGOHIMO'; dipotong di Solo. Bus pagi (berbeda dengan bus malam Sinar Jaya). Pembagian naik (Jakarta/Bekasi/Karawang) dan turun (Semarang ke timur) [ASUMSI]. Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Handoyo",
+      "nama_layanan": "Handoyo Patas AC Malang–Yogyakarta (trayek Malang–Banjarnegara)",
+      "kelas": "Patas AC",
+      "relasi": {
+        "awal": "Malang",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Arjosari",
+          "jenis": "TERMINAL",
+          "kota": "Kota Malang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Mojosari",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Mojokerto",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Jombang",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Jombang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Nganjuk",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Nganjuk",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Karangjati",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Ngawi",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Solo",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surakarta",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": true,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "19:00",
+        "tiba": "",
+        "harga": 125000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-MALANG-YOGYAKARTA"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-MALANG-YOGYAKARTA",
+        "https://id.wikipedia.org/wiki/Terminal_Arjosari"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) HANDOYO 'MALANG - BANJAR NEGARA', Patas AC, dari 'Terminal arjosari Malang' 19.00, 'Tarif Malang-Yogyakarta Giwangan PP Rp 125K', tarif terjauh Rp150K–195K, Lewat: 'MOJOSARI- JOMBANG- NGANJUK- KARANGJATI- SOLO- YOGYAKARTA GIWANGAN- MAGELANG- TEMANGGUNG- WONOSOBO- SAWANGAN WONOSOBO'; dipotong di Giwangan (bus lanjut, jadi Giwangan bisa naik/turun). Wikipedia Terminal Arjosari (Lintas AKAP) mencantumkan PO Handoyo tetapi daftar tujuannya tidak menyebut Yogyakarta. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Safari Dharma Raya",
+      "nama_layanan": "Safari Dharma Raya Eksekutif Malang–Yogyakarta via Blitar",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Malang",
+        "akhir": "Yogyakarta"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Arjosari",
+          "jenis": "TERMINAL",
+          "kota": "Kota Malang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Blitar",
+          "jenis": "LAINNYA",
+          "kota": "Kota Blitar",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Solo",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surakarta",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "19:30",
+        "tiba": "",
+        "harga": 180000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-MALANG-YOGYAKARTA"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-MALANG-YOGYAKARTA",
+        "https://id.wikipedia.org/wiki/Terminal_Arjosari"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) SAFARI DHARMA RAYA 'MALANG - YOGYAKARTA GIWANGAN', Eksekutif AC 2-2, dari Terminal Arjosari 19.30, tarif terjauh Rp180K–234K, Lewat: 'BLITAR- SOLO'. Wikipedia Terminal Arjosari (Lintas AKAP): 'PO Safari Dharma Raya: Malang, Solo, Yogyakarta, Magelang'. Jalur selatan via Blitar, berbeda dengan Handoyo yang lewat Jombang–Nganjuk. Handoyo dan Zena (Eksekutif, 19.30/20.00) juga punya lewat 'BLITAR- SOLO- YOGYAKARTA GIWANGAN'. Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Royal Safari",
+      "nama_layanan": "Royal Safari Patas AC Semarang Penggaron–Solo",
+      "kelas": "Patas AC",
+      "relasi": {
+        "awal": "Semarang",
+        "akhir": "Solo"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Penggaron",
+          "jenis": "TERMINAL",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Sukun",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Bawen",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Semarang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Salatiga",
+          "jenis": "LAINNYA",
+          "kota": "Kota Salatiga",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Terminal Tirtonadi",
+          "jenis": "TERMINAL",
+          "kota": "Kota Surakarta",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "04:00",
+        "tiba": "",
+        "harga": 40000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-SOLO"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-SOLO",
+        "https://id.wikipedia.org/wiki/Terminal_Penggaron"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) ROYAL SAFARI 'SEMARANG PENGGARON - SOLO', Patas AC, dari Terminal Penggaron '04.00 s.d 17.00', tarif terjauh Rp40K–52K, Lewat: 'SEMARANG SUKUN'. Wikipedia Terminal Penggaron (AKDP, Kota Surakarta): 'Semarang — Bawen (Terminal Bawen) — Salatiga — Solo (Terminal Tirtonadi)', operator Safari, Taruna, Royal Safari, Mulyo Indah, Raya. Urutan: Penggaron dan Sukun dari jadwalbis, lalu Bawen–Salatiga–Tirtonadi dari Wikipedia. Sukun = titik naik informal di Jl. Setia Budi (disebut 'terminal bayangan' di jadwalbis). Harga = batas bawah tarif terjauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Sugeng Rahayu",
+      "nama_layanan": "Sumber Selamat (Sugeng Rahayu) Ekonomi AC Semarang–Solo (trayek Semarang–Surabaya)",
+      "kelas": "Ekonomi AC",
+      "relasi": {
+        "awal": "Semarang",
+        "akhir": "Solo"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Sukun",
+          "jenis": "LAINNYA",
+          "kota": "Kota Semarang",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Salatiga",
+          "jenis": "LAINNYA",
+          "kota": "Kota Salatiga",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Tirtonadi",
+          "jenis": "TERMINAL",
+          "kota": "Kota Surakarta",
+          "naik": true,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "01:25",
+        "tiba": "",
+        "harga": 35000,
+        "sumber": "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-SOLO"
+      },
+      "sumber": [
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-SEMARANG-SOLO",
+        "https://id.wikipedia.org/wiki/Terminal_Mangkang",
+        "https://id.wikipedia.org/wiki/Terminal_Tirtonadi"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "jadwalbis (tanpa tanggal) SUGENG RAHAYU SUMBER SELAMET 'SEMARANG - SURABAYA', Ekonomi AC 3-2, dari 'Terminal Terboyo Semarang' dan 'Terminal Sukun Semarang', '01.25 s.d 23.25' tiap 30–60 menit, 'Tarif solo-semarang PP Rp 35K', tarif terjauh Rp112K–145K, Lewat: 'SALATIGA- SOLO- SRAGEN- NGAWI- NGANJUK- KERTOSONO- JOMBANG- MOJOKERTO'; dipotong di Solo (bus lanjut ke Surabaya, jadi Tirtonadi bisa naik/turun). Terboyo tidak dipakai karena sudah ditutup sejak 2018 (lihat layanan Jaya Utama). Solo = Terminal Tirtonadi: Wikipedia Terminal Mangkang (AKAP) 'Semarang — Surakarta (Terminal Tirtonadi) — Surabaya (Terminal Purabaya)': Sugeng Rahayu, Eka; Wikipedia Terminal Tirtonadi Jalur 1: 'Solo - Ngawi - Surabaya: ... Sugeng Rahayu, Sumber Selamat'. Wikipedia menyebut Mangkang sebagai titik Semarang, jadwalbis menyebut Sukun. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    },
+    {
+      "po": "Mila Sejahtera",
+      "nama_layanan": "Mila Ekonomi AC Yogyakarta–Banyuwangi via Jember",
+      "kelas": "Ekonomi AC",
+      "relasi": {
+        "awal": "Yogyakarta",
+        "akhir": "Banyuwangi"
+      },
+      "titik": [
+        {
+          "urutan": 1,
+          "nama": "Terminal Giwangan",
+          "jenis": "TERMINAL",
+          "kota": "Kota Yogyakarta",
+          "naik": true,
+          "turun": false
+        },
+        {
+          "urutan": 2,
+          "nama": "Solo",
+          "jenis": "LAINNYA",
+          "kota": "Kota Surakarta",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 3,
+          "nama": "Terminal Kertonegoro",
+          "jenis": "TERMINAL",
+          "kota": "Kabupaten Ngawi",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 4,
+          "nama": "Madiun",
+          "jenis": "LAINNYA",
+          "kota": "Kota Madiun",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 5,
+          "nama": "Nganjuk",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Nganjuk",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 6,
+          "nama": "Probolinggo",
+          "jenis": "LAINNYA",
+          "kota": "Kota Probolinggo",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 7,
+          "nama": "Wonorejo",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Lumajang",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 8,
+          "nama": "Jember",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Jember",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 9,
+          "nama": "Jajag",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Banyuwangi",
+          "naik": true,
+          "turun": true
+        },
+        {
+          "urutan": 10,
+          "nama": "Banyuwangi",
+          "jenis": "LAINNYA",
+          "kota": "Kabupaten Banyuwangi",
+          "naik": false,
+          "turun": true
+        }
+      ],
+      "contoh_jadwal": {
+        "berangkat": "11:30",
+        "tiba": "",
+        "harga": 200000,
+        "sumber": "https://www.jawapos.com/berita-daerah/2404250002/bus-mila-ekonomi-ac-rute-banyuwangi-jogjakarta-sediakan-tujuh-kali-jadwal-keberangkatan-tarif-terjangkau"
+      },
+      "sumber": [
+        "https://www.jawapos.com/berita-daerah/2404250002/bus-mila-ekonomi-ac-rute-banyuwangi-jogjakarta-sediakan-tujuh-kali-jadwal-keberangkatan-tarif-terjangkau",
+        "https://jadwalbis.com/jadwal/hasilPencarianJadwalBis/jadwal-bis-YOGYAKARTA-BANYUWANGI",
+        "https://id.wikipedia.org/wiki/Terminal_Kertonegoro"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "JawaPos 25 Apr 2024 (dari Instagram @akasmilasejahtera_official): Bus Mila Ekonomi AC (manajemen Akas Mila Sejahtera), Banyuwangi–Jogja 'melalui Jember menuju Solo dan Yogyakarta via Mojosari atau tol Trans Jawa', ±600 km, 'sekitar Rp 200 ribu', 7 keberangkatan. Jam berangkat arah ke Banyuwangi: Jogja 11.30–19.00, Solo 14.00–21.30, Ngawi 16.45–22.30, Madiun 17.30–22.45, Nganjuk 18.00–23.15 (label di artikel tertukar). Arah sebaliknya: Banyuwangi, Jajag, Jember, Wonorejo, 'Purbolinggo'; urutan Probolinggo→Wonorejo→Jember→Jajag diambil dari kebalikannya. Jadwalbis: MILA SEJAHTERA 'YOGYAKARTA GIWANGAN - BANYUWANGI', Ekonomi AC 3-2, 10.30–19.00, tarif terjauh Rp105K–125K, Lewat 'SOLO- PROBOLINGGO- JEMBER'. Wikipedia Terminal Kertonegoro (Ekonomi AC): 'Banyuwangi–Jember–Probolinggo–Ngawi–Yogyakarta: Akas Asri & Mila Sejahtera'. Antara Nganjuk dan Probolinggo lewat Mojosari atau tol (tidak dimasukkan). Terminal di Solo, Madiun, Jember, dan Banyuwangi tidak disebut. Wonorejo di Kabupaten Lumajang [ASUMSI]. Harga JawaPos (Rp200 ribu) dan jadwalbis (Rp105K–125K) berbeda jauh. Kota/kabupaten untuk titik LAINNYA ditentukan peneliti [ASUMSI]."
+    }
+  ]
+}

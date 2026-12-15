@@ -1,0 +1,223 @@
+{
+  "keterangan": "Durasi relasi penuh (menit) untuk KA tanpa entri jadwal-contoh dan layanan bus tanpa jam tiba (SPEC §4.5, KEPUTUSAN #10 P3). Berlaku untuk kedua arah. Entri tanpa sumber URL ditandai 'perkiraan' di catatan. Diriset 7–8 Des 2026.",
+  "kereta": [
+    {
+      "ka": "Pasundan",
+      "durasiMenit": 824,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Pasundan",
+      "catatan": "13 jam 44 menit, relasi Kiaracondong–Surabaya Gubeng. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Anggrek",
+      "durasiMenit": 465,
+      "sumber": "https://en.wikipedia.org/wiki/Anggrek_(train)",
+      "catatan": "7 jam 45 menit; tabel en.wikipedia (jadwal per 1 Feb 2025): KA 2 Gambir 08.20 → Surabaya Pasarturi 16.05. Nama Argo Bromo Anggrek menjadi Anggrek sejak 9 Mei 2026; jadwal bisa sudah berubah."
+    },
+    {
+      "ka": "Sancaka",
+      "durasiMenit": 240,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Sancaka",
+      "catatan": "4 jam, relasi Yogyakarta–Surabaya Gubeng. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Probowangi",
+      "durasiMenit": 402,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Probowangi",
+      "catatan": "6 jam 42 menit, relasi Surabaya Gubeng–Ketapang. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Taksaka",
+      "durasiMenit": 368,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Taksaka",
+      "catatan": "6 jam 8 menit, relasi Yogyakarta–Gambir. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Argo Lawu",
+      "durasiMenit": 415,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Argo_Lawu",
+      "catatan": "6 jam 55 menit, relasi Solo Balapan–Gambir. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Parahyangan",
+      "durasiMenit": 179,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Parahyangan",
+      "catatan": "2 jam 59 menit, relasi Bandung–Gambir. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Gajayana",
+      "durasiMenit": 733,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Gajayana",
+      "catatan": "12 jam 13 menit, relasi Malang–Gambir. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Muria",
+      "durasiMenit": 314,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Muria",
+      "catatan": "5 jam 14 menit, relasi Semarang Tawang–Gambir. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Lodaya",
+      "durasiMenit": 477,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Lodaya",
+      "catatan": "7 jam 57 menit (en.wikipedia: 8 jam), relasi Solo Balapan–Bandung. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    },
+    {
+      "ka": "Sri Tanjung",
+      "durasiMenit": 759,
+      "sumber": "https://id.wikipedia.org/wiki/Kereta_api_Sri_Tanjung",
+      "catatan": "12 jam 39 menit, relasi Lempuyangan–Ketapang. Gapeka 2025, infobox id.wikipedia (waktu tempuh rerata), diakses 7–8 Des 2026."
+    }
+  ],
+  "bus": [
+    {
+      "nama_layanan": "The Suites Class",
+      "durasiMenit": 665,
+      "sumber": null,
+      "catatan": "perkiraan: setara Gunung Harta Sleeper Surabaya–Jakarta di data rute (16.00 → 03.05, 11 jam 5 menit, lewat tol Trans Jawa); jam tiba Mutiara Express tidak disebut sumber."
+    },
+    {
+      "nama_layanan": "Agra Mas Sleeper",
+      "durasiMenit": 690,
+      "sumber": null,
+      "catatan": "perkiraan: setara Gunung Harta Sleeper Surabaya–Jakarta (11 jam 5 menit) ditambah ±25 menit untuk tiga titik turun di Jakarta Timur."
+    },
+    {
+      "nama_layanan": "Eka Patas (Cepat) Surabaya–Yogyakarta",
+      "durasiMenit": 360,
+      "sumber": "https://mojok.co/liputan/ragam/bus-eka-surabaya-jogja-lahir-untuk-menebus-dosa/",
+      "catatan": "Mojok 2024: Eka Full Tol Surabaya 13.00 → Jogja 19.00 (6 jam). Titik awal Garasi Sidoarjo dianggap sama dengan Surabaya."
+    },
+    {
+      "nama_layanan": "Jaya Utama Patas Surabaya–Semarang via Pantura",
+      "durasiMenit": 480,
+      "sumber": null,
+      "catatan": "perkiraan: ±330 km lewat jalan Pantura (tanpa tol) dengan rata-rata ±40 km/jam termasuk singgah; jam tiba tidak disebut sumber."
+    },
+    {
+      "nama_layanan": "Tentrem Ekonomi AC Surabaya–Malang",
+      "durasiMenit": 180,
+      "sumber": null,
+      "catatan": "perkiraan: ekonomi lewat jalan arteri dengan 8 titik singgah; patas lewat tol ±2 jam (JawaPos 9 Jun 2026), ekonomi ditambah ±1 jam."
+    },
+    {
+      "nama_layanan": "Restu Patas Surabaya–Malang via Tol",
+      "durasiMenit": 120,
+      "sumber": "https://www.jawapos.com/wisata-dan-kuliner/2606090206/5-transportasi-surabaya-malang-selain-motor-yang-lebih-hemat-tarif-mulai-rp-12-ribuan",
+      "catatan": "JawaPos 9 Jun 2026: patas Terminal Purabaya → Terminal Arjosari lewat Tol Pandaan–Malang ±2 jam (tidak menyebut PO)."
+    },
+    {
+      "nama_layanan": "DAMRI Surabaya–Banyuwangi via Situbondo",
+      "durasiMenit": 375,
+      "sumber": "https://www.banyuwangibagus.com/2022/03/jadwal-dan-tarif-bus-damri-rute-banyuwangi-surabaya-pp.html",
+      "catatan": "Sebagian perkiraan: blog Banyuwangi Bagus (Mar 2022) memberi Bungurasih 19.55 dan Terminal Situbondo 23.35 (3 jam 40 menit); Situbondo → Banyuwangi (±95 km) diperkirakan ±2 jam 35 menit."
+    },
+    {
+      "nama_layanan": "AKAS IV Patas AC Surabaya–Banyuwangi via Situbondo",
+      "durasiMenit": 375,
+      "sumber": null,
+      "catatan": "perkiraan: rute dan titik sama dengan DAMRI Surabaya–Banyuwangi via Situbondo (6 jam 15 menit). Omio mencantumkan ±13 jam 15 menit, dianggap tidak wajar untuk ±290 km."
+    },
+    {
+      "nama_layanan": "Sinar Jaya Eksekutif Tanjung Priok–Yogyakarta (jalur selatan)",
+      "durasiMenit": 690,
+      "sumber": null,
+      "catatan": "perkiraan: redBus mencantumkan Sinar Jaya Jakarta–Yogyakarta 8 jam 35 menit untuk layanan lewat tol; layanan ini lewat jalur selatan (Buntu, Gombong, Kebumen, Purworejo) tanpa tol, jadi ditambah ±3 jam."
+    },
+    {
+      "nama_layanan": "Sinar Jaya Eksekutif Lebak Bulus–Semarang Penggaron",
+      "durasiMenit": 480,
+      "sumber": null,
+      "catatan": "perkiraan: ±450 km lewat tol Trans Jawa ditambah titik jemput di Jakarta dan Bekasi; jam tiba tidak disebut sumber."
+    },
+    {
+      "nama_layanan": "Sari Indah Eksekutif 2+2 Pulo Gebang–Mangkang",
+      "durasiMenit": 420,
+      "sumber": null,
+      "catatan": "perkiraan: ±420 km lewat tol Trans Jawa langsung (tanpa titik singgah); jam tiba tidak disebut sumber."
+    },
+    {
+      "nama_layanan": "Gunung Harta Eksekutif Pasar Minggu–Malang via Pantura",
+      "durasiMenit": 1225,
+      "sumber": null,
+      "catatan": "perkiraan: setara Pahala Kencana Executive Pulo Gebang–Malang via Pantura di data rute (13.00 → 09.25 keesokan hari, 20 jam 25 menit)."
+    },
+    {
+      "nama_layanan": "Budiman Bisnis AC Cimahi/Bandung–Yogyakarta (jalur selatan)",
+      "durasiMenit": 570,
+      "sumber": "https://www.omio.com/sg/buses/yogyakarta-4onsg",
+      "catatan": "Sebagian perkiraan: Omio menyebut Budiman Leuwipanjang → Giwangan ±8–9 jam (dipakai 9 jam); ditambah 30 menit dari Mall Cimahi (15.00, sedangkan Bandung 15.30 menurut catatan data)."
+    },
+    {
+      "nama_layanan": "Sugeng Rahayu Cepat Patas AC Bandung–Yogyakarta (bagian trayek Bandung–Surabaya)",
+      "durasiMenit": 540,
+      "sumber": null,
+      "catatan": "perkiraan: jalur selatan yang sama dengan Budiman Bandung–Yogyakarta (Omio ±8–9 jam); patas dengan lebih sedikit singgah, dipakai 9 jam."
+    },
+    {
+      "nama_layanan": "Nusantara Patas AC Semarang Sukun–Yogyakarta",
+      "durasiMenit": 240,
+      "sumber": null,
+      "catatan": "perkiraan: ±120 km Semarang–Magelang–Yogyakarta lewat jalan arteri dengan singgah Ungaran, Bawen, Ambarawa, Magelang, Jombor."
+    },
+    {
+      "nama_layanan": "Sumber Waras Ekonomi Semarang–Yogyakarta via Magelang",
+      "durasiMenit": 270,
+      "sumber": null,
+      "catatan": "perkiraan: rute setara Nusantara Patas Semarang–Yogyakarta (4 jam), ditambah 30 menit karena kelas ekonomi dan berangkat dari Penggaron."
+    },
+    {
+      "nama_layanan": "Primajasa Eksekutif Kalideres–Leuwipanjang",
+      "durasiMenit": 180,
+      "sumber": "https://primajasagroup.com/en/news/bandung-jakarta-in-just-3-hours-with-primajasa-bus",
+      "catatan": "Primajasa (situs resmi): Bandung–Jakarta ±3 jam lewat tol. Artikel tidak khusus menyebut trayek Kalideres."
+    },
+    {
+      "nama_layanan": "MGI Bisnis AC Kampung Rambutan–Leuwipanjang via Tol Cipularang",
+      "durasiMenit": 180,
+      "sumber": null,
+      "catatan": "perkiraan: setara Primajasa Bandung–Jakarta lewat tol (±3 jam, situs resmi Primajasa)."
+    },
+    {
+      "nama_layanan": "Sinar Jaya Eksekutif Tanjung Priok–Solo (trayek Tanjung Priok–Matesih)",
+      "durasiMenit": 570,
+      "sumber": null,
+      "catatan": "perkiraan: setara Haryanto Jakarta–Solo (tiket.com: 9 jam 30 menit), rute tol Trans Jawa lewat Semarang."
+    },
+    {
+      "nama_layanan": "Haryanto Eksekutif Tanjung Priok–Solo (trayek Tanjung Priok–Purwantoro)",
+      "durasiMenit": 570,
+      "sumber": "https://www.tiket.com/bus-travel/po/haryanto",
+      "catatan": "tiket.com mencantumkan Haryanto Eksekutif Jakarta (Pasar Jumat) → Solo 9 jam 30 menit (jadwal 7 Nov 2026). Titik awal di data Tanjung Priok."
+    },
+    {
+      "nama_layanan": "Handoyo Patas AC Malang–Yogyakarta (trayek Malang–Banjarnegara)",
+      "durasiMenit": 420,
+      "sumber": "https://jawapos.com/travelling/2610210247/bus-malang-yogyakarta-4-pilihan-operator-harga-tiket-mulai-rp-160-ribu",
+      "catatan": "JawaPos (Okt 2026): Handoyo dari Arjosari ±19.00, waktu tempuh ±5–7 jam; dipakai 7 jam karena rute lewat Mojosari–Jombang–Nganjuk."
+    },
+    {
+      "nama_layanan": "Safari Dharma Raya Eksekutif Malang–Yogyakarta via Blitar",
+      "durasiMenit": 480,
+      "sumber": null,
+      "catatan": "perkiraan: rute lewat Blitar lebih panjang daripada Handoyo Malang–Yogyakarta (JawaPos: 5–7 jam), dipakai 8 jam."
+    },
+    {
+      "nama_layanan": "Royal Safari Patas AC Semarang Penggaron–Solo",
+      "durasiMenit": 180,
+      "sumber": null,
+      "catatan": "perkiraan: ±100 km Semarang–Salatiga–Solo lewat jalan arteri dengan singgah Sukun, Bawen, Salatiga."
+    },
+    {
+      "nama_layanan": "Sumber Selamat (Sugeng Rahayu) Ekonomi AC Semarang–Solo (trayek Semarang–Surabaya)",
+      "durasiMenit": 180,
+      "sumber": null,
+      "catatan": "perkiraan: rute sama dengan Royal Safari Semarang–Solo (3 jam)."
+    },
+    {
+      "nama_layanan": "Mila Ekonomi AC Yogyakarta–Banyuwangi via Jember",
+      "durasiMenit": 840,
+      "sumber": "https://www.jawapos.com/berita-daerah/2404250002/bus-mila-ekonomi-ac-rute-banyuwangi-jogjakarta-sediakan-tujuh-kali-jadwal-keberangkatan-tarif-terjangkau",
+      "catatan": "Sebagian perkiraan: JawaPos 25 Apr 2024 memberi jarak ±600 km dan jam berangkat Jogja 11.30, Solo 14.00, Ngawi 16.45, Madiun 17.30, Nganjuk 18.00 (6 jam 30 menit Jogja–Nganjuk); sisa ±330 km Nganjuk–Banyuwangi diperkirakan ±7 jam 30 menit."
+    }
+  ]
+}

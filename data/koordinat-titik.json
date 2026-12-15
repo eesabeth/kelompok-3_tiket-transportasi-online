@@ -1,0 +1,1741 @@
+{
+  "titik": [
+    {
+      "jenis": "STASIUN",
+      "nama": "Surabaya Gubeng",
+      "kota": "Kota Surabaya",
+      "lat": -7.26532,
+      "lng": 112.75269,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Surabaya_Gubeng",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Mojokerto",
+      "kota": "Kota Mojokerto",
+      "lat": -7.474444,
+      "lng": 112.435833,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Mojokerto",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Jombang",
+      "kota": "Kabupaten Jombang",
+      "lat": -7.5575,
+      "lng": 112.231389,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Jombang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kertosono",
+      "kota": "Kabupaten Nganjuk",
+      "lat": -7.594444,
+      "lng": 112.104444,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kertosono",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Nganjuk",
+      "kota": "Kabupaten Nganjuk",
+      "lat": -7.603611,
+      "lng": 111.898056,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Nganjuk",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Caruban",
+      "kota": "Kabupaten Madiun",
+      "lat": -7.549444,
+      "lng": 111.653889,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Caruban",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Madiun",
+      "kota": "Kota Madiun",
+      "lat": -7.618833,
+      "lng": 111.52438,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Madiun",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Ngawi",
+      "kota": "Kabupaten Ngawi",
+      "lat": -7.441919,
+      "lng": 111.385756,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Ngawi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Walikukun",
+      "kota": "Kabupaten Ngawi",
+      "lat": -7.400833,
+      "lng": 111.221111,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Walikukun",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Sragen",
+      "kota": "Kabupaten Sragen",
+      "lat": -7.428611,
+      "lng": 111.020556,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Sragen",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Purwosari",
+      "kota": "Kota Surakarta",
+      "lat": -7.557778,
+      "lng": 110.800556,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Purwosari",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Klaten",
+      "kota": "Kabupaten Klaten",
+      "lat": -7.714444,
+      "lng": 110.603889,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Klaten",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Lempuyangan",
+      "kota": "Kota Yogyakarta",
+      "lat": -7.78995,
+      "lng": 110.37484,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Lempuyangan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Wates",
+      "kota": "Kabupaten Kulon Progo",
+      "lat": -7.859444,
+      "lng": 110.157893,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Wates",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kutoarjo",
+      "kota": "Kabupaten Purworejo",
+      "lat": -7.723889,
+      "lng": 109.909444,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kutoarjo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kebumen",
+      "kota": "Kabupaten Kebumen",
+      "lat": -7.6775,
+      "lng": 109.662222,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kebumen",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Gombong",
+      "kota": "Kabupaten Kebumen",
+      "lat": -7.610822,
+      "lng": 109.506871,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Gombong",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kroya",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.631389,
+      "lng": 109.250278,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kroya",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Maos",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.622222,
+      "lng": 109.138611,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Maos",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Sidareja",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.483889,
+      "lng": 108.806111,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Sidareja",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Banjar",
+      "kota": "Kota Banjar",
+      "lat": -7.376281,
+      "lng": 108.542389,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Banjar",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Ciamis",
+      "kota": "Kabupaten Ciamis",
+      "lat": -7.327222,
+      "lng": 108.359722,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Ciamis",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Tasikmalaya",
+      "kota": "Kota Tasikmalaya",
+      "lat": -7.322222,
+      "lng": 108.2225,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Tasikmalaya",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cipeundeuy",
+      "kota": "Kabupaten Garut",
+      "lat": -7.093631,
+      "lng": 108.100624,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cipeundeuy",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cibatu",
+      "kota": "Kabupaten Garut",
+      "lat": -7.100115,
+      "lng": 107.979467,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cibatu",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Leles",
+      "kota": "Kabupaten Garut",
+      "lat": -7.086944,
+      "lng": 107.897222,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Leles",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Rancaekek",
+      "kota": "Kabupaten Bandung",
+      "lat": -6.968333,
+      "lng": 107.7575,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Rancaekek",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kiaracondong",
+      "kota": "Kota Bandung",
+      "lat": -6.924771,
+      "lng": 107.64628,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kiaracondong",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Gambir",
+      "kota": "DKI Jakarta",
+      "lat": -6.176716,
+      "lng": 106.830508,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Gambir",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cirebon",
+      "kota": "Kota Cirebon",
+      "lat": -6.705269,
+      "lng": 108.555442,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cirebon",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Semarang Tawang",
+      "kota": "Kota Semarang",
+      "lat": -6.964444,
+      "lng": 110.427778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Semarang_Tawang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Surabaya Pasar Turi",
+      "kota": "Kota Surabaya",
+      "lat": -7.244444,
+      "lng": 112.732222,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Surabaya_Pasarturi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Jatinegara",
+      "kota": "DKI Jakarta",
+      "lat": -6.215,
+      "lng": 106.87,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Jatinegara",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Bekasi",
+      "kota": "Kota Bekasi",
+      "lat": -6.235278,
+      "lng": 107.0025,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Bekasi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Purwokerto",
+      "kota": "Kabupaten Banyumas",
+      "lat": -7.419444,
+      "lng": 109.224167,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Purwokerto",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Yogyakarta",
+      "kota": "Kota Yogyakarta",
+      "lat": -7.789249,
+      "lng": 110.363471,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Yogyakarta",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Solo Balapan",
+      "kota": "Kota Surakarta",
+      "lat": -7.55675,
+      "lng": 110.8214,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Solo_Balapan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Pasarsenen",
+      "kota": "DKI Jakarta",
+      "lat": -6.173611,
+      "lng": 106.844169,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Pasar_Senen",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cikarang",
+      "kota": "Kabupaten Bekasi",
+      "lat": -6.253611,
+      "lng": 107.142222,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cikarang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Karawang",
+      "kota": "Kabupaten Karawang",
+      "lat": -6.308333,
+      "lng": 107.296944,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Karawang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cikampek",
+      "kota": "Kabupaten Karawang",
+      "lat": -6.403889,
+      "lng": 107.454722,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cikampek",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Jatibarang",
+      "kota": "Kabupaten Indramayu",
+      "lat": -6.47283,
+      "lng": 108.306392,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Jatibarang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Prupuk",
+      "kota": "Kabupaten Tegal",
+      "lat": -7.124722,
+      "lng": 108.989167,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Prupuk",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Magetan",
+      "kota": "Kabupaten Magetan",
+      "lat": -7.566667,
+      "lng": 111.453056,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Magetan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Sidoarjo",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.456111,
+      "lng": 112.7125,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Sidoarjo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Bangil",
+      "kota": "Kabupaten Pasuruan",
+      "lat": -7.594444,
+      "lng": 112.776667,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Bangil",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Lawang",
+      "kota": "Kabupaten Malang",
+      "lat": -7.836777,
+      "lng": 112.697777,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Lawang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Malang",
+      "kota": "Kota Malang",
+      "lat": -7.977803,
+      "lng": 112.637275,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Malang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Wonokromo",
+      "kota": "Kota Surabaya",
+      "lat": -7.301667,
+      "lng": 112.739167,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Wonokromo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Waru",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.354722,
+      "lng": 112.731389,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Waru",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Pasuruan",
+      "kota": "Kota Pasuruan",
+      "lat": -7.640556,
+      "lng": 112.913889,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Pasuruan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Probolinggo",
+      "kota": "Kota Probolinggo",
+      "lat": -7.742222,
+      "lng": 113.213889,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Probolinggo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Klakah",
+      "kota": "Kabupaten Lumajang",
+      "lat": -7.994111,
+      "lng": 113.249343,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Lumajang",
+      "catatan": "Koordinat dari artikel id.wikipedia Stasiun Lumajang: stasiun ini sebelumnya bernama Stasiun Klakah (KK), terletak di Klakah, Lumajang."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Tanggul",
+      "kota": "Kabupaten Jember",
+      "lat": -8.158611,
+      "lng": 113.447778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Tanggul",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Rambipuji",
+      "kota": "Kabupaten Jember",
+      "lat": -8.204722,
+      "lng": 113.613611,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Rambipuji",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Jember",
+      "kota": "Kabupaten Jember",
+      "lat": -8.167778,
+      "lng": 113.702778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Jember",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kalisat",
+      "kota": "Kabupaten Jember",
+      "lat": -8.130556,
+      "lng": 113.809722,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kalisat",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kalibaru",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.288333,
+      "lng": 113.983056,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kalibaru",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kalisetail",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.306667,
+      "lng": 114.141389,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kalisetail",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Temuguruh",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.306667,
+      "lng": 114.198056,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Temuguruh",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Rogojampi",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.304502,
+      "lng": 114.292582,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Rogojampi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Banyuwangi Kota",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.223333,
+      "lng": 114.345278,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Banyuwangi_Kota",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Ketapang",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.141111,
+      "lng": 114.397222,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Ketapang_(Banyuwangi)",
+      "catatan": "Koordinat dari artikel id.wikipedia Stasiun Ketapang (Banyuwangi), kode KTG."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Lamongan",
+      "kota": "Kabupaten Lamongan",
+      "lat": -7.115556,
+      "lng": 112.417778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Lamongan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Babat",
+      "kota": "Kabupaten Lamongan",
+      "lat": -7.106389,
+      "lng": 112.171944,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Babat",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Bojonegoro",
+      "kota": "Kabupaten Bojonegoro",
+      "lat": -7.161667,
+      "lng": 111.8875,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Bojonegoro",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cepu",
+      "kota": "Kabupaten Blora",
+      "lat": -7.150278,
+      "lng": 111.587778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cepu",
+      "catatan": "Koordinat dari artikel id.wikipedia. Wikipedia memberi kode CU, data rute mencatat CP (lokasi tetap Stasiun Cepu, Blora)."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Randublatung",
+      "kota": "Kabupaten Blora",
+      "lat": -7.1923,
+      "lng": 111.398,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Randublatung",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kradenan",
+      "kota": "Kabupaten Grobogan",
+      "lat": -7.152222,
+      "lng": 111.141389,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kradenan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Ngrombo",
+      "kota": "Kabupaten Grobogan",
+      "lat": -7.143056,
+      "lng": 110.905,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Ngrombo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Semarang Poncol",
+      "kota": "Kota Semarang",
+      "lat": -6.97282,
+      "lng": 110.41479,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Semarang_Poncol",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Purwakarta",
+      "kota": "Kabupaten Purwakarta",
+      "lat": -6.555556,
+      "lng": 107.448611,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Purwakarta",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cimahi",
+      "kota": "Kota Cimahi",
+      "lat": -6.885833,
+      "lng": 107.540556,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cimahi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Bandung",
+      "kota": "Kota Bandung",
+      "lat": -6.914167,
+      "lng": 107.6025,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Bandung",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kediri",
+      "kota": "Kota Kediri",
+      "lat": -7.816111,
+      "lng": 112.018889,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kediri",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Tulungagung",
+      "kota": "Kabupaten Tulungagung",
+      "lat": -8.062931,
+      "lng": 111.904597,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Tulungagung",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Blitar",
+      "kota": "Kota Blitar",
+      "lat": -8.101389,
+      "lng": 112.163056,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Blitar",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Wlingi",
+      "kota": "Kabupaten Blitar",
+      "lat": -8.084444,
+      "lng": 112.319722,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Wlingi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Kepanjen",
+      "kota": "Kabupaten Malang",
+      "lat": -8.130556,
+      "lng": 112.576944,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Kepanjen",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Malang Kota Lama",
+      "kota": "Kota Malang",
+      "lat": -7.994766,
+      "lng": 112.633012,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Malang_Kotalama",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Tegal",
+      "kota": "Kota Tegal",
+      "lat": -6.8675,
+      "lng": 109.146944,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Tegal",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Pemalang",
+      "kota": "Kabupaten Pemalang",
+      "lat": -6.885833,
+      "lng": 109.386667,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Pemalang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Pekalongan",
+      "kota": "Kota Pekalongan",
+      "lat": -6.885833,
+      "lng": 109.667778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Pekalongan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Batang",
+      "kota": "Kabupaten Batang",
+      "lat": -6.909961,
+      "lng": 109.747636,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Batang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Gandrungmangun",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.53,
+      "lng": 108.861944,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Gandrungmangun",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Surabaya Kota",
+      "kota": "Kota Surabaya",
+      "lat": -7.244444,
+      "lng": 112.74,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Surabaya_Kota",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Pegadenbaru",
+      "kota": "Kabupaten Subang",
+      "lat": -6.455,
+      "lng": 107.816389,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Pegaden_Baru",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Haurgeulis",
+      "kota": "Kabupaten Indramayu",
+      "lat": -6.455,
+      "lng": 107.943889,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Haurgeulis",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Arjawinangun",
+      "kota": "Kabupaten Cirebon",
+      "lat": -6.647222,
+      "lng": 108.418333,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Arjawinangun",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Cirebon Prujakan",
+      "kota": "Kota Cirebon",
+      "lat": -6.71934,
+      "lng": 108.55881,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Cirebon_Prujakan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Ciledug",
+      "kota": "Kabupaten Cirebon",
+      "lat": -6.904167,
+      "lng": 108.747778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Ciledug",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Bumiayu",
+      "kota": "Kabupaten Brebes",
+      "lat": -7.235278,
+      "lng": 109.007778,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Bumiayu",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Losari",
+      "kota": "Kabupaten Cirebon",
+      "lat": -6.849167,
+      "lng": 108.798056,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Losari",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Brebes",
+      "kota": "Kabupaten Brebes",
+      "lat": -6.876667,
+      "lng": 109.039722,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Brebes",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "STASIUN",
+      "nama": "Weleri",
+      "kota": "Kabupaten Kendal",
+      "lat": -6.970929,
+      "lng": 110.069737,
+      "sumber": "https://id.wikipedia.org/wiki/Stasiun_Weleri",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "RedBus Lounge Medaeng",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.35214,
+      "lng": 112.7166,
+      "sumber": "https://www.openstreetmap.org/node/13088935901",
+      "catatan": "OpenStreetMap: \"Redbus lounge\", Jalan Letjen Sutoyo, Bungurasih, Waru, Sidoarjo (dekat Medaeng dan Terminal Purabaya)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "MGK Kemayoran",
+      "kota": "DKI Jakarta",
+      "lat": -6.15344,
+      "lng": 106.84761,
+      "sumber": "https://www.openstreetmap.org/node/13953711652",
+      "catatan": "OpenStreetMap: halte \"MGK Kemayoran\", Jalan H. Bagindo Rajo Motik, Kemayoran, Jakarta Pusat."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Pasar Rebo",
+      "kota": "DKI Jakarta",
+      "lat": -6.33,
+      "lng": 106.8558,
+      "sumber": "https://id.wikipedia.org/wiki/Pasar_Rebo,_Jakarta_Timur",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Pasar Rebo, Jakarta Timur\"."
+    },
+    {
+      "jenis": "AGEN",
+      "nama": "Agen Aryo Jaya Medaeng",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.3556,
+      "lng": 112.7161,
+      "sumber": "https://id.wikipedia.org/wiki/Medaeng,_Waru,_Sidoarjo",
+      "catatan": "[PERKIRAAN] Lokasi agen Aryo Jaya tidak ada di Wikipedia/OpenStreetMap; dipakai pusat Desa Medaeng (Waru, Sidoarjo)."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Purabaya",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.350278,
+      "lng": 112.724722,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Purabaya",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Pulo Gebang",
+      "kota": "DKI Jakarta",
+      "lat": -6.21183,
+      "lng": 106.95247,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Pulo_Gebang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Bambu Apus",
+      "kota": "DKI Jakarta",
+      "lat": -6.3115,
+      "lng": 106.9018,
+      "sumber": "https://id.wikipedia.org/wiki/Bambu_Apus,_Cipayung,_Jakarta_Timur",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Bambu Apus, Cipayung, Jakarta Timur\"."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Purboyo",
+      "kota": "Kota Madiun",
+      "lat": -7.604722,
+      "lng": 111.534444,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Purboyo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Kertonegoro",
+      "kota": "Kabupaten Ngawi",
+      "lat": -7.405,
+      "lng": 111.418889,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Kertonegoro",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Tirtonadi",
+      "kota": "Kota Surakarta",
+      "lat": -7.551735,
+      "lng": 110.819599,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Tirtonadi",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Giwangan",
+      "kota": "Kota Yogyakarta",
+      "lat": -7.834095,
+      "lng": 110.39167,
+      "sumber": "https://www.wikidata.org/wiki/Q19744060",
+      "catatan": "Koordinat dari Wikidata (artikel id.wikipedia tidak memuat koordinat)."
+    },
+    {
+      "jenis": "POOL",
+      "nama": "Garasi Eka Sidoarjo",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.3622,
+      "lng": 112.6697,
+      "sumber": "https://id.wikipedia.org/wiki/Gilang,_Taman,_Sidoarjo",
+      "catatan": "[PERKIRAAN] Garasi di Jl. Raya Gilang No.10 (ekapatas.com, lihat catatan data); jalan itu tidak ditemukan di OpenStreetMap, dipakai pusat Desa Gilang (Taman, Sidoarjo)."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Bunder",
+      "kota": "Kabupaten Gresik",
+      "lat": -7.17,
+      "lng": 112.584444,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Bunder",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Kambang Putih",
+      "kota": "Kabupaten Tuban",
+      "lat": -6.858933,
+      "lng": 112.028145,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Kambang_Putih",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Kembang Joyo",
+      "kota": "Kabupaten Pati",
+      "lat": -6.75726,
+      "lng": 111.04773,
+      "sumber": "https://www.openstreetmap.org/node/3072975669",
+      "catatan": "Koordinat dari OpenStreetMap (amenity=bus_station, Jalan Roro Mendut, Pati); tidak ada artikel Wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Mangkang",
+      "kota": "Kota Semarang",
+      "lat": -6.968746,
+      "lng": 110.289387,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Mangkang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Sidoarjo",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.4461,
+      "lng": 112.7178,
+      "sumber": "https://id.wikipedia.org/wiki/Sidoarjo,_Sidoarjo",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Sidoarjo, Sidoarjo\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Porong",
+      "kota": "Kabupaten Sidoarjo",
+      "lat": -7.53966,
+      "lng": 112.685653,
+      "sumber": "https://id.wikipedia.org/wiki/Porong,_Sidoarjo",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Porong, Sidoarjo\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Pandaan",
+      "kota": "Kabupaten Pasuruan",
+      "lat": -7.6517,
+      "lng": 112.7031,
+      "sumber": "https://id.wikipedia.org/wiki/Pandaan,_Pasuruan",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Pandaan, Pasuruan\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Purwosari",
+      "kota": "Kabupaten Pasuruan",
+      "lat": -7.772742,
+      "lng": 112.743856,
+      "sumber": "https://id.wikipedia.org/wiki/Purwosari,_Pasuruan",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Purwosari, Pasuruan\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Lawang",
+      "kota": "Kabupaten Malang",
+      "lat": -7.8419,
+      "lng": 112.7058,
+      "sumber": "https://id.wikipedia.org/wiki/Lawang,_Malang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Lawang, Malang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Singosari",
+      "kota": "Kabupaten Malang",
+      "lat": -7.8924,
+      "lng": 112.6658,
+      "sumber": "https://id.wikipedia.org/wiki/Singosari,_Malang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Singosari, Malang\"."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Arjosari",
+      "kota": "Kota Malang",
+      "lat": -7.933056,
+      "lng": 112.658056,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Arjosari",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Bayuangga",
+      "kota": "Kota Probolinggo",
+      "lat": -7.766168,
+      "lng": 113.174383,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Bayuangga",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Situbondo",
+      "kota": "Kabupaten Situbondo",
+      "lat": -7.706897,
+      "lng": 114.012012,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Situbondo",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Sritanjung",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.118311,
+      "lng": 114.398344,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Sritanjung",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "POOL",
+      "nama": "Pool DAMRI Banyuwangi",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.14119,
+      "lng": 114.39921,
+      "sumber": "https://www.openstreetmap.org/node/5852871985",
+      "catatan": "[PERKIRAAN] Dipakai halte bernama \"Damri\" di Ketapang, Kalipuro, Banyuwangi (OpenStreetMap); belum dipastikan bahwa ini pool DAMRI."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Tanjung Priok",
+      "kota": "DKI Jakarta",
+      "lat": -6.10955,
+      "lng": 106.88138,
+      "sumber": "https://www.wikidata.org/wiki/Q12521011",
+      "catatan": "Koordinat dari Wikidata (artikel id.wikipedia tidak memuat koordinat)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Pluit",
+      "kota": "DKI Jakarta",
+      "lat": -6.12,
+      "lng": 106.78,
+      "sumber": "https://id.wikipedia.org/wiki/Pluit,_Penjaringan,_Jakarta_Utara",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Pluit, Penjaringan, Jakarta Utara\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Sampang",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.57,
+      "lng": 109.2142,
+      "sumber": "https://id.wikipedia.org/wiki/Sampang,_Cilacap",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Sampang, Cilacap\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Buntu",
+      "kota": "Kabupaten Banyumas",
+      "lat": -7.5881,
+      "lng": 109.3228,
+      "sumber": "https://id.wikipedia.org/wiki/Kemranjen,_Banyumas",
+      "catatan": "[PUSAT AREA] [PERKIRAAN] Buntu = simpang Buntu di Kecamatan Kemranjen, Banyumas; dipakai koordinat artikel id.wikipedia \"Kemranjen, Banyumas\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Gombong",
+      "kota": "Kabupaten Kebumen",
+      "lat": -7.605282,
+      "lng": 109.515156,
+      "sumber": "https://id.wikipedia.org/wiki/Gombong,_Kebumen",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Gombong, Kebumen\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Kebumen",
+      "kota": "Kabupaten Kebumen",
+      "lat": -7.6759,
+      "lng": 109.6641,
+      "sumber": "https://id.wikipedia.org/wiki/Kebumen,_Kebumen",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kebumen, Kebumen\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Purworejo",
+      "kota": "Kabupaten Purworejo",
+      "lat": -7.7511,
+      "lng": 110.0539,
+      "sumber": "https://id.wikipedia.org/wiki/Purworejo,_Purworejo",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Purworejo, Purworejo\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Wates",
+      "kota": "Kabupaten Kulon Progo",
+      "lat": -7.86203,
+      "lng": 110.15753,
+      "sumber": "https://id.wikipedia.org/wiki/Wates,_Kulon_Progo",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Wates, Kulon Progo\"."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Jombor",
+      "kota": "Kabupaten Sleman",
+      "lat": -7.7474,
+      "lng": 110.36121,
+      "sumber": "https://www.wikidata.org/wiki/Q97523964",
+      "catatan": "Koordinat dari Wikidata (artikel id.wikipedia tidak memuat koordinat)."
+    },
+    {
+      "jenis": "AGEN",
+      "nama": "Agen Sinar Jaya Lebak Bulus",
+      "kota": "DKI Jakarta",
+      "lat": -6.304664,
+      "lng": 106.784375,
+      "sumber": "https://id.wikipedia.org/wiki/Lebak_Bulus,_Cilandak,_Jakarta_Selatan",
+      "catatan": "[PERKIRAAN] Lokasi agen tidak ditemukan; dipakai pusat Kelurahan Lebak Bulus (Cilandak, Jakarta Selatan)."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Kampung Rambutan",
+      "kota": "DKI Jakarta",
+      "lat": -6.3102,
+      "lng": 106.8825,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Kampung_Rambutan",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Bekasi",
+      "kota": "Kota Bekasi",
+      "lat": -6.236742,
+      "lng": 106.999043,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Bekasi",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Bekasi\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Cibitung",
+      "kota": "Kabupaten Bekasi",
+      "lat": -6.253156,
+      "lng": 107.089827,
+      "sumber": "https://id.wikipedia.org/wiki/Cibitung,_Bekasi",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Cibitung, Bekasi\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Taman Lele",
+      "kota": "Kota Semarang",
+      "lat": -6.98585,
+      "lng": 110.34613,
+      "sumber": "https://www.openstreetmap.org/node/12065015372",
+      "catatan": "OpenStreetMap: halte \"Taman Lele\", Jalan Walisongo, Ngaliyan, Semarang."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Krapyak",
+      "kota": "Kota Semarang",
+      "lat": -6.98556,
+      "lng": 110.366607,
+      "sumber": "https://id.wikipedia.org/wiki/Krapyak,_Semarang_Barat,_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Krapyak, Semarang Barat, Semarang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Gayamsari",
+      "kota": "Kota Semarang",
+      "lat": -6.9794,
+      "lng": 110.4467,
+      "sumber": "https://id.wikipedia.org/wiki/Gayamsari,_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Gayamsari, Semarang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Pedurungan",
+      "kota": "Kota Semarang",
+      "lat": -7.0006,
+      "lng": 110.4772,
+      "sumber": "https://id.wikipedia.org/wiki/Pedurungan,_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Pedurungan, Semarang\"."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Penggaron",
+      "kota": "Kota Semarang",
+      "lat": -7.017402,
+      "lng": 110.493722,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Penggaron",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Cirebon",
+      "kota": "Kota Cirebon",
+      "lat": -6.73969,
+      "lng": 108.552968,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Cirebon",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Cirebon\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Tegal",
+      "kota": "Kota Tegal",
+      "lat": -6.8675,
+      "lng": 109.1375,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Tegal",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Tegal\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Semarang",
+      "kota": "Kota Semarang",
+      "lat": -6.99,
+      "lng": 110.4225,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Semarang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Tuban",
+      "kota": "Kabupaten Tuban",
+      "lat": -6.9,
+      "lng": 112.1,
+      "sumber": "https://id.wikipedia.org/wiki/Tuban,_Tuban",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Tuban, Tuban\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Surabaya",
+      "kota": "Kota Surabaya",
+      "lat": -7.246284,
+      "lng": 112.737767,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Surabaya",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Surabaya\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Pasar Minggu",
+      "kota": "DKI Jakarta",
+      "lat": -6.2906,
+      "lng": 106.8257,
+      "sumber": "https://id.wikipedia.org/wiki/Pasar_Minggu,_Jakarta_Selatan",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Pasar Minggu, Jakarta Selatan\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Demak",
+      "kota": "Kabupaten Demak",
+      "lat": -6.8908,
+      "lng": 110.6394,
+      "sumber": "https://id.wikipedia.org/wiki/Demak,_Demak",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Demak, Demak\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Lasem",
+      "kota": "Kabupaten Rembang",
+      "lat": -6.6833,
+      "lng": 111.4606,
+      "sumber": "https://id.wikipedia.org/wiki/Lasem,_Rembang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Lasem, Rembang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Lamongan",
+      "kota": "Kabupaten Lamongan",
+      "lat": -7.1225,
+      "lng": 112.3828,
+      "sumber": "https://id.wikipedia.org/wiki/Lamongan,_Lamongan",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Lamongan, Lamongan\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Mall Cimahi",
+      "kota": "Kota Cimahi",
+      "lat": -6.87851,
+      "lng": 107.53952,
+      "sumber": "https://www.openstreetmap.org/way/369620216",
+      "catatan": "OpenStreetMap: gedung \"Cimahi Mall\", Jalan Gandawijaya, Cimahi."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Leuwipanjang",
+      "kota": "Kota Bandung",
+      "lat": -6.945344,
+      "lng": 107.593815,
+      "sumber": "https://id.wikipedia.org/wiki/Terminal_Leuwipanjang",
+      "catatan": "Koordinat dari artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Cibiru",
+      "kota": "Kota Bandung",
+      "lat": -6.92,
+      "lng": 107.72,
+      "sumber": "https://id.wikipedia.org/wiki/Cibiru,_Bandung",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Cibiru, Bandung\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Cileunyi",
+      "kota": "Kabupaten Bandung",
+      "lat": -6.9242,
+      "lng": 107.7428,
+      "sumber": "https://id.wikipedia.org/wiki/Cileunyi,_Bandung",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Cileunyi, Bandung\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Tasikmalaya",
+      "kota": "Kota Tasikmalaya",
+      "lat": -7.325802,
+      "lng": 108.22018,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Tasikmalaya",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Tasikmalaya\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Ciamis",
+      "kota": "Kabupaten Ciamis",
+      "lat": -7.330287,
+      "lng": 108.340829,
+      "sumber": "https://id.wikipedia.org/wiki/Ciamis,_Ciamis",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Ciamis, Ciamis\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Banjar Patroman",
+      "kota": "Kota Banjar",
+      "lat": -7.385569,
+      "lng": 108.536946,
+      "sumber": "https://id.wikipedia.org/wiki/Pataruman,_Banjar",
+      "catatan": "[PUSAT AREA] Patroman = Kecamatan Pataruman, Kota Banjar (artikel id.wikipedia)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Wanareja",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.3056,
+      "lng": 108.6689,
+      "sumber": "https://id.wikipedia.org/wiki/Wanareja,_Cilacap",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Wanareja, Cilacap\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Majenang",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.2836,
+      "lng": 108.7558,
+      "sumber": "https://id.wikipedia.org/wiki/Majenang,_Cilacap",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Majenang, Cilacap\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Karang Pucung",
+      "kota": "Kabupaten Cilacap",
+      "lat": -7.3925,
+      "lng": 108.9078,
+      "sumber": "https://id.wikipedia.org/wiki/Karangpucung,_Cilacap",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Karangpucung, Cilacap\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Nagreg",
+      "kota": "Kabupaten Bandung",
+      "lat": -7.014752,
+      "lng": 107.87794,
+      "sumber": "https://id.wikipedia.org/wiki/Nagreg,_Bandung",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Nagreg, Bandung\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Malangbong",
+      "kota": "Kabupaten Garut",
+      "lat": -7.0594,
+      "lng": 108.085,
+      "sumber": "https://id.wikipedia.org/wiki/Malangbong,_Garut",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Malangbong, Garut\"."
+    },
+    {
+      "jenis": "AGEN",
+      "nama": "Agen Nusantara Sukun",
+      "kota": "Kota Semarang",
+      "lat": -7.06368,
+      "lng": 110.4127,
+      "sumber": "https://www.openstreetmap.org/node/9816145333",
+      "catatan": "[PERKIRAAN] Agen di Jl. Setia Budi kawasan Sukun (catatan data); dipakai halte \"Sukun\" di Jalan Setiabudi, Banyumanik (OpenStreetMap). Titik persis agen tidak ditemukan."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Ungaran",
+      "kota": "Kabupaten Semarang",
+      "lat": -7.129414,
+      "lng": 110.386376,
+      "sumber": "https://id.wikipedia.org/wiki/Ungaran_Barat,_Semarang",
+      "catatan": "[PUSAT AREA] Ungaran diwakili Kecamatan Ungaran Barat (artikel id.wikipedia)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Bawen",
+      "kota": "Kabupaten Semarang",
+      "lat": -7.2289,
+      "lng": 110.4336,
+      "sumber": "https://id.wikipedia.org/wiki/Bawen,_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Bawen, Semarang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Ambarawa",
+      "kota": "Kabupaten Semarang",
+      "lat": -7.26667,
+      "lng": 110.4,
+      "sumber": "https://id.wikipedia.org/wiki/Ambarawa,_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Ambarawa, Semarang\"."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Tidar",
+      "kota": "Kota Magelang",
+      "lat": -7.491073,
+      "lng": 110.234845,
+      "sumber": "https://www.wikidata.org/wiki/Q60164927",
+      "catatan": "Koordinat dari Wikidata (artikel id.wikipedia tidak memuat koordinat)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Sleman",
+      "kota": "Kabupaten Sleman",
+      "lat": -7.7,
+      "lng": 110.3331,
+      "sumber": "https://id.wikipedia.org/wiki/Sleman,_Sleman",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Sleman, Sleman\"."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Bawen",
+      "kota": "Kabupaten Semarang",
+      "lat": -7.245605,
+      "lng": 110.433755,
+      "sumber": "https://www.wikidata.org/wiki/Q65210753",
+      "catatan": "Koordinat dari Wikidata (artikel id.wikipedia tidak memuat koordinat)."
+    },
+    {
+      "jenis": "TERMINAL",
+      "nama": "Terminal Kalideres",
+      "kota": "DKI Jakarta",
+      "lat": -6.154493,
+      "lng": 106.705527,
+      "sumber": "https://www.wikidata.org/wiki/Q19744062",
+      "catatan": "Koordinat dari Wikidata (artikel id.wikipedia tidak memuat koordinat)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Tangerang",
+      "kota": "Kota Tangerang",
+      "lat": -6.1703,
+      "lng": 106.6403,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Tangerang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Tangerang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Kebon Jeruk",
+      "kota": "DKI Jakarta",
+      "lat": -6.18,
+      "lng": 106.78,
+      "sumber": "https://id.wikipedia.org/wiki/Kebon_Jeruk,_Jakarta_Barat",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kebon Jeruk, Jakarta Barat\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Slipi",
+      "kota": "DKI Jakarta",
+      "lat": -6.194,
+      "lng": 106.8013,
+      "sumber": "https://id.wikipedia.org/wiki/Slipi,_Palmerah,_Jakarta_Barat",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Slipi, Palmerah, Jakarta Barat\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Banyumanik",
+      "kota": "Kota Semarang",
+      "lat": -7.0703,
+      "lng": 110.4211,
+      "sumber": "https://id.wikipedia.org/wiki/Banyumanik,_Semarang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Banyumanik, Semarang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Salatiga",
+      "kota": "Kota Salatiga",
+      "lat": -7.3389,
+      "lng": 110.5022,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Salatiga",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Salatiga\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Tingkir",
+      "kota": "Kota Salatiga",
+      "lat": -7.3308,
+      "lng": 110.5086,
+      "sumber": "https://id.wikipedia.org/wiki/Tingkir,_Salatiga",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Tingkir, Salatiga\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Boyolali",
+      "kota": "Kabupaten Boyolali",
+      "lat": -7.527101,
+      "lng": 110.601336,
+      "sumber": "https://id.wikipedia.org/wiki/Boyolali,_Boyolali",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Boyolali, Boyolali\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Kartasura",
+      "kota": "Kabupaten Sukoharjo",
+      "lat": -7.5692,
+      "lng": 110.7617,
+      "sumber": "https://id.wikipedia.org/wiki/Kartasura,_Sukoharjo",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kartasura, Sukoharjo\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Solo",
+      "kota": "Kota Surakarta",
+      "lat": -7.57,
+      "lng": 110.82,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Surakarta",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Surakarta\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Sumber Arta",
+      "kota": "Kota Bekasi",
+      "lat": null,
+      "lng": null,
+      "sumber": null,
+      "catatan": "Belum ditemukan: \"Sumber Arta\" (diduga agen/pool di kawasan Kalimalang, Bekasi) tidak ada di Wikipedia maupun OpenStreetMap. Koordinat dibiarkan null."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Bekasi Timur",
+      "kota": "Kota Bekasi",
+      "lat": -6.232404,
+      "lng": 107.011392,
+      "sumber": "https://id.wikipedia.org/wiki/Bekasi_Timur,_Bekasi",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Bekasi Timur, Bekasi\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Karawang Barat",
+      "kota": "Kabupaten Karawang",
+      "lat": -6.298,
+      "lng": 107.2991,
+      "sumber": "https://id.wikipedia.org/wiki/Karawang_Barat,_Karawang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Karawang Barat, Karawang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Mojosari",
+      "kota": "Kabupaten Mojokerto",
+      "lat": -7.5008,
+      "lng": 112.5417,
+      "sumber": "https://id.wikipedia.org/wiki/Mojosari,_Mojokerto",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Mojosari, Mojokerto\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Jombang",
+      "kota": "Kabupaten Jombang",
+      "lat": -7.55,
+      "lng": 112.2333,
+      "sumber": "https://id.wikipedia.org/wiki/Jombang,_Jombang",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Jombang, Jombang\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Nganjuk",
+      "kota": "Kabupaten Nganjuk",
+      "lat": -7.5975,
+      "lng": 111.9017,
+      "sumber": "https://id.wikipedia.org/wiki/Nganjuk,_Nganjuk",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Nganjuk, Nganjuk\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Karangjati",
+      "kota": "Kabupaten Ngawi",
+      "lat": -7.4608,
+      "lng": 111.6036,
+      "sumber": "https://id.wikipedia.org/wiki/Karangjati,_Ngawi",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Karangjati, Ngawi\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Blitar",
+      "kota": "Kota Blitar",
+      "lat": -8.1,
+      "lng": 112.17,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Blitar",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Blitar\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Sukun",
+      "kota": "Kota Semarang",
+      "lat": -7.06368,
+      "lng": 110.4127,
+      "sumber": "https://www.openstreetmap.org/node/9816145333",
+      "catatan": "OpenStreetMap: halte \"Sukun\" di Jalan Setiabudi, Banyumanik (titik naik informal \"terminal bayangan\" Sukun, lihat catatan data)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Madiun",
+      "kota": "Kota Madiun",
+      "lat": -7.63,
+      "lng": 111.5231,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Madiun",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Madiun\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Probolinggo",
+      "kota": "Kota Probolinggo",
+      "lat": -7.75,
+      "lng": 113.2167,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Probolinggo",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Kota Probolinggo\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Wonorejo",
+      "kota": "Kabupaten Lumajang",
+      "lat": -8.0761,
+      "lng": 113.2458,
+      "sumber": "https://id.wikipedia.org/wiki/Wonorejo,_Kedungjajang,_Lumajang",
+      "catatan": "[PUSAT AREA] [PERKIRAAN] Ada beberapa desa Wonorejo di Kabupaten Lumajang; dipilih Wonorejo, Kedungjajang (di jalur Probolinggo–Lumajang–Jember). Koordinat artikel id.wikipedia."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Jember",
+      "kota": "Kabupaten Jember",
+      "lat": -8.1878,
+      "lng": 113.6756,
+      "sumber": "https://id.wikipedia.org/wiki/Kaliwates,_Jember",
+      "catatan": "[PUSAT AREA] Pusat kota Jember diwakili Kecamatan Kaliwates (artikel id.wikipedia)."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Jajag",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.442524,
+      "lng": 114.180084,
+      "sumber": "https://id.wikipedia.org/wiki/Jajag,_Gambiran,_Banyuwangi",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Jajag, Gambiran, Banyuwangi\"."
+    },
+    {
+      "jenis": "LAINNYA",
+      "nama": "Banyuwangi",
+      "kota": "Kabupaten Banyuwangi",
+      "lat": -8.21861,
+      "lng": 114.36694,
+      "sumber": "https://id.wikipedia.org/wiki/Banyuwangi,_Banyuwangi",
+      "catatan": "[PUSAT AREA] Koordinat artikel id.wikipedia \"Banyuwangi, Banyuwangi\"."
+    }
+  ]
+}

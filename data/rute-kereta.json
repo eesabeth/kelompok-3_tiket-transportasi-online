@@ -1,0 +1,2301 @@
+{
+  "ka": [
+    {
+      "nama": "Pasundan",
+      "nomor": "",
+      "kelas": "Ekonomi",
+      "relasi": {
+        "awal": "Surabaya Gubeng",
+        "akhir": "Kiaracondong"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Caruban",
+          "kode": "CRB",
+          "kota": "Kabupaten Madiun"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Ngawi",
+          "kode": "NGW",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Walikukun",
+          "kode": "WK",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Sragen",
+          "kode": "SR",
+          "kota": "Kabupaten Sragen"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Purwosari",
+          "kode": "PWS",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Lempuyangan",
+          "kode": "LPN",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Wates",
+          "kode": "WT",
+          "kota": "Kabupaten Kulon Progo"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Gombong",
+          "kode": "GB",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Maos",
+          "kode": "MA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Sidareja",
+          "kode": "SDR",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 21,
+          "stasiun": "Banjar",
+          "kode": "BJR",
+          "kota": "Kota Banjar"
+        },
+        {
+          "urutan": 22,
+          "stasiun": "Ciamis",
+          "kode": "CI",
+          "kota": "Kabupaten Ciamis"
+        },
+        {
+          "urutan": 23,
+          "stasiun": "Tasikmalaya",
+          "kode": "TSM",
+          "kota": "Kota Tasikmalaya"
+        },
+        {
+          "urutan": 24,
+          "stasiun": "Cipeundeuy",
+          "kode": "CPD",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 25,
+          "stasiun": "Cibatu",
+          "kode": "CB",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 26,
+          "stasiun": "Leles",
+          "kode": "LL",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 27,
+          "stasiun": "Rancaekek",
+          "kode": "RCK",
+          "kota": "Kabupaten Bandung"
+        },
+        {
+          "urutan": 28,
+          "stasiun": "Kiaracondong",
+          "kode": "KAC",
+          "kota": "Kota Bandung"
+        }
+      ],
+      "sumber": [
+        "https://en.wikipedia.org/wiki/Pasundan_(train)",
+        "https://id.wikipedia.org/wiki/Kereta_api_Pasundan",
+        "https://keretaapikita.com/jadwal-kereta-api-pasundan/",
+        "https://www.idntimes.com/travel/tips/jadwal-ka-pasundan-2025-00-r95nh-8wdtqy"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Daftar = stasiun yang sama-sama tercantum di en.wikipedia dan id.wikipedia (basis Gapeka 2025). Sumber bertentangan: keretaapikita (klaim Gapeka 1 Des 2026) menambah Indihiang, Karanganyar, Karangsari; IDN Times (Jun 2025) menambah Indihiang, Ciawi, Nagreg; en.wikipedia menyebut Jeruklegi hanya arah dari Bandung. Nomor KA bertentangan (Wikipedia 275-276, keretaapikita 309/310), jadi dikosongkan. Kode stasiun dari keretaapikita; kota Gombong, Cibatu, Leles kosong karena tidak tercantum jelas di sumber. Wajib cek di Access by KAI. [PERBAIKAN SPEC §4.1] kota Stasiun Leles = Kabupaten Garut (https://id.wikipedia.org/wiki/Stasiun_Leles)."
+    },
+    {
+      "nama": "Anggrek",
+      "nomor": "1-4",
+      "kelas": "Eksekutif, Compartment Suite",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Surabaya Pasar Turi"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Semarang Tawang",
+          "kode": "SMT",
+          "kota": "Kota Semarang"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Surabaya Pasar Turi",
+          "kode": "SBI",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://en.wikipedia.org/wiki/Argo_Bromo_Anggrek",
+        "https://id.wikipedia.org/wiki/Kereta_api_Argo_Bromo_Anggrek",
+        "https://news.detik.com/berita/d-7833172/mudik-jakarta-surabaya-hanya-7-jam-ini-rute-ka-argo-bromo-anggrek",
+        "https://www.cnbcindonesia.com/news/20250131165333-4-607082/whoosh-ka-argo-bromo-anggrek-makin-cepat-jakarta-surabaya-7-jam-an"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Nama lama: Argo Bromo Anggrek (berganti nama menjadi Anggrek mulai 9 Mei 2026, en/id.wikipedia). Wikipedia dan detik sepakat: hanya berhenti di Cirebon dan Semarang Tawang (Gapeka 2025, berlaku 1 Feb 2025; Bojonegoro dan Pekalongan tidak lagi disinggahi). Kode stasiun diambil dari sumber KA lain untuk stasiun yang sama."
+    },
+    {
+      "nama": "Argo Semeru",
+      "nomor": "6",
+      "kelas": "Eksekutif, Compartment Suite",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Surabaya Gubeng"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Argo_Semeru",
+        "https://en.wikipedia.org/wiki/Argo_Semeru"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Urutan dari tabel id.wikipedia (Gapeka 2025); en.wikipedia memuat 16 stasiun yang sama. Jatinegara hanya untuk penumpang turun dari arah Surabaya (berhenti arah Gambir saja). en.wikipedia menukar urutan Yogyakarta/Solo Balapan; dipakai urutan id.wikipedia. Kode stasiun diambil dari sumber KA lain untuk stasiun yang sama. Nomor KA dari Access: 6 (sumber web: Wikipedia 5-6). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Jayakarta",
+      "nomor": "290",
+      "kelas": "Ekonomi Premium",
+      "relasi": {
+        "awal": "Pasarsenen",
+        "akhir": "Surabaya Gubeng"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Pasarsenen",
+          "kode": "PSE",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Cikarang",
+          "kode": "CKR",
+          "kota": "Kabupaten Bekasi"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Karawang",
+          "kode": "KW",
+          "kota": "Kabupaten Karawang"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Cikampek",
+          "kode": "CKP",
+          "kota": "Kabupaten Karawang"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Jatibarang",
+          "kode": "JTB",
+          "kota": "Kabupaten Indramayu"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Prupuk",
+          "kode": "",
+          "kota": "Kabupaten Tegal"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Wates",
+          "kode": "WT",
+          "kota": "Kabupaten Kulon Progo"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Lempuyangan",
+          "kode": "LPN",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Sragen",
+          "kode": "SR",
+          "kota": "Kabupaten Sragen"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Walikukun",
+          "kode": "WK",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Ngawi",
+          "kode": "NGW",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 21,
+          "stasiun": "Magetan",
+          "kode": "",
+          "kota": "Kabupaten Magetan"
+        },
+        {
+          "urutan": 22,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 23,
+          "stasiun": "Caruban",
+          "kode": "CRB",
+          "kota": "Kabupaten Madiun"
+        },
+        {
+          "urutan": 24,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 25,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 26,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 27,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 28,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://dealls.com/pengembangan-karir/rute-kereta-jayakarta",
+        "https://id.wikipedia.org/wiki/Kereta_api_Jayakarta",
+        "https://en.wikipedia.org/wiki/Jayakarta_(train)"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Daftar = stasiun yang sama-sama ada di Dealls (Des 2025, 'Gapeka terbaru' tanpa tahun) dan peta rute id.wikipedia. Bertentangan: Dealls memuat Gombong, id.wikipedia memuat Karanganyar (keduanya tidak dimasukkan); Karawang hanya berhenti arah Pasarsenen; daftar en.wikipedia versi 2017 sangat berbeda (diabaikan). Wajib cek di Access by KAI. Nomor KA dari Access: 290 (sumber web: en.wikipedia/Dealls 251-252, id.wikipedia 289-290). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Sancaka",
+      "nomor": "",
+      "kelas": "Eksekutif, Ekonomi Premium",
+      "relasi": {
+        "awal": "Yogyakarta",
+        "akhir": "Surabaya Gubeng"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://en.wikipedia.org/wiki/Sancaka_(train)",
+        "https://id.wikipedia.org/wiki/Kereta_api_Sancaka",
+        "https://keretaapikita.com/jadwal-kereta-api-sancaka/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Ketiga sumber sepakat pada 8 stasiun ini (Kertosono, Ngawi, Wonokromo dilintasi tanpa berhenti). Basis id.wikipedia: Juni 2023; keretaapikita mengklaim Gapeka 2026. Nomor KA bertentangan (Wikipedia 81-86 + 87F-88F, keretaapikita 109-116F), jadi dikosongkan. Bukan Sancaka Utara."
+    },
+    {
+      "nama": "Arjuno",
+      "nomor": "335F",
+      "kelas": "Ekonomi",
+      "relasi": {
+        "awal": "Surabaya Gubeng",
+        "akhir": "Malang"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Sidoarjo",
+          "kode": "SDA",
+          "kota": "Kabupaten Sidoarjo"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bangil",
+          "kode": "BG",
+          "kota": "Kabupaten Pasuruan"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Lawang",
+          "kode": "LW",
+          "kota": "Kabupaten Malang"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Malang",
+          "kode": "ML",
+          "kota": "Kota Malang"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Arjuno_Ekspres",
+        "https://en.wikipedia.org/wiki/Arjuno_Express",
+        "https://keretaapikita.com/jadwal-kereta-api-arjuno-ekspres/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Nama lama: Arjuno Express (berganti nama di Gapeka 2026, berlaku 1 Des 2026). Ketiga sumber sepakat pada 5 stasiun ini, tapi ada pertentangan: en.wikipedia menyebut Waru berhenti arah Malang saja; keretaapikita menyebut Porong berhenti arah Malang saja. Keduanya tidak dimasukkan. KA fakultatif (tidak tiap hari). Kelas: id.wikipedia & keretaapikita menyebut berubah ke ekonomi mulai Gapeka 2026 (1 Des 2026); en.wikipedia masih eksekutif. Nomor KA dari Access: 335F (sumber web: id.wikipedia/keretaapikita 335F-336F, en.wikipedia 65F-66F). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Probowangi",
+      "nomor": "",
+      "kelas": "Ekonomi",
+      "relasi": {
+        "awal": "Surabaya Gubeng",
+        "akhir": "Ketapang"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Wonokromo",
+          "kode": "WO",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Waru",
+          "kode": "WR",
+          "kota": "Kabupaten Sidoarjo"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Sidoarjo",
+          "kode": "SDA",
+          "kota": "Kabupaten Sidoarjo"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Bangil",
+          "kode": "BG",
+          "kota": "Kabupaten Pasuruan"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Pasuruan",
+          "kode": "PS",
+          "kota": "Kota Pasuruan"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Probolinggo",
+          "kode": "PB",
+          "kota": "Kota Probolinggo"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Klakah",
+          "kode": "KK",
+          "kota": "Kabupaten Lumajang"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Tanggul",
+          "kode": "TGL",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Rambipuji",
+          "kode": "RBP",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Jember",
+          "kode": "JR",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Kalisat",
+          "kode": "KLT",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Kalibaru",
+          "kode": "KBR",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Kalisetail",
+          "kode": "KSL",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Temuguruh",
+          "kode": "TGR",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Rogojampi",
+          "kode": "RGP",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Banyuwangi Kota",
+          "kode": "BWI",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Ketapang",
+          "kode": "KTG",
+          "kota": "Kabupaten Banyuwangi"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Probowangi",
+        "https://keretaapikita.com/jadwal-kereta-api-probowangi/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "18 stasiun = tabel id.wikipedia (Gapeka 2025), semuanya juga berhenti di jadwal keretaapikita. Bertentangan: keretaapikita menambah Randuagung dan Jatiroto (arah Ketapang); tidak dimasukkan. Nomor KA bertentangan (id.wikipedia 297-298, keretaapikita 331/332), jadi dikosongkan. Kota Tanggul dan Waru kosong karena tabel sumber ambigu. Ketapang dulu bernama Banyuwangi Baru (ganti nama 1 Des 2019). [PERBAIKAN SPEC §4.1] kota Stasiun Waru = Kabupaten Sidoarjo (https://id.wikipedia.org/wiki/Stasiun_Waru). [PERBAIKAN SPEC §4.1] kota Stasiun Tanggul = Kabupaten Jember (https://id.wikipedia.org/wiki/Stasiun_Tanggul)."
+    },
+    {
+      "nama": "Ambarawa",
+      "nomor": "273, 303",
+      "kelas": "Ekonomi, Ekonomi Premium",
+      "relasi": {
+        "awal": "Surabaya Pasar Turi",
+        "akhir": "Semarang Poncol"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Surabaya Pasar Turi",
+          "kode": "SBI",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Lamongan",
+          "kode": "LMG",
+          "kota": "Kabupaten Lamongan"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Babat",
+          "kode": "BBT",
+          "kota": "Kabupaten Lamongan"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Bojonegoro",
+          "kode": "BJ",
+          "kota": "Kabupaten Bojonegoro"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Cepu",
+          "kode": "CP",
+          "kota": "Kabupaten Blora"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Randublatung",
+          "kode": "RBG",
+          "kota": "Kabupaten Blora"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Kradenan",
+          "kode": "KNN",
+          "kota": "Kabupaten Grobogan"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Ngrombo",
+          "kode": "NBO",
+          "kota": "Kabupaten Grobogan"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Semarang Tawang",
+          "kode": "SMT",
+          "kota": "Kota Semarang"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Semarang Poncol",
+          "kode": "SMC",
+          "kota": "Kota Semarang"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Ambarawa_Ekspres"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Nama lama: Ambarawa Express (berganti nama di Gapeka 2026, berlaku 1 Des 2026). Hanya satu sumber yang terbaca (en.wikipedia dan keretaapikita 404), jadi belum bisa dicocokkan silang. Tabel pemberhentian id.wikipedia mengutip Gapeka 2023. Terminus Semarang Poncol; Semarang Tawang pemberhentian antara. Ada dua perjalanan. Nomor KA dari Access: 273, 303 (sumber web: id.wikipedia 263-266, kemungkinan sudah usang). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Taksaka",
+      "nomor": "",
+      "kelas": "Eksekutif, Luxury",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Yogyakarta"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Taksaka",
+        "https://en.wikipedia.org/wiki/Taksaka",
+        "https://keretaapikita.com/jadwal-kereta-api-taksaka/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "6 stasiun = id.wikipedia dan en.wikipedia (Gapeka 2025). Kroya hanya jadwal malam, Kebumen hanya jadwal siang. Bertentangan: keretaapikita (klaim Gapeka 1 Des 2026) memuat Kutoarjo, Jatinegara, Kosambi, dll. dan tabelnya tidak jelas mana berhenti/lewat. Nomor KA bertentangan (id.wikipedia 43-48, en.wikipedia/keretaapikita 29-34), jadi dikosongkan."
+    },
+    {
+      "nama": "Argo Lawu",
+      "nomor": "13-14",
+      "kelas": "Eksekutif, Luxury",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Solo Balapan"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Argo_Lawu",
+        "https://en.wikipedia.org/wiki/Argo_Lawu",
+        "https://keretaapikita.com/jadwal-kereta-api-argo-lawu/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Ketiga sumber sepakat pada 6 stasiun ini (Gapeka 2025). Satu pertentangan: keretaapikita menyebut Bekasi berhenti untuk KA 14 (arah Solo) saja; tidak dimasukkan. Jatinegara dilintasi tanpa berhenti di kedua arah."
+    },
+    {
+      "nama": "Parahyangan",
+      "nomor": "131-140, 141F-142F",
+      "kelas": "Panoramic, Eksekutif, Luxury, Priority, Ekonomi Premium",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Bandung"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Karawang",
+          "kode": "KW",
+          "kota": "Kabupaten Karawang"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Cikampek",
+          "kode": "CKP",
+          "kota": "Kabupaten Karawang"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Purwakarta",
+          "kode": "PWK",
+          "kota": "Kabupaten Purwakarta"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Cimahi",
+          "kode": "CMI",
+          "kota": "Kota Cimahi"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Bandung",
+          "kode": "BD",
+          "kota": "Kota Bandung"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Parahyangan",
+        "https://en.wikipedia.org/wiki/Parahyangan_(train)",
+        "https://keretaapikita.com/jadwal-kereta-api-argo-parahyangan/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Pola berhenti beda per perjalanan (Gapeka 2025). Karawang dan Cikampek hanya jadwal pagi; KA 132 dan 141F tidak berhenti di Jatinegara; KA 141F tidak berhenti di Purwakarta. en.wikipedia menulis arah Jatinegara berbeda dari jadwal keretaapikita. Plered (KA 133) dan Sasaksaat (KA 138) hanya ada di keretaapikita; tidak dimasukkan. Ada KA yang tidak berhenti di Bekasi menurut teks keretaapikita, tapi tabelnya menunjukkan semua berhenti."
+    },
+    {
+      "nama": "Gajayana",
+      "nomor": "",
+      "kelas": "Eksekutif, Luxury",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Malang"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Kediri",
+          "kode": "KD",
+          "kota": "Kota Kediri"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Tulungagung",
+          "kode": "TA",
+          "kota": "Kabupaten Tulungagung"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Blitar",
+          "kode": "BL",
+          "kota": "Kota Blitar"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Wlingi",
+          "kode": "WG",
+          "kota": "Kabupaten Blitar"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Kepanjen",
+          "kode": "KPN",
+          "kota": "Kabupaten Malang"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Malang Kota Lama",
+          "kode": "MLK",
+          "kota": "Kota Malang"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Malang",
+          "kode": "ML",
+          "kota": "Kota Malang"
+        }
+      ],
+      "sumber": [
+        "https://keretaapikita.com/jadwal-kereta-api-gajayana/",
+        "https://id.wikipedia.org/wiki/Kereta_api_Gajayana",
+        "https://en.wikipedia.org/wiki/Gajayana_(train)"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Urutan dari jadwal keretaapikita. Jatinegara hanya berhenti arah Gambir (semua sumber sepakat). Malang Kota Lama: en/id.wikipedia bilang hanya arah Malang, keretaapikita menunjukkan berhenti dua arah. Wlingi tidak ada di en.wikipedia. Nomor KA bertentangan (en.wikipedia/keretaapikita 49-50, id.wikipedia 35-36), jadi dikosongkan. Nama stasiun 'Malang Kota Lama' sesuai Access (dicek 7 Des 2026); sumber menulis Malang Kotalama/Malangkotalama."
+    },
+    {
+      "nama": "Argo Wilis",
+      "nomor": "10",
+      "kelas": "Eksekutif, Panoramic",
+      "relasi": {
+        "awal": "Bandung",
+        "akhir": "Surabaya Gubeng"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Bandung",
+          "kode": "BD",
+          "kota": "Kota Bandung"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Cipeundeuy",
+          "kode": "CPD",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Tasikmalaya",
+          "kode": "TSM",
+          "kota": "Kota Tasikmalaya"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Ciamis",
+          "kode": "CI",
+          "kota": "Kabupaten Ciamis"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Banjar",
+          "kode": "BJR",
+          "kota": "Kota Banjar"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://keretaapikita.com/jadwal-kereta-api-argo-wilis/",
+        "https://id.wikipedia.org/wiki/Kereta_api_Argo_Wilis",
+        "https://en.wikipedia.org/wiki/Argo_Wilis"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "14 stasiun sama di jadwal keretaapikita (KA 9 dan 10) dan peta rute id.wikipedia. en.wikipedia tidak memuat Ciamis. keretaapikita menyebut jadwalnya sudah mengikuti jadwal 1 Desember 2026. Nomor KA dari Access: 10 (sumber web: Wikipedia/keretaapikita 9-10). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Mutiara Selatan",
+      "nomor": "",
+      "kelas": "Eksekutif, Ekonomi Premium",
+      "relasi": {
+        "awal": "Bandung",
+        "akhir": "Surabaya Gubeng"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Bandung",
+          "kode": "BD",
+          "kota": "Kota Bandung"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Kiaracondong",
+          "kode": "KAC",
+          "kota": "Kota Bandung"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Cipeundeuy",
+          "kode": "CPD",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Tasikmalaya",
+          "kode": "TSM",
+          "kota": "Kota Tasikmalaya"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Ciamis",
+          "kode": "CI",
+          "kota": "Kabupaten Ciamis"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Banjar",
+          "kode": "BJR",
+          "kota": "Kota Banjar"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Sidareja",
+          "kode": "SDR",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Maos",
+          "kode": "MA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Gombong",
+          "kode": "GB",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://en.wikipedia.org/wiki/Mutiara_Selatan",
+        "https://id.wikipedia.org/wiki/Kereta_api_Mutiara_Selatan",
+        "https://keretaapikita.com/jadwal-kereta-api-mutiara-selatan/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "20 stasiun sama di en.wikipedia, id.wikipedia, dan jadwal keretaapikita (Gapeka 2025). keretaapikita menambah Jeruklegi (arah Bandung) dan Nagreg (arah Surabaya); tidak dimasukkan. Nomor KA bertentangan (Wikipedia 71-72, keretaapikita 95/96), jadi dikosongkan."
+    },
+    {
+      "nama": "Muria",
+      "nomor": "17-28",
+      "kelas": "Eksekutif",
+      "relasi": {
+        "awal": "Gambir",
+        "akhir": "Semarang Tawang"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Gambir",
+          "kode": "GMR",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Karawang",
+          "kode": "KW",
+          "kota": "Kabupaten Karawang"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Cirebon",
+          "kode": "CN",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Tegal",
+          "kode": "TG",
+          "kota": "Kota Tegal"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Pemalang",
+          "kode": "PML",
+          "kota": "Kabupaten Pemalang"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Pekalongan",
+          "kode": "PK",
+          "kota": "Kota Pekalongan"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Batang",
+          "kode": "",
+          "kota": "Kabupaten Batang"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Semarang Tawang",
+          "kode": "SMT",
+          "kota": "Kota Semarang"
+        }
+      ],
+      "sumber": [
+        "https://kumparan.com/berita-hari-ini/jadwal-ka-muria-oktober-2026-lengkap-28HbilxVCvb",
+        "https://id.wikipedia.org/wiki/Kereta_api_Muria",
+        "https://investortrust.id/business/114153/kai-gabungkan-3-nama-kereta-jadi-ka-muria-ini-jadwal-12-perjalanannya",
+        "https://www.goodnewsfromindonesia.id/2026/08/24/mulai-1-oktober-argo-muria-argo-sindoro-dan-argo-merbabu-berganti-nama-jadi-ka-muria"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Nama lama: Argo Sindoro, Argo Muria, Argo Merbabu (dilebur menjadi Muria mulai 1 Okt 2026). 12 perjalanan/hari (6 tiap arah). Pola berhenti per perjalanan (kumparan, Okt 2026): semua berhenti di Pekalongan, Tegal, Cirebon, Bekasi, Jatinegara; Karawang hanya KA 23, 24, 25, 26; Pemalang hanya KA 23-28; Batang hanya KA 21A dan 20A. Tabel id.wikipedia masih basis Gapeka 2025 dan menandai Tegal '–' (tidak jelas). Nomor 17-28 (beberapa bersufiks A)."
+    },
+    {
+      "nama": "Lodaya",
+      "nomor": "",
+      "kelas": "Eksekutif, Ekonomi",
+      "relasi": {
+        "awal": "Bandung",
+        "akhir": "Solo Balapan"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Bandung",
+          "kode": "BD",
+          "kota": "Kota Bandung"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Kiaracondong",
+          "kode": "KAC",
+          "kota": "Kota Bandung"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Cibatu",
+          "kode": "CB",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Cipeundeuy",
+          "kode": "CPD",
+          "kota": "Kabupaten Garut"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Tasikmalaya",
+          "kode": "TSM",
+          "kota": "Kota Tasikmalaya"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Ciamis",
+          "kode": "CI",
+          "kota": "Kabupaten Ciamis"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Banjar",
+          "kode": "BJR",
+          "kota": "Kota Banjar"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Sidareja",
+          "kode": "SDR",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Gandrungmangun",
+          "kode": "",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Maos",
+          "kode": "MA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Gombong",
+          "kode": "GB",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Wates",
+          "kode": "WT",
+          "kota": "Kabupaten Kulon Progo"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        }
+      ],
+      "sumber": [
+        "https://keretaapikita.com/jadwal-kereta-api-lodaya/",
+        "https://id.wikipedia.org/wiki/Kereta_api_Lodaya",
+        "https://en.wikipedia.org/wiki/Lodaya_(train)"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Stasiun yang muncul di minimal 2 sumber. Bertentangan: Gandrungmangun ada di id.wikipedia (Gapeka 2025 revisi 1 Mei 2026) dan en.wikipedia tapi tidak di jadwal keretaapikita; Maos ada di keretaapikita dan diagram id.wikipedia tapi tidak di tabel id.wikipedia; Gombong tidak ada di en.wikipedia. Urutan Gandrungmangun sebelum Maos mengikuti urutan jalur (inferensi). Beberapa stasiun (Nagreg, Leles, Meluwung, Warungbandrek, dll.) hanya disinggahi perjalanan tertentu menurut keretaapikita; tidak dimasukkan. Nomor KA bertentangan (id.wikipedia 77-80, en.wikipedia/keretaapikita 105-108), jadi dikosongkan."
+    },
+    {
+      "nama": "Malioboro",
+      "nomor": "190",
+      "kelas": "Eksekutif, Ekonomi",
+      "relasi": {
+        "awal": "Purwokerto",
+        "akhir": "Malang"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Gombong",
+          "kode": "GB",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Yogyakarta",
+          "kode": "YK",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Solo Balapan",
+          "kode": "SLO",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Sragen",
+          "kode": "SR",
+          "kota": "Kabupaten Sragen"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Caruban",
+          "kode": "CRB",
+          "kota": "Kabupaten Madiun"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Kediri",
+          "kode": "KD",
+          "kota": "Kota Kediri"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Tulungagung",
+          "kode": "TA",
+          "kota": "Kabupaten Tulungagung"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Blitar",
+          "kode": "BL",
+          "kota": "Kota Blitar"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Wlingi",
+          "kode": "WG",
+          "kota": "Kabupaten Blitar"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Kepanjen",
+          "kode": "KPN",
+          "kota": "Kabupaten Malang"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Malang Kota Lama",
+          "kode": "MLK",
+          "kota": "Kota Malang"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Malang",
+          "kode": "ML",
+          "kota": "Kota Malang"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Malioboro_Ekspres",
+        "https://en.wikipedia.org/wiki/Malioboro_Express",
+        "https://keretaapikita.com/jadwal-kereta-api-malioboro-ekspres/"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Nama lama: Malioboro Express (berganti nama di Gapeka 2026, berlaku 1 Des 2026). Relasi diperpanjang dari Yogyakarta-Malang menjadi Purwokerto-Malang sejak Gapeka 1 Juni 2023 (id/en.wikipedia). 20 stasiun sama di id dan en.wikipedia; Gombong hanya arah Malang (id.wikipedia). keretaapikita menambah Wates (dua arah) dan Kesamben (arah Malang); tidak dimasukkan. Nomor KA dari Access: 190 (sumber web: Wikipedia 169-170, keretaapikita 189/190). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Sri Tanjung",
+      "nomor": "277-280",
+      "kelas": "Ekonomi",
+      "relasi": {
+        "awal": "Lempuyangan",
+        "akhir": "Ketapang"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Lempuyangan",
+          "kode": "LPN",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Purwosari",
+          "kode": "PWS",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Sragen",
+          "kode": "SR",
+          "kota": "Kabupaten Sragen"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Walikukun",
+          "kode": "WK",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Ngawi",
+          "kode": "NGW",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Magetan",
+          "kode": "",
+          "kota": "Kabupaten Magetan"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Caruban",
+          "kode": "CRB",
+          "kota": "Kabupaten Madiun"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Wonokromo",
+          "kode": "WO",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Surabaya Kota",
+          "kode": "",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Sidoarjo",
+          "kode": "SDA",
+          "kota": "Kabupaten Sidoarjo"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Bangil",
+          "kode": "BG",
+          "kota": "Kabupaten Pasuruan"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Pasuruan",
+          "kode": "PS",
+          "kota": "Kota Pasuruan"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Probolinggo",
+          "kode": "PB",
+          "kota": "Kota Probolinggo"
+        },
+        {
+          "urutan": 21,
+          "stasiun": "Tanggul",
+          "kode": "TGL",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 22,
+          "stasiun": "Rambipuji",
+          "kode": "RBP",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 23,
+          "stasiun": "Jember",
+          "kode": "JR",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 24,
+          "stasiun": "Kalisat",
+          "kode": "KLT",
+          "kota": "Kabupaten Jember"
+        },
+        {
+          "urutan": 25,
+          "stasiun": "Kalibaru",
+          "kode": "KBR",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 26,
+          "stasiun": "Kalisetail",
+          "kode": "KSL",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 27,
+          "stasiun": "Temuguruh",
+          "kode": "TGR",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 28,
+          "stasiun": "Rogojampi",
+          "kode": "RGP",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 29,
+          "stasiun": "Banyuwangi Kota",
+          "kode": "BWI",
+          "kota": "Kabupaten Banyuwangi"
+        },
+        {
+          "urutan": 30,
+          "stasiun": "Ketapang",
+          "kode": "KTG",
+          "kota": "Kabupaten Banyuwangi"
+        }
+      ],
+      "sumber": [
+        "https://en.wikipedia.org/wiki/Sri_Tanjung_(train)",
+        "https://id.wikipedia.org/wiki/Kereta_api_Sri_Tanjung"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Urutan dari en.wikipedia. Bagian Sidoarjo-Ketapang cocok dengan tabel id.wikipedia (Gapeka 2025); bagian Lempuyangan-Surabaya hanya dari en.wikipedia karena tabel id.wikipedia terpotong. Lewat Surabaya Kota untuk pindah lokomotif (balik arah); belum jelas apakah penumpang bisa naik/turun di sana. keretaapikita 404. Frekuensi bertentangan (id: 1x/hari, en: 2 perjalanan tiap arah). [PERBAIKAN SPEC §4.1] kota Stasiun Surabaya Kota = Kota Surabaya (https://id.wikipedia.org/wiki/Stasiun_Surabaya_Kota). [PERBAIKAN SPEC §4.1] kota Stasiun Tanggul = Kabupaten Jember (https://id.wikipedia.org/wiki/Stasiun_Tanggul)."
+    },
+    {
+      "nama": "Gaya Baru Selatan",
+      "nomor": "90",
+      "kelas": "Eksekutif, Ekonomi",
+      "relasi": {
+        "awal": "Pasarsenen",
+        "akhir": "Surabaya Gubeng"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Pasarsenen",
+          "kode": "PSE",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Cikarang",
+          "kode": "CKR",
+          "kota": "Kabupaten Bekasi"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Pegadenbaru",
+          "kode": "",
+          "kota": "Kabupaten Subang"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Haurgeulis",
+          "kode": "HGL",
+          "kota": "Kabupaten Indramayu"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Jatibarang",
+          "kode": "JTB",
+          "kota": "Kabupaten Indramayu"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Arjawinangun",
+          "kode": "",
+          "kota": "Kabupaten Cirebon"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Cirebon Prujakan",
+          "kode": "CNP",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Ciledug",
+          "kode": "",
+          "kota": "Kabupaten Cirebon"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Prupuk",
+          "kode": "",
+          "kota": "Kabupaten Tegal"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Bumiayu",
+          "kode": "",
+          "kota": "Kabupaten Brebes"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Purwokerto",
+          "kode": "PWT",
+          "kota": "Kabupaten Banyumas"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Kroya",
+          "kode": "KYA",
+          "kota": "Kabupaten Cilacap"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Gombong",
+          "kode": "GB",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Kebumen",
+          "kode": "KM",
+          "kota": "Kabupaten Kebumen"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Kutoarjo",
+          "kode": "KTA",
+          "kota": "Kabupaten Purworejo"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Wates",
+          "kode": "WT",
+          "kota": "Kabupaten Kulon Progo"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Lempuyangan",
+          "kode": "LPN",
+          "kota": "Kota Yogyakarta"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Klaten",
+          "kode": "KT",
+          "kota": "Kabupaten Klaten"
+        },
+        {
+          "urutan": 21,
+          "stasiun": "Purwosari",
+          "kode": "PWS",
+          "kota": "Kota Surakarta"
+        },
+        {
+          "urutan": 22,
+          "stasiun": "Sragen",
+          "kode": "SR",
+          "kota": "Kabupaten Sragen"
+        },
+        {
+          "urutan": 23,
+          "stasiun": "Walikukun",
+          "kode": "WK",
+          "kota": "Kabupaten Ngawi"
+        },
+        {
+          "urutan": 24,
+          "stasiun": "Madiun",
+          "kode": "MN",
+          "kota": "Kota Madiun"
+        },
+        {
+          "urutan": 25,
+          "stasiun": "Caruban",
+          "kode": "CRB",
+          "kota": "Kabupaten Madiun"
+        },
+        {
+          "urutan": 26,
+          "stasiun": "Nganjuk",
+          "kode": "NJ",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 27,
+          "stasiun": "Kertosono",
+          "kode": "KTS",
+          "kota": "Kabupaten Nganjuk"
+        },
+        {
+          "urutan": 28,
+          "stasiun": "Jombang",
+          "kode": "JG",
+          "kota": "Kabupaten Jombang"
+        },
+        {
+          "urutan": 29,
+          "stasiun": "Mojokerto",
+          "kode": "MR",
+          "kota": "Kota Mojokerto"
+        },
+        {
+          "urutan": 30,
+          "stasiun": "Wonokromo",
+          "kode": "WO",
+          "kota": "Kota Surabaya"
+        },
+        {
+          "urutan": 31,
+          "stasiun": "Surabaya Gubeng",
+          "kode": "SGU",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://id.wikipedia.org/wiki/Kereta_api_Gaya_Baru_Malam_Selatan",
+        "https://en.wikipedia.org/wiki/Gaya_Baru_Malam_Selatan"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Nama lama: Gaya Baru Malam Selatan (berganti nama di Gapeka 2026, berlaku 1 Des 2026). 31 stasiun sama di id dan en.wikipedia (Gapeka 2025). Jatinegara hanya arah Pasarsenen; Wonokromo hanya arah Surabaya Gubeng. id.wikipedia menandai Pegadenbaru, Kroya, Sragen, Walikukun dengan '–' (tidak dijelaskan), en.wikipedia mencantumkannya sebagai pemberhentian. Ketanggungan hanya ada di id.wikipedia; tidak dimasukkan. keretaapikita 404. Nomor KA dari Access: 90 (sumber web: Wikipedia 89-90). Nama & relasi dicek di Access 7 Des 2026."
+    },
+    {
+      "nama": "Kertajaya",
+      "nomor": "296",
+      "kelas": "Ekonomi Premium",
+      "relasi": {
+        "awal": "Pasarsenen",
+        "akhir": "Surabaya Pasar Turi"
+      },
+      "pemberhentian": [
+        {
+          "urutan": 1,
+          "stasiun": "Pasarsenen",
+          "kode": "PSE",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 2,
+          "stasiun": "Jatinegara",
+          "kode": "JNG",
+          "kota": "DKI Jakarta"
+        },
+        {
+          "urutan": 3,
+          "stasiun": "Bekasi",
+          "kode": "BKS",
+          "kota": "Kota Bekasi"
+        },
+        {
+          "urutan": 4,
+          "stasiun": "Cikarang",
+          "kode": "CKR",
+          "kota": "Kabupaten Bekasi"
+        },
+        {
+          "urutan": 5,
+          "stasiun": "Haurgeulis",
+          "kode": "HGL",
+          "kota": "Kabupaten Indramayu"
+        },
+        {
+          "urutan": 6,
+          "stasiun": "Jatibarang",
+          "kode": "JTB",
+          "kota": "Kabupaten Indramayu"
+        },
+        {
+          "urutan": 7,
+          "stasiun": "Cirebon Prujakan",
+          "kode": "CNP",
+          "kota": "Kota Cirebon"
+        },
+        {
+          "urutan": 8,
+          "stasiun": "Losari",
+          "kode": "LOS",
+          "kota": "Kabupaten Cirebon"
+        },
+        {
+          "urutan": 9,
+          "stasiun": "Brebes",
+          "kode": "BB",
+          "kota": "Kabupaten Brebes"
+        },
+        {
+          "urutan": 10,
+          "stasiun": "Tegal",
+          "kode": "TG",
+          "kota": "Kota Tegal"
+        },
+        {
+          "urutan": 11,
+          "stasiun": "Pekalongan",
+          "kode": "PK",
+          "kota": "Kota Pekalongan"
+        },
+        {
+          "urutan": 12,
+          "stasiun": "Weleri",
+          "kode": "WLR",
+          "kota": "Kabupaten Kendal"
+        },
+        {
+          "urutan": 13,
+          "stasiun": "Semarang Poncol",
+          "kode": "SMC",
+          "kota": "Kota Semarang"
+        },
+        {
+          "urutan": 14,
+          "stasiun": "Ngrombo",
+          "kode": "NBO",
+          "kota": "Kabupaten Grobogan"
+        },
+        {
+          "urutan": 15,
+          "stasiun": "Randublatung",
+          "kode": "RBG",
+          "kota": "Kabupaten Blora"
+        },
+        {
+          "urutan": 16,
+          "stasiun": "Cepu",
+          "kode": "CP",
+          "kota": "Kabupaten Blora"
+        },
+        {
+          "urutan": 17,
+          "stasiun": "Bojonegoro",
+          "kode": "BJ",
+          "kota": "Kabupaten Bojonegoro"
+        },
+        {
+          "urutan": 18,
+          "stasiun": "Babat",
+          "kode": "BBT",
+          "kota": "Kabupaten Lamongan"
+        },
+        {
+          "urutan": 19,
+          "stasiun": "Lamongan",
+          "kode": "LMG",
+          "kota": "Kabupaten Lamongan"
+        },
+        {
+          "urutan": 20,
+          "stasiun": "Surabaya Pasar Turi",
+          "kode": "SBI",
+          "kota": "Kota Surabaya"
+        }
+      ],
+      "sumber": [
+        "https://keretaapikita.com/jadwal-kereta-api-kertajaya/",
+        "https://en.wikipedia.org/wiki/Kertajaya_(train)",
+        "https://id.wikipedia.org/wiki/Kereta_api_Kertajaya"
+      ],
+      "diriset": "2026-12-07",
+      "status": "SUMBER_WEB",
+      "catatan": "Urutan dari jadwal keretaapikita (KA 295/296, dua arah sama). Losari dan Jatinegara ada di keretaapikita dan peta id.wikipedia tapi tidak di en.wikipedia; Pegadenbaru hanya di en.wikipedia (tidak dimasukkan). Berhenti di Semarang Poncol (bukan Tawang) sejak 1 Apr 2020. Kode Cepu: keretaapikita 'CU', peta id.wikipedia 'CP' (dipakai CP). Nomor KA dari Access: 296 (sumber web: Wikipedia 253-254, keretaapikita 295/296). Nama & relasi dicek di Access 7 Des 2026. [PERBAIKAN SPEC §4.1] kota Stasiun Losari = Kabupaten Cirebon (https://id.wikipedia.org/wiki/Stasiun_Losari)."
+    }
+  ]
+}

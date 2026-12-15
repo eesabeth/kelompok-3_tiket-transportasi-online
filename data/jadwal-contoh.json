@@ -1,0 +1,30 @@
+{
+  "keterangan": "Jam dan harga dari screenshot Access by KAI (diambil 7 Des 2026 untuk keberangkatan 19–20 Des 2026, folder docs/referensi/kai/cek-access/A). Hanya perjalanan relasi penuh sesuai arah data. Nama kelas mengikuti label di Access. Setiap entri = satu keberangkatan harian; kalau sebuah KA punya entri di sini, daftar kelas di sini menggantikan kelasTersedia dari data rute. Harga null = tidak terlihat di screenshot; pakai harga default SPEC §4. 'hariTiba': 1 berarti tiba keesokan harinya.",
+  "kereta": [
+    { "ka": "Argo Semeru", "nomor": "6", "dari": "Gambir", "ke": "Surabaya Gubeng", "berangkat": "06:10", "tiba": "16:45", "hariTiba": 0,
+      "kelas": [ { "nama": "Eksekutif", "harga": 910000 } ] },
+    { "ka": "Argo Wilis", "nomor": "10", "dari": "Bandung", "ke": "Surabaya Gubeng", "berangkat": "07:50", "tiba": "17:36", "hariTiba": 0,
+      "kelas": [ { "nama": "Eksekutif", "harga": 870000 }, { "nama": "Panoramic", "harga": 1355000 } ] },
+    { "ka": "Mutiara Selatan", "nomor": "96", "dari": "Bandung", "ke": "Surabaya Gubeng", "berangkat": "20:05", "tiba": "07:14", "hariTiba": 1,
+      "kelas": [ { "nama": "Ekonomi", "harga": null } ],
+      "catatan": "Label kelas di Access: Ekonomi (CD); harga tidak terlihat." },
+    { "ka": "Gaya Baru Selatan", "nomor": "90", "dari": "Pasarsenen", "ke": "Surabaya Gubeng", "berangkat": "11:10", "tiba": "23:38", "hariTiba": 0,
+      "kelas": [ { "nama": "Eksekutif", "harga": 700000 } ] },
+    { "ka": "Jayakarta", "nomor": "290", "dari": "Pasarsenen", "ke": "Surabaya Gubeng", "berangkat": "17:15", "tiba": "05:30", "hariTiba": 1,
+      "kelas": [ { "nama": "Ekonomi", "harga": 410000 } ],
+      "catatan": "Label kelas di Access: Ekonomi (CB); data rute mencatat Ekonomi Premium." },
+    { "ka": "Kertajaya", "nomor": "296", "dari": "Pasarsenen", "ke": "Surabaya Pasar Turi", "berangkat": "14:35", "tiba": "01:06", "hariTiba": 1,
+      "kelas": [ { "nama": "Ekonomi", "harga": 400000 } ],
+      "catatan": "Label kelas di Access: Ekonomi (CD); data rute mencatat Ekonomi Premium." },
+    { "ka": "Arjuno", "nomor": "335F", "dari": "Surabaya Gubeng", "ke": "Malang", "berangkat": "10:10", "tiba": "12:17", "hariTiba": 0,
+      "kelas": [ { "nama": "Ekonomi", "harga": 60000 } ] },
+    { "ka": "Ambarawa", "nomor": "303", "dari": "Surabaya Pasar Turi", "ke": "Semarang Poncol", "berangkat": "06:15", "tiba": "10:25", "hariTiba": 0,
+      "kelas": [ { "nama": "Ekonomi", "harga": 140000 } ] },
+    { "ka": "Ambarawa", "nomor": "273", "dari": "Surabaya Pasar Turi", "ke": "Semarang Poncol", "berangkat": "13:35", "tiba": "17:52", "hariTiba": 0,
+      "kelas": [ { "nama": "Eksekutif", "harga": null } ],
+      "catatan": "Label kelas di Access: Eksekutif (AA); harga tidak terlihat. Data rute hanya mencatat Ekonomi & Ekonomi Premium." },
+    { "ka": "Malioboro", "nomor": "190", "dari": "Purwokerto", "ke": "Malang", "berangkat": "08:00", "tiba": "17:02", "hariTiba": 0,
+      "kelas": [ { "nama": "Eksekutif", "harga": 470000 }, { "nama": "Ekonomi", "harga": 320000 } ],
+      "catatan": "Label kelas kartu pertama terpotong di screenshot; diasumsikan Eksekutif karena harganya lebih tinggi." }
+  ]
+}
