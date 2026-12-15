@@ -1,0 +1,1056 @@
+{
+  "keterangan": "Landmark untuk fitur saran turun (SPEC §6, KEPUTUSAN #14). Koordinat dari artikel id.wikipedia, Wikidata (P625), atau OpenStreetMap (objek way/node, titik tengah dari Nominatim). Diriset 8 Des 2026 (33 landmark) dan 9 Des 2026 (56 landmark tambahan). Titik turun rekomendasi TIDAK ditulis di sini: seed menghitungnya dari koordinat. `keterangan` per titik hanya diisi kalau klaimnya bersumber.",
+  "landmark": [
+    {
+      "nama": "Institut Teknologi Sepuluh Nopember",
+      "alias": [
+        "ITS",
+        "Kampus ITS Sukolilo"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Kampus",
+      "lat": -7.281667,
+      "lng": 112.794722,
+      "sumber": "https://id.wikipedia.org/wiki/Institut_Teknologi_Sepuluh_Nopember"
+    },
+    {
+      "nama": "Universitas Airlangga",
+      "alias": [
+        "Unair",
+        "Kampus C Unair"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Kampus",
+      "lat": -7.268471,
+      "lng": 112.784851,
+      "sumber": "https://www.wikidata.org/wiki/Q1494353"
+    },
+    {
+      "nama": "Tugu Pahlawan",
+      "alias": [
+        "Tugu Pahlawan Surabaya"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Wisata",
+      "lat": -7.2458,
+      "lng": 112.7379,
+      "sumber": "https://www.wikidata.org/wiki/Q2220587"
+    },
+    {
+      "nama": "Universitas Indonesia",
+      "alias": [
+        "UI",
+        "Kampus UI Depok"
+      ],
+      "kota": "Kota Depok",
+      "kategori": "Kampus",
+      "lat": -6.362281,
+      "lng": 106.826674,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Indonesia"
+    },
+    {
+      "nama": "Monumen Nasional",
+      "alias": [
+        "Monas"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.175389,
+      "lng": 106.827139,
+      "sumber": "https://id.wikipedia.org/wiki/Monumen_Nasional",
+      "keterangan": [
+        {
+          "jenis": "STASIUN",
+          "nama": "Gambir",
+          "kota": "DKI Jakarta",
+          "teks": "Stasiun berada di sisi timur Monas dan terhubung dengan akses jalan menuju Monas.",
+          "sumber": "https://id.wikipedia.org/wiki/Stasiun_Gambir"
+        }
+      ]
+    },
+    {
+      "nama": "Kota Tua Jakarta",
+      "alias": [
+        "Kota Tua",
+        "Museum Fatahillah"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.134678,
+      "lng": 106.813237,
+      "sumber": "https://www.wikidata.org/wiki/Q51910893"
+    },
+    {
+      "nama": "Taman Mini Indonesia Indah",
+      "alias": [
+        "TMII",
+        "Taman Mini"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.301667,
+      "lng": 106.896667,
+      "sumber": "https://id.wikipedia.org/wiki/Taman_Mini_Indonesia_Indah"
+    },
+    {
+      "nama": "Institut Teknologi Bandung",
+      "alias": [
+        "ITB",
+        "Kampus Ganesha"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Kampus",
+      "lat": -6.889852,
+      "lng": 107.609968,
+      "sumber": "https://www.wikidata.org/wiki/Q1579397"
+    },
+    {
+      "nama": "Gedung Sate",
+      "alias": [],
+      "kota": "Kota Bandung",
+      "kategori": "Pusat kota",
+      "lat": -6.902459,
+      "lng": 107.61873,
+      "sumber": "https://id.wikipedia.org/wiki/Gedung_Sate"
+    },
+    {
+      "nama": "Alun-alun Bandung",
+      "alias": [
+        "Alun-Alun Kota Bandung"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Alun-alun",
+      "lat": -6.921944,
+      "lng": 107.607167,
+      "sumber": "https://www.wikidata.org/wiki/Q12471672",
+      "catatan": "Kategori diubah dari \"Pusat kota\" menjadi \"Alun-alun\" (9 Des 2026, KEPUTUSAN #14), mengikuti daftar kategori landmark yang baru."
+    },
+    {
+      "nama": "Universitas Padjadjaran",
+      "alias": [
+        "Unpad",
+        "Kampus Unpad Jatinangor"
+      ],
+      "kota": "Kabupaten Sumedang",
+      "kategori": "Kampus",
+      "lat": -6.926139,
+      "lng": 107.774694,
+      "sumber": "https://www.wikidata.org/wiki/Q3181122"
+    },
+    {
+      "nama": "Universitas Diponegoro",
+      "alias": [
+        "Undip",
+        "Kampus Undip Tembalang"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Kampus",
+      "lat": -7.049,
+      "lng": 110.438,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Diponegoro"
+    },
+    {
+      "nama": "Lawang Sewu",
+      "alias": [],
+      "kota": "Kota Semarang",
+      "kategori": "Wisata",
+      "lat": -6.98393,
+      "lng": 110.41056,
+      "sumber": "https://www.wikidata.org/wiki/Q1704755"
+    },
+    {
+      "nama": "Simpang Lima Semarang",
+      "alias": [
+        "Simpang Lima"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Pusat kota",
+      "lat": -6.9855,
+      "lng": 110.4141,
+      "sumber": "https://id.wikipedia.org/wiki/Simpang_Lima_Semarang"
+    },
+    {
+      "nama": "Universitas Gadjah Mada",
+      "alias": [
+        "UGM",
+        "Bulaksumur"
+      ],
+      "kota": "Kabupaten Sleman",
+      "kategori": "Kampus",
+      "lat": -7.771385,
+      "lng": 110.3775,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Gadjah_Mada"
+    },
+    {
+      "nama": "Jalan Malioboro",
+      "alias": [
+        "Malioboro"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Pusat kota",
+      "lat": -7.793359,
+      "lng": 110.365713,
+      "sumber": "https://id.wikipedia.org/wiki/Jalan_Malioboro",
+      "keterangan": [
+        {
+          "jenis": "STASIUN",
+          "nama": "Yogyakarta",
+          "kota": "Kota Yogyakarta",
+          "teks": "Letak stasiun tidak jauh dari kawasan wisata Jalan Malioboro.",
+          "sumber": "https://id.wikipedia.org/wiki/Stasiun_Yogyakarta"
+        }
+      ]
+    },
+    {
+      "nama": "Keraton Ngayogyakarta Hadiningrat",
+      "alias": [
+        "Keraton Yogyakarta",
+        "Kraton Jogja"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Wisata",
+      "lat": -7.80577,
+      "lng": 110.364112,
+      "sumber": "https://www.wikidata.org/wiki/Q10778917"
+    },
+    {
+      "nama": "Candi Prambanan",
+      "alias": [
+        "Prambanan"
+      ],
+      "kota": "Kabupaten Sleman",
+      "kategori": "Wisata",
+      "lat": -7.752,
+      "lng": 110.49122,
+      "sumber": "https://www.wikidata.org/wiki/Q47721"
+    },
+    {
+      "nama": "Candi Borobudur",
+      "alias": [
+        "Borobudur"
+      ],
+      "kota": "Kabupaten Magelang",
+      "kategori": "Wisata",
+      "lat": -7.60793,
+      "lng": 110.20384,
+      "sumber": "https://www.wikidata.org/wiki/Q42798"
+    },
+    {
+      "nama": "Universitas Sebelas Maret",
+      "alias": [
+        "UNS",
+        "Kampus UNS Kentingan"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Kampus",
+      "lat": -7.559925,
+      "lng": 110.856648,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Sebelas_Maret"
+    },
+    {
+      "nama": "Keraton Surakarta Hadiningrat",
+      "alias": [
+        "Keraton Solo",
+        "Keraton Kasunanan Surakarta"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Wisata",
+      "lat": -7.57749,
+      "lng": 110.82797,
+      "sumber": "https://www.wikidata.org/wiki/Q13095204"
+    },
+    {
+      "nama": "Universitas Brawijaya",
+      "alias": [
+        "UB",
+        "Unibraw"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Kampus",
+      "lat": -7.95235,
+      "lng": 112.61296,
+      "sumber": "https://www.wikidata.org/wiki/Q1336952"
+    },
+    {
+      "nama": "Alun-Alun Merdeka Malang",
+      "alias": [
+        "Alun-alun Malang",
+        "Alun-Alun Kota Malang"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Alun-alun",
+      "lat": -7.9826131,
+      "lng": 112.63082,
+      "sumber": "https://www.openstreetmap.org/way/271994191",
+      "catatan": "Kategori diubah dari \"Pusat kota\" menjadi \"Alun-alun\" (9 Des 2026, KEPUTUSAN #14), mengikuti daftar kategori landmark yang baru."
+    },
+    {
+      "nama": "Alun-Alun Kota Batu",
+      "alias": [
+        "Alun-alun Batu"
+      ],
+      "kota": "Kota Batu",
+      "kategori": "Alun-alun",
+      "lat": -7.871184,
+      "lng": 112.5268983,
+      "sumber": "https://www.openstreetmap.org/way/696044235",
+      "catatan": "Kategori diubah dari \"Wisata\" menjadi \"Alun-alun\" (9 Des 2026, KEPUTUSAN #14), mengikuti daftar kategori landmark yang baru."
+    },
+    {
+      "nama": "Alun-Alun Kota Madiun",
+      "alias": [
+        "Alun-alun Madiun"
+      ],
+      "kota": "Kota Madiun",
+      "kategori": "Alun-alun",
+      "lat": -7.6291792,
+      "lng": 111.5168307,
+      "sumber": "https://www.openstreetmap.org/way/229636139",
+      "catatan": "Kategori diubah dari \"Pusat kota\" menjadi \"Alun-alun\" (9 Des 2026, KEPUTUSAN #14), mengikuti daftar kategori landmark yang baru."
+    },
+    {
+      "nama": "Monumen Simpang Lima Gumul",
+      "alias": [
+        "Simpang Lima Gumul",
+        "SLG"
+      ],
+      "kota": "Kabupaten Kediri",
+      "kategori": "Wisata",
+      "lat": -7.815833,
+      "lng": 112.062222,
+      "sumber": "https://www.wikidata.org/wiki/Q16773064"
+    },
+    {
+      "nama": "Universitas Jember",
+      "alias": [
+        "Unej"
+      ],
+      "kota": "Kabupaten Jember",
+      "kategori": "Kampus",
+      "lat": -8.164667,
+      "lng": 113.717056,
+      "sumber": "https://www.wikidata.org/wiki/Q13098258"
+    },
+    {
+      "nama": "Pantai Boom Banyuwangi",
+      "alias": [
+        "Pantai Boom"
+      ],
+      "kota": "Kabupaten Banyuwangi",
+      "kategori": "Wisata",
+      "lat": -8.212185,
+      "lng": 114.385507,
+      "sumber": "https://id.wikipedia.org/wiki/Pantai_Boom_Banyuwangi"
+    },
+    {
+      "nama": "Pelabuhan Ketapang",
+      "alias": [
+        "Ketapang",
+        "Penyeberangan Ketapang"
+      ],
+      "kota": "Kabupaten Banyuwangi",
+      "kategori": "Pelabuhan",
+      "lat": -8.142154,
+      "lng": 114.401071,
+      "sumber": "https://www.wikidata.org/wiki/Q12504172"
+    },
+    {
+      "nama": "Kawah Ijen",
+      "alias": [
+        "Ijen",
+        "Danau Kawah Ijen"
+      ],
+      "kota": "Kabupaten Banyuwangi",
+      "kategori": "Wisata",
+      "lat": -8.058,
+      "lng": 114.242,
+      "sumber": "https://id.wikipedia.org/wiki/Danau_Kawah_Ijen"
+    },
+    {
+      "nama": "Gunung Bromo",
+      "alias": [
+        "Bromo"
+      ],
+      "kota": "Kabupaten Probolinggo",
+      "kategori": "Wisata",
+      "lat": -7.943056,
+      "lng": 112.953889,
+      "sumber": "https://www.wikidata.org/wiki/Q679590"
+    },
+    {
+      "nama": "Keraton Kasepuhan",
+      "alias": [
+        "Kasepuhan"
+      ],
+      "kota": "Kota Cirebon",
+      "kategori": "Wisata",
+      "lat": -6.726291,
+      "lng": 108.570917,
+      "sumber": "https://id.wikipedia.org/wiki/Keraton_Kasepuhan"
+    },
+    {
+      "nama": "Universitas Jenderal Soedirman",
+      "alias": [
+        "Unsoed"
+      ],
+      "kota": "Kabupaten Banyumas",
+      "kategori": "Kampus",
+      "lat": -7.404111,
+      "lng": 109.246833,
+      "sumber": "https://www.wikidata.org/wiki/Q6177417"
+    },
+    {
+      "nama": "Taman Bungkul",
+      "alias": [
+        "Bungkul"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Taman",
+      "lat": -7.291166,
+      "lng": 112.740294,
+      "sumber": "https://id.wikipedia.org/wiki/Taman_Bungkul"
+    },
+    {
+      "nama": "Kebun Binatang Surabaya",
+      "alias": [
+        "KBS",
+        "Bonbin Surabaya"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Wisata",
+      "lat": -7.295833,
+      "lng": 112.736111,
+      "sumber": "https://id.wikipedia.org/wiki/Kebun_Binatang_Surabaya"
+    },
+    {
+      "nama": "Monumen Kapal Selam",
+      "alias": [
+        "Monkasel"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Museum",
+      "lat": -7.26552,
+      "lng": 112.75027,
+      "sumber": "https://www.wikidata.org/wiki/Q19729370"
+    },
+    {
+      "nama": "House of Sampoerna",
+      "alias": [
+        "Museum Sampoerna"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Museum",
+      "lat": -7.230813,
+      "lng": 112.734247,
+      "sumber": "https://id.wikipedia.org/wiki/House_of_Sampoerna"
+    },
+    {
+      "nama": "Tunjungan Plaza",
+      "alias": [
+        "TP",
+        "Tunjungan Plaza Surabaya"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Mal",
+      "lat": -7.2628,
+      "lng": 112.7392,
+      "sumber": "https://id.wikipedia.org/wiki/Tunjungan_Plaza"
+    },
+    {
+      "nama": "Pakuwon Mall",
+      "alias": [
+        "Pakuwon Mall Surabaya"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Mal",
+      "lat": -7.28906,
+      "lng": 112.675608,
+      "sumber": "https://www.openstreetmap.org/way/678742186",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "RSUD Dr. Soetomo",
+      "alias": [
+        "RS Dr. Soetomo",
+        "RSUD Soetomo"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Rumah sakit",
+      "lat": -7.26803,
+      "lng": 112.758219,
+      "sumber": "https://www.openstreetmap.org/way/464566820",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Masjid Nasional Al-Akbar",
+      "alias": [
+        "Masjid Al-Akbar",
+        "Masjid Agung Surabaya"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Wisata",
+      "lat": -7.336294,
+      "lng": 112.71533,
+      "sumber": "https://www.openstreetmap.org/way/35603368",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Universitas Negeri Surabaya",
+      "alias": [
+        "Unesa"
+      ],
+      "kota": "Kota Surabaya",
+      "kategori": "Kampus",
+      "lat": -7.300544,
+      "lng": 112.672595,
+      "sumber": "https://www.wikidata.org/wiki/Q18941968"
+    },
+    {
+      "nama": "Masjid Istiqlal",
+      "alias": [
+        "Istiqlal"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.169722,
+      "lng": 106.830833,
+      "sumber": "https://www.wikidata.org/wiki/Q475379"
+    },
+    {
+      "nama": "Museum Nasional Indonesia",
+      "alias": [
+        "Museum Gajah",
+        "Museum Nasional"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Museum",
+      "lat": -6.176111,
+      "lng": 106.821667,
+      "sumber": "https://www.wikidata.org/wiki/Q1467125"
+    },
+    {
+      "nama": "Grand Indonesia",
+      "alias": [
+        "GI",
+        "Mal Grand Indonesia"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Mal",
+      "lat": -6.19518,
+      "lng": 106.82044,
+      "sumber": "https://id.wikipedia.org/wiki/Grand_Indonesia"
+    },
+    {
+      "nama": "Taman Impian Jaya Ancol",
+      "alias": [
+        "Ancol",
+        "Dufan"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.122743,
+      "lng": 106.831529,
+      "sumber": "https://www.wikidata.org/wiki/Q3270617"
+    },
+    {
+      "nama": "Gelora Bung Karno",
+      "alias": [
+        "GBK",
+        "Senayan"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.218649,
+      "lng": 106.803626,
+      "sumber": "https://www.openstreetmap.org/way/653084970",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Bundaran Hotel Indonesia",
+      "alias": [
+        "Bundaran HI",
+        "Monumen Selamat Datang"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Pusat kota",
+      "lat": -6.194979,
+      "lng": 106.823049,
+      "sumber": "https://id.wikipedia.org/wiki/Monumen_Selamat_Datang",
+      "catatan": "Koordinat dari artikel Monumen Selamat Datang, monumen di tengah bundaran."
+    },
+    {
+      "nama": "RSUPN Dr. Cipto Mangunkusumo",
+      "alias": [
+        "RSCM",
+        "RS Cipto"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Rumah sakit",
+      "lat": -6.197,
+      "lng": 106.847899,
+      "sumber": "https://id.wikipedia.org/wiki/Rumah_Sakit_Umum_Pusat_Nasional_Dr._Cipto_Mangunkusumo"
+    },
+    {
+      "nama": "Taman Suropati",
+      "alias": [],
+      "kota": "DKI Jakarta",
+      "kategori": "Taman",
+      "lat": -6.1993,
+      "lng": 106.8326,
+      "sumber": "https://id.wikipedia.org/wiki/Taman_Suropati"
+    },
+    {
+      "nama": "Taman Margasatwa Ragunan",
+      "alias": [
+        "Ragunan",
+        "Kebun Binatang Ragunan"
+      ],
+      "kota": "DKI Jakarta",
+      "kategori": "Wisata",
+      "lat": -6.310144,
+      "lng": 106.821057,
+      "sumber": "https://id.wikipedia.org/wiki/Taman_Margasatwa_Ragunan"
+    },
+    {
+      "nama": "Jalan Braga",
+      "alias": [
+        "Braga"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Pusat kota",
+      "lat": -6.919883,
+      "lng": 107.609388,
+      "sumber": "https://id.wikipedia.org/wiki/Jalan_Braga"
+    },
+    {
+      "nama": "Museum Geologi",
+      "alias": [
+        "Museum Geologi Bandung"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Museum",
+      "lat": -6.900342,
+      "lng": 107.620961,
+      "sumber": "https://www.openstreetmap.org/way/125174070",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Museum Konferensi Asia Afrika",
+      "alias": [
+        "Gedung Merdeka",
+        "Museum KAA"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Museum",
+      "lat": -6.921213,
+      "lng": 107.607326,
+      "sumber": "https://www.wikidata.org/wiki/Q10972781"
+    },
+    {
+      "nama": "Paris Van Java",
+      "alias": [
+        "PVJ",
+        "Paris Van Java Mall"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Mal",
+      "lat": -6.889073,
+      "lng": 107.596093,
+      "sumber": "https://www.openstreetmap.org/way/1189711742",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "RSUP Dr. Hasan Sadikin",
+      "alias": [
+        "RSHS",
+        "RS Hasan Sadikin"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Rumah sakit",
+      "lat": -6.89783,
+      "lng": 107.59811,
+      "sumber": "https://id.wikipedia.org/wiki/Rumah_Sakit_Umum_Pusat_dr._Hasan_Sadikin"
+    },
+    {
+      "nama": "Taman Hutan Raya Ir. H. Djuanda",
+      "alias": [
+        "Tahura Djuanda",
+        "Dago Pakar"
+      ],
+      "kota": "Kabupaten Bandung",
+      "kategori": "Taman",
+      "lat": -6.846034,
+      "lng": 107.645206,
+      "sumber": "https://id.wikipedia.org/wiki/Taman_Hutan_Raya_Ir._H._Djuanda"
+    },
+    {
+      "nama": "Universitas Pendidikan Indonesia",
+      "alias": [
+        "UPI"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Kampus",
+      "lat": -6.8634,
+      "lng": 107.5943,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Pendidikan_Indonesia"
+    },
+    {
+      "nama": "Kebun Binatang Bandung",
+      "alias": [
+        "Bandung Zoo",
+        "Kebun Binatang Tamansari"
+      ],
+      "kota": "Kota Bandung",
+      "kategori": "Wisata",
+      "lat": -6.8906,
+      "lng": 107.6068,
+      "sumber": "https://id.wikipedia.org/wiki/Kebun_Binatang_Bandung"
+    },
+    {
+      "nama": "Taman Sari Yogyakarta",
+      "alias": [
+        "Tamansari",
+        "Istana Air Taman Sari"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Wisata",
+      "lat": -7.810151,
+      "lng": 110.358946,
+      "sumber": "https://id.wikipedia.org/wiki/Taman_Sari_Yogyakarta"
+    },
+    {
+      "nama": "Alun-Alun Utara Yogyakarta",
+      "alias": [
+        "Alun-alun Lor Yogyakarta"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Alun-alun",
+      "lat": -7.804471,
+      "lng": 110.364362,
+      "sumber": "https://www.openstreetmap.org/way/120382997",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Alun-Alun Selatan Yogyakarta",
+      "alias": [
+        "Alun-alun Kidul",
+        "Alkid"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Alun-alun",
+      "lat": -7.811841,
+      "lng": 110.363204,
+      "sumber": "https://www.openstreetmap.org/way/550611994",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Museum Benteng Vredeburg",
+      "alias": [
+        "Benteng Vredeburg"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Museum",
+      "lat": -7.800293,
+      "lng": 110.366164,
+      "sumber": "https://id.wikipedia.org/wiki/Benteng_Vred%D0%B5burg"
+    },
+    {
+      "nama": "Tugu Yogyakarta",
+      "alias": [
+        "Tugu Jogja",
+        "Tugu Pal Putih"
+      ],
+      "kota": "Kota Yogyakarta",
+      "kategori": "Pusat kota",
+      "lat": -7.78291,
+      "lng": 110.367071,
+      "sumber": "https://www.openstreetmap.org/node/5380216213",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Universitas Negeri Yogyakarta",
+      "alias": [
+        "UNY"
+      ],
+      "kota": "Kabupaten Sleman",
+      "kategori": "Kampus",
+      "lat": -7.771385,
+      "lng": 110.3775,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Negeri_Yogyakarta"
+    },
+    {
+      "nama": "RSUP Dr. Sardjito",
+      "alias": [
+        "RS Sardjito"
+      ],
+      "kota": "Kabupaten Sleman",
+      "kategori": "Rumah sakit",
+      "lat": -7.76858,
+      "lng": 110.37342,
+      "sumber": "https://id.wikipedia.org/wiki/Rumah_Sakit_Umum_Pusat_Dr._Sardjito"
+    },
+    {
+      "nama": "Plaza Ambarrukmo",
+      "alias": [
+        "Amplaz",
+        "Ambarrukmo Plaza"
+      ],
+      "kota": "Kabupaten Sleman",
+      "kategori": "Mal",
+      "lat": -7.7819,
+      "lng": 110.4011,
+      "sumber": "https://id.wikipedia.org/wiki/Plaza_Ambarrukmo"
+    },
+    {
+      "nama": "Kota Lama Semarang",
+      "alias": [
+        "Kota Lama"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Wisata",
+      "lat": -6.9667,
+      "lng": 110.428,
+      "sumber": "https://id.wikipedia.org/wiki/Kota_Lama_Semarang"
+    },
+    {
+      "nama": "Klenteng Sam Poo Kong",
+      "alias": [
+        "Sam Poo Kong",
+        "Gedung Batu"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Wisata",
+      "lat": -6.994305,
+      "lng": 110.398596,
+      "sumber": "https://www.openstreetmap.org/node/9843206285",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Masjid Agung Jawa Tengah",
+      "alias": [
+        "MAJT"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Wisata",
+      "lat": -6.983889,
+      "lng": 110.445833,
+      "sumber": "https://www.wikidata.org/wiki/Q7476510"
+    },
+    {
+      "nama": "Museum Ranggawarsita",
+      "alias": [
+        "Museum Ronggowarsito"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Museum",
+      "lat": -6.985946,
+      "lng": 110.383871,
+      "sumber": "https://id.wikipedia.org/wiki/Museum_Ranggawarsita"
+    },
+    {
+      "nama": "RSUP Dr. Kariadi",
+      "alias": [
+        "RS Kariadi"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Rumah sakit",
+      "lat": -6.99459,
+      "lng": 110.40775,
+      "sumber": "https://id.wikipedia.org/wiki/Rumah_Sakit_Umum_Pusat_Dr._Kariadi"
+    },
+    {
+      "nama": "Tugu Muda",
+      "alias": [
+        "Tugu Muda Semarang"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Pusat kota",
+      "lat": -6.984349,
+      "lng": 110.409321,
+      "sumber": "https://www.wikidata.org/wiki/Q5251597"
+    },
+    {
+      "nama": "Universitas Negeri Semarang",
+      "alias": [
+        "Unnes"
+      ],
+      "kota": "Kota Semarang",
+      "kategori": "Kampus",
+      "lat": -7.048722,
+      "lng": 110.389639,
+      "sumber": "https://id.wikipedia.org/wiki/Universitas_Negeri_Semarang"
+    },
+    {
+      "nama": "Taman Indonesia Kaya",
+      "alias": [],
+      "kota": "Kota Semarang",
+      "kategori": "Taman",
+      "lat": -6.992088,
+      "lng": 110.420024,
+      "sumber": "https://www.openstreetmap.org/way/112669203",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Pura Mangkunegaran",
+      "alias": [
+        "Mangkunegaran",
+        "Istana Mangkunegaran"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Wisata",
+      "lat": -7.566325,
+      "lng": 110.822994,
+      "sumber": "https://id.wikipedia.org/wiki/Pura_Mangkunagaran"
+    },
+    {
+      "nama": "Taman Balekambang",
+      "alias": [
+        "Balekambang"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Taman",
+      "lat": -7.552365,
+      "lng": 110.807545,
+      "sumber": "https://www.wikidata.org/wiki/Q12518825"
+    },
+    {
+      "nama": "Museum Radya Pustaka",
+      "alias": [
+        "Radya Pustaka"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Museum",
+      "lat": -7.568031,
+      "lng": 110.8145,
+      "sumber": "https://www.wikidata.org/wiki/Q12499664"
+    },
+    {
+      "nama": "RSUD Dr. Moewardi",
+      "alias": [
+        "RS Moewardi"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Rumah sakit",
+      "lat": -7.55866,
+      "lng": 110.84215,
+      "sumber": "https://www.wikidata.org/wiki/Q12507556"
+    },
+    {
+      "nama": "Alun-Alun Utara Surakarta",
+      "alias": [
+        "Alun-alun Lor Solo"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Alun-alun",
+      "lat": -7.574734,
+      "lng": 110.828781,
+      "sumber": "https://www.openstreetmap.org/way/316653597",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Solo Grand Mall",
+      "alias": [
+        "SGM"
+      ],
+      "kota": "Kota Surakarta",
+      "kategori": "Mal",
+      "lat": -7.566273,
+      "lng": 110.807563,
+      "sumber": "https://www.wikidata.org/wiki/Q12515847"
+    },
+    {
+      "nama": "Universitas Muhammadiyah Surakarta",
+      "alias": [
+        "UMS"
+      ],
+      "kota": "Kabupaten Sukoharjo",
+      "kategori": "Kampus",
+      "lat": -7.558111,
+      "lng": 110.771944,
+      "sumber": "https://www.wikidata.org/wiki/Q4259201"
+    },
+    {
+      "nama": "Universitas Negeri Malang",
+      "alias": [
+        "UM"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Kampus",
+      "lat": -7.962995,
+      "lng": 112.618447,
+      "sumber": "https://www.wikidata.org/wiki/Q4250919"
+    },
+    {
+      "nama": "Jawa Timur Park 1",
+      "alias": [
+        "Jatim Park",
+        "Jatim Park 1"
+      ],
+      "kota": "Kota Batu",
+      "kategori": "Wisata",
+      "lat": -7.884246,
+      "lng": 112.524699,
+      "sumber": "https://www.openstreetmap.org/way/190371511",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Museum Angkut",
+      "alias": [],
+      "kota": "Kota Batu",
+      "kategori": "Museum",
+      "lat": -7.87906,
+      "lng": 112.51986,
+      "sumber": "https://id.wikipedia.org/wiki/Museum_Angkut"
+    },
+    {
+      "nama": "Malang Town Square",
+      "alias": [
+        "Matos"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Mal",
+      "lat": -7.95698,
+      "lng": 112.618592,
+      "sumber": "https://id.wikipedia.org/wiki/Malang_Town_Square"
+    },
+    {
+      "nama": "RSUD Dr. Saiful Anwar",
+      "alias": [
+        "RSSA",
+        "RS Saiful Anwar"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Rumah sakit",
+      "lat": -7.973268,
+      "lng": 112.63204,
+      "sumber": "https://www.openstreetmap.org/way/782906280",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Kampung Warna-Warni Jodipan",
+      "alias": [
+        "Jodipan",
+        "Kampung Warna Warni"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Wisata",
+      "lat": -7.983345,
+      "lng": 112.637738,
+      "sumber": "https://www.openstreetmap.org/way/1455902426",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    },
+    {
+      "nama": "Tugu Malang",
+      "alias": [
+        "Alun-Alun Tugu",
+        "Bundaran Tugu Malang"
+      ],
+      "kota": "Kota Malang",
+      "kategori": "Pusat kota",
+      "lat": -7.977338,
+      "lng": 112.633082,
+      "sumber": "https://www.openstreetmap.org/way/1463387357",
+      "catatan": "Koordinat = titik tengah objek OpenStreetMap hasil Nominatim (artikel id.wikipedia tidak ada atau tanpa koordinat)."
+    }
+  ]
+}
